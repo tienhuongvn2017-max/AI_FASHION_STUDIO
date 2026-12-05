@@ -1,0 +1,266 @@
+{
+  "schema": "RAW_PRODUCTION_PACK_MANIFEST",
+  "version": "3.0",
+  "source_commit": "285f678496debc9d3447664b7cd016acfd8d7e15",
+  "source_common_blob": "9b887cc8b9ff68d06c7134084c89eb94826cb91d",
+  "source_motion_blob": "94091807ed6926b99d1cf94aa974ea314cc57860",
+  "canonical": false,
+  "coverage": "SELECTED_SUBSET_ONLY",
+  "canonical_motion_count": 476,
+  "unique_motion_count": 46,
+  "meta_ai_status": "V2_READ_REPORTED; V3_UNTESTED",
+  "render_status": "NOT_RUN",
+  "sync": "MANUAL_VERSIONED_REBUILD",
+  "packs": [
+    {
+      "name": "FASHION_GESTURE",
+      "path": "RAW_RETRIEVAL/PACK_FASHION_GESTURE_V3.txt",
+      "url": "https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_FASHION_GESTURE_V3.txt",
+      "bytes": 14698,
+      "records": [
+        "DNA-V124-DENSE01",
+        "DNA-V122-DENSE01",
+        "DNA-V104-DENSE01",
+        "DNA-V137-DENSE01",
+        "DNA-V158-DENSE01",
+        "DNA-V171-DENSE01",
+        "DNA-V170-SAMPLE01"
+      ],
+      "common_ids": [
+        "CDNA-R005-002",
+        "CDNA-R005-004",
+        "CDNA-R005-006",
+        "CDNA-R005-010",
+        "CDNA-R005-015",
+        "CDNA-R005-001",
+        "CDNA-R005-011",
+        "CDNA-R005-012",
+        "CDNA-R005-005",
+        "CDNA-R005-007",
+        "CDNA-R005-008",
+        "CDNA-R005-003",
+        "CDNA-R005-013"
+      ],
+      "source_count": 7
+    },
+    {
+      "name": "FASHION_DANCE",
+      "path": "RAW_RETRIEVAL/PACK_FASHION_DANCE_V3.txt",
+      "url": "https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_FASHION_DANCE_V3.txt",
+      "bytes": 15404,
+      "records": [
+        "DNA-V037-DENSE01",
+        "DNA-V076-DENSE01",
+        "DNA-V092-DENSE01",
+        "DNA-V107-DENSE01",
+        "DNA-V149-DENSE01",
+        "DNA-V172-DENSE01",
+        "DNA-V340-DENSE01"
+      ],
+      "common_ids": [
+        "CDNA-R005-001",
+        "CDNA-R005-002",
+        "CDNA-R005-004",
+        "CDNA-R005-006",
+        "CDNA-R005-007",
+        "CDNA-R005-008",
+        "CDNA-R005-011",
+        "CDNA-R005-015",
+        "CDNA-R005-010",
+        "CDNA-R005-005",
+        "CDNA-R005-003",
+        "CDNA-R005-013"
+      ],
+      "source_count": 7
+    },
+    {
+      "name": "CATWALK",
+      "path": "RAW_RETRIEVAL/PACK_CATWALK_V3.txt",
+      "url": "https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_CATWALK_V3.txt",
+      "bytes": 11608,
+      "records": [
+        "DNA-V132-DENSE02",
+        "DNA-V132-DENSE01",
+        "DNA-V132-DENSE04",
+        "DNA-V145-DENSE01",
+        "DNA-V222-SAMPLE01",
+        "DNA-V266-SAMPLE01",
+        "DNA-V334-SAMPLE01"
+      ],
+      "common_ids": [],
+      "source_count": 5
+    },
+    {
+      "name": "SOFT_FEMININE",
+      "path": "RAW_RETRIEVAL/PACK_SOFT_FEMININE_V3.txt",
+      "url": "https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_SOFT_FEMININE_V3.txt",
+      "bytes": 13484,
+      "records": [
+        "DNA-V131-DENSE01",
+        "DNA-V128-DENSE01",
+        "DNA-V141-SAMPLE01",
+        "DNA-V137-DENSE01",
+        "DNA-V052-DENSE01",
+        "DNA-V170-SAMPLE01",
+        "DNA-V309-SAMPLE01"
+      ],
+      "common_ids": [
+        "CDNA-R005-004",
+        "CDNA-R005-005",
+        "CDNA-R005-015",
+        "CDNA-R005-002",
+        "CDNA-R005-006",
+        "CDNA-R005-001",
+        "CDNA-R005-003"
+      ],
+      "source_count": 7
+    },
+    {
+      "name": "FACE_FIRST",
+      "path": "RAW_RETRIEVAL/PACK_FACE_FIRST_V3.txt",
+      "url": "https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_FACE_FIRST_V3.txt",
+      "bytes": 15575,
+      "records": [
+        "DNA-V321-DENSE01",
+        "DNA-V003-DENSE01",
+        "DNA-V104-DENSE01",
+        "DNA-V112-DENSE01",
+        "DNA-V171-DENSE01",
+        "DNA-V137-DENSE01",
+        "DNA-V345-DENSE01"
+      ],
+      "common_ids": [
+        "CDNA-R005-001",
+        "CDNA-R005-004",
+        "CDNA-R005-006",
+        "CDNA-R005-007",
+        "CDNA-R005-015",
+        "CDNA-R005-002",
+        "CDNA-R005-003",
+        "CDNA-R005-011",
+        "CDNA-R005-005",
+        "CDNA-R005-008",
+        "CDNA-R005-012",
+        "CDNA-R005-013"
+      ],
+      "source_count": 7
+    },
+    {
+      "name": "PRODUCT_SHOWCASE",
+      "path": "RAW_RETRIEVAL/PACK_PRODUCT_SHOWCASE_V3.txt",
+      "url": "https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_PRODUCT_SHOWCASE_V3.txt",
+      "bytes": 11645,
+      "records": [
+        "DNA-V132-DENSE03",
+        "DNA-V131-DENSE01",
+        "DNA-V132-DENSE04",
+        "DNA-V141-SAMPLE01",
+        "DNA-V232-SAMPLE01",
+        "DNA-V301-SAMPLE01",
+        "DNA-V297-SAMPLE01"
+      ],
+      "common_ids": [
+        "CDNA-R005-004",
+        "CDNA-R005-005",
+        "CDNA-R005-015",
+        "CDNA-R005-002"
+      ],
+      "source_count": 6
+    },
+    {
+      "name": "OUTDOOR_FASHION",
+      "path": "RAW_RETRIEVAL/PACK_OUTDOOR_FASHION_V3.txt",
+      "url": "https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_OUTDOOR_FASHION_V3.txt",
+      "bytes": 11823,
+      "records": [
+        "DNA-V030-E02",
+        "DNA-V005-E01",
+        "DNA-V222-SAMPLE01",
+        "DNA-V225-SAMPLE01",
+        "DNA-V266-SAMPLE01",
+        "DNA-V304-SAMPLE01",
+        "DNA-V340-DENSE01"
+      ],
+      "common_ids": [
+        "CDNA-R005-002",
+        "CDNA-R005-004",
+        "CDNA-R005-005",
+        "CDNA-R005-007",
+        "CDNA-R005-008",
+        "CDNA-R005-013",
+        "CDNA-R005-015"
+      ],
+      "source_count": 7
+    },
+    {
+      "name": "LIFESTYLE_FASHION",
+      "path": "RAW_RETRIEVAL/PACK_LIFESTYLE_FASHION_V3.txt",
+      "url": "https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_LIFESTYLE_FASHION_V3.txt",
+      "bytes": 11024,
+      "records": [
+        "DNA-V029-E02",
+        "DNA-V030-E02",
+        "DNA-V131-DENSE01",
+        "DNA-V253-SAMPLE01",
+        "DNA-V293-SAMPLE01",
+        "DNA-V287-SAMPLE01",
+        "DNA-V334-SAMPLE01"
+      ],
+      "common_ids": [
+        "CDNA-R005-004",
+        "CDNA-R005-005",
+        "CDNA-R005-015"
+      ],
+      "source_count": 7
+    },
+    {
+      "name": "PRINTED_TOP_BAG",
+      "path": "RAW_RETRIEVAL/PACK_PRINTED_TOP_BAG_V3.txt",
+      "url": "https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_PRINTED_TOP_BAG_V3.txt",
+      "bytes": 11171,
+      "records": [
+        "DNA-V170-SAMPLE01",
+        "DNA-V222-SAMPLE01",
+        "DNA-V294-SAMPLE01",
+        "DNA-V301-SAMPLE01",
+        "DNA-V309-SAMPLE01",
+        "DNA-V253-SAMPLE01",
+        "DNA-V132-DENSE01"
+      ],
+      "common_ids": [
+        "CDNA-R005-001",
+        "CDNA-R005-002",
+        "CDNA-R005-006"
+      ],
+      "source_count": 7
+    },
+    {
+      "name": "CARDIGAN_KNIT",
+      "path": "RAW_RETRIEVAL/PACK_CARDIGAN_KNIT_V3.txt",
+      "url": "https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_CARDIGAN_KNIT_V3.txt",
+      "bytes": 13095,
+      "records": [
+        "DNA-V141-SAMPLE01",
+        "DNA-V225-SAMPLE01",
+        "DNA-V284-SAMPLE01",
+        "DNA-V297-SAMPLE01",
+        "DNA-V003-DENSE01",
+        "DNA-V126-DENSE01",
+        "DNA-V008-E01"
+      ],
+      "common_ids": [
+        "CDNA-R005-002",
+        "CDNA-R005-004",
+        "CDNA-R005-001",
+        "CDNA-R005-003",
+        "CDNA-R005-007",
+        "CDNA-R005-011",
+        "CDNA-R005-015",
+        "CDNA-R005-005",
+        "CDNA-R005-010",
+        "CDNA-R005-013"
+      ],
+      "source_count": 7
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+RAW PRODUCTION PACK PRINTED_TOP_BAG v3.0 | DERIVED SUBSET | NOT CANONICAL
+source_commit=285f678496debc9d3447664b7cd016acfd8d7e15
+verification_token=FASHION-PRINTED_TOP_BAG-R3-1206
+SCOPE: Printed tops and shoulder bags: never cover or deform chest text; prioritize one-hand side gestures, head/shoulder accents, bag attachment continuity.
+V3 DESIGN COMPILER (not validated render): Inspect actual image first, lock actual visible SKU/identity/scene/crop; unknown provenance=UNKNOWN, hard visual defect=IMAGE_REPAIR_REQUIRED. Classify crop, exact starting pose, supported hand/contact, free hand, product focal zone, accessories and goal. Rank candidates by these constraints BEFORE style. Reject incompatible actions, not whole records if a compatible excerpt exists. Prefer same garment/category and pose when feasible. No default V131, hem grip, smile, dance or wink; no forced novelty. If prior receipt supplied, avoid identical action pattern when equally compatible; no global history claimed.
+COMMON COMPONENTS: choose 1 primary action plus 1–2 compatible motifs (expression/head/hand/body). Use actual cue links below; preserve source ID/time for each selected motif. May combine excerpts as DESIGN only, with explicit endpoint/start continuity, no abrupt reset, no impossible prop release, no invented measured choreography. Do not claim a COMMON ID for an unlinked cue. Coarse windows/order are not exact cue times; no interpolation across cuts. Q flow is normalized image displacement/s, not joint speed/amplitude or energy class; bbox not gaze; no verified beat/anatomy. Do not use measured numbers as generator commands.
+HARD TEXT GATES: First frame exact; by 0.5s specify a visible intentional change (head turn/tilt with gaze response, free-hand opening, shoulder/product presentation, or feasible equivalent). Breath/blink/weight shift alone, "holds pose", "only small natural breath" alone FAIL opening; revise. Face-visible: specify evolving expression or gaze that coordinates with action; no permanent stare/frozen grin. Protect product focal zone; keep bags/contacts plausible and hands/side labels consistent. 8s design: 0–2 opening, 2–4 development, 4–6 distinct compatible variation, 6–8 active resolution then brief settle. Scale to requested duration; no filler hold longer than 1s unless explicitly justified for product detail or requested stillness. No arbitrary speed or gesture overload. For shorter source, design compatible extension, mark DESIGN. Keep actual visible details; no invented back/footwork/props, no camera drift. Natural environmental motion permitted only if scene-compatible.
+BEFORE OUTPUT compare actual prompt text against gates, not receipt: quote first action + interval, variation + interval, finishing action + interval; check conflicts and source ledger. If opening is just breathing/holding, final 2s only static, or cue changed but labelled used verbatim, REVISE before PASS. Deliberate stillness exception requires explicit reason. If no feasible compatible record, NO_COMPATIBLE_RECORD; never fake coverage. Output standalone English VIDEO_PROMPT, no codes/placeholders, plus concise receipt: token, source commit, selected source IDs/span and exact cue links, omitted/changed/added DESIGN, Q limits, QC status. PACK_READ_PASS only if complete; LIBRARY_SCOPE_SUBSET always; DESIGN_QC_PASS only after actual text gate. Render NOT_RUN. No Drive/other URL needed; BACKGROUNDS/LOGS deferred. No image -> no final QC.
+COMMON=MOTION_ENGINE/R005_COMMON_DNA/COMMON_DNA.json blob=9b887cc8b9ff68d06c7134084c89eb94826cb91d
+MOTION=MOTION_ENGINE/V1.6.0_B014/MOTION_DNA.json blob=94091807ed6926b99d1cf94aa974ea314cc57860
+
+RECORD DNA-V170-SAMPLE01 | Áo dài tay sáng in chữ vàng — SAMPLE01
+category=printed_garment; purpose=GESTURE_DANCE,PRODUCT_SHOWCASE; kind=SOURCE_EVENT_COARSE; span=[0,9.1]; boundary=SAMPLED_NOT_EXACT
+start={"value":"Một lòng bàn tay mở, tay kia gấu","status":"OBSERVED"}; frame={"value":"Đầu đến đùi","status":"OBSERVED"}
+CUES: 0s:Một lòng bàn tay mở, tay kia gấu | 0.833333s:Một tay gần mắt | 1.666667s:Tay nâng nhẹ, mắt nhắm | 2.5s:Hai tay thấp mở | 3.333333s:Hai bàn tay mở hướng trước | 4.133333s:Hai tay thấp | 4.966667s:Hai tay nâng chỉ ngón | 5.8s:Hai tay mở ngang | 6.633333s:Hai tay chắp thấp | 7.466667s:Giữ tay chắp thấp | 8.266667s:Hai tay mở thấp | 9.1s:Một tay nâng, tay kia thấp
+COMMON_CUE_LINKS: 001@0.833333 | 002@0,3.333333,5.8,8.266667 | 006@1.666667
+Q=Q-DNA-V170-SAMPLE01; span=[0,9.066667]; n=69; valid_flow=68; cuts=[]; flow_p50_p90_quantiles=[[0.0273,0.16463],[0.06064,0.2473],[0.09843,0.34207]]; status=MEASURED_IMAGE_SIGNAL_PARTIAL_ANATOMY; shard=QDNA_V141_V175.json
+
+RECORD DNA-V222-SAMPLE01 | Áo xám in chữ — SAMPLE01
+category=printed_garment; purpose=PRODUCT_SHOWCASE; kind=SOURCE_EVENT_COARSE; span=[0,22.25]; boundary=APPROXIMATE_4HZ_GRID; FOUR SUMMARY WINDOWS
+start={"value":"Bước cạnh cây","status":"OBSERVED_COARSE"}; frame={"value":"Khung hình đại diện; xem sheet","status":"OBSERVED"}
+CUES: window[0,3.25]:Bước cạnh cây | window[6.25,9.5]:chính diện | window[12.75,16]:đi và nhìn lại | window[19,22.25]:tay hông
+COMMON_CUE_LINKS: none exact in selected source. Motion/QDNA only; no fabricated motif link.
+Q=Q-DNA-V222-SAMPLE01; span=[0,22.166667]; n=167; valid_flow=166; cuts=[]; flow_p50_p90_quantiles=[[0.1169,0.24412],[0.15435,0.31954],[0.21518,0.41614]]; status=MEASURED_IMAGE_SIGNAL_PARTIAL_ANATOMY; shard=QDNA_V211_V245.json
+
+RECORD DNA-V294-SAMPLE01 | Áo cam in chữ — SAMPLE01
+category=printed_garment; purpose=PRODUCT_SHOWCASE; kind=SOURCE_EVENT_COARSE; span=[0,14.5]; boundary=APPROXIMATE_4HZ_GRID; FOUR SUMMARY WINDOWS
+start={"value":"Tay thấp","status":"OBSERVED_COARSE"}; frame={"value":"Khung hình đại diện; xem sheet","status":"OBSERVED"}
+CUES: window[0,2]:Tay thấp | window[4.25,6.25]:tay gần đầu | window[8.25,10.25]:ngón ngang thân | window[12.5,14.5]:xoay nghiêng
+COMMON_CUE_LINKS: none exact in selected source. Motion/QDNA only; no fabricated motif link.
+Q=Q-DNA-V294-SAMPLE01; span=[0,14.5]; n=117; valid_flow=116; cuts=[]; flow_p50_p90_quantiles=[[0.05216,0.15474],[0.08976,0.24748],[0.14323,0.33228]]; status=MEASURED_IMAGE_SIGNAL_PARTIAL_ANATOMY; shard=QDNA_V281_V315.json
+
+RECORD DNA-V301-SAMPLE01 | Áo chữ PARIS tay chấm — SAMPLE01
+category=printed_garment; purpose=PRODUCT_SHOWCASE; kind=SOURCE_EVENT_COARSE; span=[0,9.75]; boundary=APPROXIMATE_4HZ_GRID; FOUR SUMMARY WINDOWS
+start={"value":"Tay thấp","status":"OBSERVED_COARSE"}; frame={"value":"Khung hình đại diện; xem sheet","status":"OBSERVED"}
+CUES: window[0,1.5]:Tay thấp | window[2.75,4.25]:tay gần cổ | window[5.5,7]:tay thấp | window[8.25,9.75]:ngón gần mặt
+COMMON_CUE_LINKS: none exact in selected source. Motion/QDNA only; no fabricated motif link.
+Q=Q-DNA-V301-SAMPLE01; span=[0,9.733333]; n=74; valid_flow=73; cuts=[]; flow_p50_p90_quantiles=[[0.02283,0.10789],[0.04227,0.1752],[0.07708,0.28182]]; status=MEASURED_IMAGE_SIGNAL_PARTIAL_ANATOMY; shard=QDNA_V281_V315.json
+
+RECORD DNA-V309-SAMPLE01 | Áo dài tay hồng, quần short, mũ — SAMPLE01
+category=casual; purpose=PRODUCT_SHOWCASE; kind=SOURCE_EVENT_COARSE; span=[0,28.5]; boundary=APPROXIMATE_4HZ_GRID; ORDERED OBSERVATIONS, NO EXACT CUE TIME
+start={"value":"Tay thấp chính diện","status":"OBSERVED_COARSE"}; frame={"value":"Mẫu đại diện, khung thân/trang phục; xem evidence","status":"OBSERVED"}
+CUES: ordered/no exact time:Tay thấp chính diện | ordered/no exact time:nghiêng đầu | ordered/no exact time:quay lưng thấy hình in | ordered/no exact time:chỉnh mũ hai tay | ordered/no exact time:trở lại chính diện
+COMMON_CUE_LINKS: none exact in selected source. Motion/QDNA only; no fabricated motif link.
+Q=Q-DNA-V309-SAMPLE01; span=[0,28.533333]; n=215; valid_flow=214; cuts=[]; flow_p50_p90_quantiles=[[0.00538,0.04941],[0.01062,0.11725],[0.02808,0.22197]]; status=MEASURED_IMAGE_SIGNAL_PARTIAL_ANATOMY; shard=QDNA_V281_V315.json
+
+RECORD DNA-V253-SAMPLE01 | Áo sọc trắng xám — SAMPLE01
+category=casual; purpose=PRODUCT_SHOWCASE; kind=SOURCE_EVENT_COARSE; span=[0,20.75]; boundary=APPROXIMATE_4HZ_GRID; FOUR SUMMARY WINDOWS
+start={"value":"Cầm túi","status":"OBSERVED_COARSE"}; frame={"value":"Khung hình đại diện; xem sheet","status":"OBSERVED"}
+CUES: window[0,3]:Cầm túi | window[6,9]:bước gần | window[11.75,14.75]:đứng nghiêng | window[17.75,20.75]:giữ túi trước thân
+COMMON_CUE_LINKS: none exact in selected source. Motion/QDNA only; no fabricated motif link.
+Q=Q-DNA-V253-SAMPLE01; span=[0,20.8]; n=157; valid_flow=156; cuts=[]; flow_p50_p90_quantiles=[[0.01574,0.05628],[0.03027,0.11031],[0.07182,0.26194]]; status=MEASURED_IMAGE_SIGNAL_PARTIAL_ANATOMY; shard=QDNA_V246_V280.json
+
+RECORD DNA-V132-DENSE01 | Trình diễn trước, nghiêng và sau với túi
+category=dress,flared_dress,accessories; purpose=TRY_ON,PRODUCT_SHOWCASE; kind=SOURCE_SEQUENCE_REFINED; span=[0,2.531821]; boundary=SAMPLED_NOT_EXACT_ACTION_BOUNDARY
+start={"value":"Chính diện, một tay cầm túi, tay kia trên bụng","status":"OBSERVED"}; frame={"value":"Đầu đến gần gấu váy; chân bị crop","status":"OBSERVED"}
+CUES: 0s:Chính diện, một tay cầm túi, tay kia trên bụng | 0.520237s:Thân nghiêng nhẹ, tay trên bụng | 1.005792s:Góc bên, túi thấp | 1.526029s:Góc sau nghiêng, tóc phủ lưng | 2.011584s:Mặt sau, nơ tóc rõ, túi bên thân | 2.531821s:Góc bên đối diện, túi thấp
+COMMON_CUE_LINKS: none exact in selected source. Motion/QDNA only; no fabricated motif link.
+Q=Q-DNA-V132-DENSE01; span=[0,2.497139]; n=19; valid_flow=18; cuts=[]; flow_p50_p90_quantiles=[[0.13673,0.25934],[0.17816,0.37462],[0.2323,0.44884]]; status=MEASURED_IMAGE_SIGNAL_PARTIAL_ANATOMY; shard=QDNA_V106_V140.json
+
+COMMON COMPONENT RULES (suffix NNN = CDNA-R005-NNN; exact cue links above identify observed source times; rules are DESIGN):
+001 tay gần mặt/đầu: Giữ tay gần má/cằm/đầu ở ngoài đường viền mặt, đổi bên hoặc hạ tay để lộ cổ áo; bắt đầu từ pose phù hợp.
+002 lòng bàn tay mở: Mở lòng bàn tay hướng ngoài, ngang vai hoặc cạnh má rồi thu về; chọn vị trí từ cue nguồn.
+006 nhắm mắt/nháy mắt: Nếu nguồn có nhắm/nháy mắt, dùng ở điểm nhấn phù hợp, không lặp máy móc.
+
+QDNA SOURCES:
+MOTION_ENGINE/R004_QUANTITATIVE_DNA/QDNA_V141_V175.json blob=84cd6aaffe368c659d3643c10b94da676593e447
+MOTION_ENGINE/R004_QUANTITATIVE_DNA/QDNA_V211_V245.json blob=ac05b51be0fbbcdb43a1e8f532690154b150ad2d
+MOTION_ENGINE/R004_QUANTITATIVE_DNA/QDNA_V281_V315.json blob=05a2b63962954372e53f335c522c28f4fe0e9db1
+MOTION_ENGINE/R004_QUANTITATIVE_DNA/QDNA_V246_V280.json blob=00f42e8868057e52001430474d581e54aa18601e
+MOTION_ENGINE/R004_QUANTITATIVE_DNA/QDNA_V106_V140.json blob=530069ac9a7fdd43f509c7a860cf92a2156fa154
+
+END OF PACK V3. Truncated -> LIMITED_RETRIEVAL. No actual image -> no final image QC. All source render/performance unvalidated.

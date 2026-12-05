@@ -1,0 +1,32 @@
+META AI V3 — USER DIRECT URL ROUTER
+Use one raw link with the image. No automatic link following. Prefer specific garment/task over generic soft style. Printed top with bag -> PRINTED_TOP_BAG; cardigan/knit -> CARDIGAN_KNIT; otherwise choose closest task. No need to choose a DNA ID. All packs selected subsets; no render validation. V3 read not yet tested. Larger packs may be truncated; if so report LIMITED_RETRIEVAL and use earlier compact V2 as fallback only if explicitly supplied. Current GitHub native ChatGPT workflow unchanged.
+
+FASHION_GESTURE (14698 bytes; 7 candidates)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_FASHION_GESTURE_V3.txt
+
+FASHION_DANCE (15404 bytes; 7 candidates)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_FASHION_DANCE_V3.txt
+
+CATWALK (11608 bytes; 7 candidates)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_CATWALK_V3.txt
+
+SOFT_FEMININE (13484 bytes; 7 candidates)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_SOFT_FEMININE_V3.txt
+
+FACE_FIRST (15575 bytes; 7 candidates)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_FACE_FIRST_V3.txt
+
+PRODUCT_SHOWCASE (11645 bytes; 7 candidates)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_PRODUCT_SHOWCASE_V3.txt
+
+OUTDOOR_FASHION (11823 bytes; 7 candidates)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_OUTDOOR_FASHION_V3.txt
+
+LIFESTYLE_FASHION (11024 bytes; 7 candidates)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_LIFESTYLE_FASHION_V3.txt
+
+PRINTED_TOP_BAG (11171 bytes; 7 candidates)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_PRINTED_TOP_BAG_V3.txt
+
+CARDIGAN_KNIT (13095 bytes; 7 candidates)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_CARDIGAN_KNIT_V3.txt

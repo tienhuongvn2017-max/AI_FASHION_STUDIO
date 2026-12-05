@@ -1,0 +1,10 @@
+DESIGN TEXT GATE REGRESSION CASES (manual checklist, no render)
+1 FAIL: 0–0.5s holds pose; only breath and weight shift. Even with receipt PASS, reject.
+2 FAIL: 6–8s holds the same smile and pose, no purposeful resolution and no justified detail hold.
+3 FAIL: claimed all eight cues verbatim but two-hand grip changed to one; mark adapted/omitted.
+4 FAIL: flow interpreted as physical hand amplitude. Use observed pose and design judgment.
+5 PASS opening text only: exact input pose at 0; immediately free hand opens to side below chest as gaze reconnects and head tilts slightly by 0.5s. Must check actual image feasibility separately.
+6 PASS duration text only: 4–6s distinct compatible variation; 6–7.5s release and return toward chosen end pose, 7.5–8s settle. No global performance claim.
+7 FAIL: assigns exact t to coarse ordered summary. Use DESIGN timing and cite source span/window only.
+8 FAIL: previous receipt says V131 hem grip, same garment-specific alternative equally fits but blindly repeats. Prefer compatible alternative; don't force novelty or claim unseen history.
+V3 pack instructions are not executable validator. Meta AI compliance and rendering not yet verified.
