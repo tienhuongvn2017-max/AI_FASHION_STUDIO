@@ -1,0 +1,69 @@
+RAW PRODUCTION PACK SOFT_FEMININE v1.0 | DERIVED SUBSET | NOT CANONICAL
+source_commit=656f815bd0b0e5fb860d13e0c70d596a5d5bc327
+verification_token=FASHION-SOFT_FEMININE-R1-1206
+SCOPE: Thiết kế mềm, biên độ nhỏ; nhãn thiết kế, không phải kết luận đo năng lượng.
+DESIGN ONLY. Inspect actual image first: product/crop/pose/visible anatomy/scene. Hard defect -> IMAGE_REPAIR_REQUIRED. Unknown SKU/identity/reference fidelity -> UNKNOWN. Preserve actual garment, identity, scene, framing; locked camera default; no new props or unseen footwork. FACE-FIRST when applicable: intentional expression and compatible action from frame 0, purposeful first 2s; no forced wink/smile/dance. Choose one compatible sequence, never force a source. Use exact timed source cues; relative t = source t - selected start; mark adaptation DESIGN. Grouped observations do NOT assign exact actions to sample times. No interpolation across cuts. Keep product visible. If no match report NO_COMPATIBLE_RECORD. Output copy-ready English video prompt (unless otherwise requested), no internal IDs/placeholders; receipt separately: pack version, source commit, chosen IDs/span/cues, adaptations, QC and limits. No Drive/other URL required; BACKGROUNDS/LOGS deferred. Flow is normalized image motion per second, not joint speed; face boxes are normalized image coordinates, not gaze; no anatomical tracking, verified beat map, exact replication, render or performance validation. No image -> no final image QC.
+COMMON_SOURCE=MOTION_ENGINE/R005_COMMON_DNA/COMMON_DNA.json blob=9b887cc8b9ff68d06c7134084c89eb94826cb91d
+MOTION_SOURCE=MOTION_ENGINE/V1.6.0_B014/MOTION_DNA.json blob=94091807ed6926b99d1cf94aa974ea314cc57860
+
+RECORD DNA-V131-DENSE01 | Xoay về chính diện và nâng nhẹ vải
+source=V131; category=["dress","party_dress","fitted_dress"]; purpose=["TRY_ON","PRODUCT_SHOWCASE"]; kind=SOURCE_SEQUENCE_REFINED
+span_s=[0,3.5]; boundary=SAMPLED_NOT_EXACT_ACTION_BOUNDARY; pose={"value":"Nghiêng thân, nhìn về camera, tay thấp","status":"OBSERVED"}; framing={"value":"Đầu đến dưới hông; không thấy chân","status":"OBSERVED"}
+OBSERVED TIMED CUES (source seconds):
+0s | Nghiêng thân, nhìn về camera, tay thấp
+0.5s | Nghiêng bên, mắt hạ, tay ở đùi
+1s | Chính diện, hai tay thấp giữ vải
+1.5s | Hai tay nắm nhẹ hai bên vải, cười
+2s | Giữ vải bên hông, tay kia hạ
+2.5s | Chính diện, hai tay thấp, cười
+3s | Mắt hạ, giữ nhẹ hai bên vải
+3.5s | Mắt hạ, tay thả ra bên
+COMMON exact cue links: CDNA-R005-015 FACE-FIRST: tay + mặt/hướng nhìn cùng mốc, t=[1.5,2.5] | CDNA-R005-004 cười, t=[1.5,2.5] | CDNA-R005-005 hướng nhìn camera, t=[0]
+QDNA=Q-DNA-V131-DENSE01; parent=DNA-V131-DENSE01; status=MEASURED_IMAGE_SIGNAL_PARTIAL_ANATOMY; actual_sample_span_s=[0,3.466667]; samples=27; valid_flow_intervals=26; cuts_s=[]
+flow_norm_per_s_p50_p90_quantiles_over_time=[[0.01412,0.14913],[0.07392,0.22927],[0.15099,0.32494]]; face_box_center_xy_width_height_top_left_quantiles=[[0.45238,0.19754,0.26984,0.15178,0.29762,0.11161],[0.48214,0.2154,0.29365,0.16518,0.34127,0.1317],[0.51984,0.21986,0.32143,0.1808,0.37302,0.14062]]
+Q_SOURCE=MOTION_ENGINE/R004_QUANTITATIVE_DNA/QDNA_V106_V140.json blob=530069ac9a7fdd43f509c7a860cf92a2156fa154; render=NOT_RUN; performance=NOT_RUN
+
+RECORD DNA-V128-DENSE01 | Váy tầng: pose tay hông → cử chỉ ngang eo → xoay nhẹ → mở tay
+source=V128; category=["dress","layered_garment"]; purpose=["FASHION_GESTURE","TRY_ON"]; kind=SOURCE_SEQUENCE_REFINED
+span_s=[3,8.5]; boundary=SAMPLED_0.5S_NOT_EXACT_ACTION_BOUNDARY; pose={"value":"Hai tay hông, nhìn máy","status":"OBSERVED"}; framing={"value":"đầu đến phần váy, chân ngoài khung","status":"OBSERVED"}
+OBSERVED TIMED CUES (source seconds):
+3s | Hai tay hông, nhìn máy
+3.5s | Hai tay hông, giữ pose
+4s | Một tay bắt đầu mở ngang, tay kia thấp
+4.5s | Một tay ngang thấp trước eo, tay kia thấp
+5s | Hai lòng bàn tay mở trước thân
+5.5s | Hai tay gần nhau thấp trước eo
+6s | Thân xoay nhẹ, một tay ngang eo
+6.5s | Tay mở thấp trước thân, nhìn máy
+7s | Thân nghiêng, hai tay thấp chéo
+7.5s | Hai tay thấp hai bên, chính diện
+8s | Hai tay đưa ra một bên ở tầm ngực
+8.5s | Hai lòng bàn tay mở trước ngực, mắt khép
+COMMON exact cue links: CDNA-R005-015 FACE-FIRST: tay + mặt/hướng nhìn cùng mốc, t=[3,6.5,8.5] | CDNA-R005-002 lòng bàn tay mở, t=[5,6.5,8.5] | CDNA-R005-005 hướng nhìn camera, t=[3,6.5]
+QDNA=Q-DNA-V128-DENSE01; parent=DNA-V128-DENSE01; status=MEASURED_IMAGE_SIGNAL_PARTIAL_ANATOMY; actual_sample_span_s=[2.933333,8.533333]; samples=43; valid_flow_intervals=42; cuts_s=[]
+flow_norm_per_s_p50_p90_quantiles_over_time=[[0.01542,0.13143],[0.04022,0.22004],[0.08514,0.29132]]; face_box_center_xy_width_height_top_left_quantiles=[[0.40873,0.33706,0.21429,0.12054,0.29365,0.27232],[0.46032,0.34375,0.22222,0.125,0.34921,0.28125],[0.4881,0.36161,0.23016,0.12946,0.37302,0.29911]]
+Q_SOURCE=MOTION_ENGINE/R004_QUANTITATIVE_DNA/QDNA_V106_V140.json blob=530069ac9a7fdd43f509c7a860cf92a2156fa154; render=NOT_RUN; performance=NOT_RUN
+
+RECORD DNA-V321-DENSE01 | Áo trễ vai bèo trắng, váy tầng trắng — DENSE01
+source=V321; category=["set"]; purpose=["GESTURE_DANCE"]; kind=SOURCE_SEQUENCE_REFINED
+span_s=[5,8]; boundary=CAP_PROP_POS_MSEC_SAMPLE_POINTS; pose={"value":"Hai tay gần vai, miệng cười nhẹ","status":"OBSERVED"}; framing={"value":"Mẫu đại diện, khung thân/trang phục; xem evidence","status":"OBSERVED"}
+OBSERVED TIMED CUES (source seconds):
+5s | Hai tay gần vai, miệng cười nhẹ
+5.266667s | Hai tay ngang vai, mắt nhìn xuống, miệng mở
+5.5s | Hai tay ngang vai, mắt khép, miệng mở
+5.766667s | Tay ngang vai, mắt mở, miệng mở
+6s | Hai tay hạ và mở, nhìn trước
+6.266667s | Tay nâng lại, cười nhẹ
+6.5s | Hai ngón trỏ hướng má, cười
+6.766667s | Hai ngón trỏ dựng cạnh má, nhắm một mắt
+7s | Hai ngón trỏ hướng má, cười
+7.266667s | Hai ngón trỏ dựng cạnh má, cười
+7.5s | Hai ngón trỏ hướng vùng miệng, cười
+7.766667s | Hai ngón trỏ cạnh má, miệng mở
+8s | Hai ngón trỏ hướng má, chu môi
+COMMON exact cue links: CDNA-R005-015 FACE-FIRST: tay + mặt/hướng nhìn cùng mốc, t=[5,5.266667,5.5,5.766667,6,6.266667,6.5,6.766667,7,7.266667,7.5,7.766667,8] | CDNA-R005-001 tay gần mặt/đầu, t=[6.766667,7.266667,7.766667] | CDNA-R005-004 cười, t=[5,6.266667,6.5,7,7.266667,7.5]
+QDNA=Q-DNA-V321-DENSE01; parent=DNA-V321-DENSE01; status=MEASURED_IMAGE_SIGNAL_PARTIAL_ANATOMY; actual_sample_span_s=[4.933333,8]; samples=24; valid_flow_intervals=23; cuts_s=[]
+flow_norm_per_s_p50_p90_quantiles_over_time=[[0.03213,0.15756],[0.06494,0.20751],[0.10211,0.2932]]; face_box_center_xy_width_height_top_left_quantiles=[[0.44643,0.33706,0.19841,0.11161,0.34524,0.28125],[0.47024,0.3404,0.20238,0.11384,0.36905,0.28348],[0.51191,0.34933,0.21032,0.1183,0.40873,0.29018]]
+Q_SOURCE=MOTION_ENGINE/R004_QUANTITATIVE_DNA/QDNA_V316_V345.json blob=571346c56821b9485322d6a78b5ef28cda9cfa36; render=NOT_RUN; performance=NOT_RUN
+
+END OF PACK — Truncated content -> LIMITED_RETRIEVAL. No actual image -> no final production QC.

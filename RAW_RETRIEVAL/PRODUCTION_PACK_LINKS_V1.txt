@@ -1,0 +1,26 @@
+RAW PRODUCTION PACKS V1.0
+Paste one complete raw URL directly into Meta AI with the actual image and request. Pilot user-pasted URL read was reported successful; automatic link follow failed. New packs untested in Meta. Each is a selected subset of three candidates, not full library. Choose by task; report no match if none. Original corpus canonical. Rebuild versioned packs when source blobs change; no automatic sync. ChatGPT uses native runtime.
+
+FASHION_GESTURE (7429 bytes)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_FASHION_GESTURE_V1.txt
+
+FASHION_DANCE (7431 bytes)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_FASHION_DANCE_V1.txt
+
+CATWALK (6467 bytes)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_CATWALK_V1.txt
+
+SOFT_FEMININE (7372 bytes)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_SOFT_FEMININE_V1.txt
+
+FACE_FIRST (7623 bytes)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_FACE_FIRST_V1.txt
+
+PRODUCT_SHOWCASE (6331 bytes)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_PRODUCT_SHOWCASE_V1.txt
+
+OUTDOOR_FASHION (6336 bytes)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_OUTDOOR_FASHION_V1.txt
+
+LIFESTYLE_FASHION (5804 bytes)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_LIFESTYLE_FASHION_V1.txt

@@ -1,0 +1,49 @@
+RAW PRODUCTION PACK CATWALK v1.0 | DERIVED SUBSET | NOT CANONICAL
+source_commit=656f815bd0b0e5fb860d13e0c70d596a5d5bc327
+verification_token=FASHION-CATWALK-R1-1206
+SCOPE: Bước ngắn hoặc đổi góc dáng; chỉ bước nếu thấy chân, sàn và đủ không gian.
+DESIGN ONLY. Inspect actual image first: product/crop/pose/visible anatomy/scene. Hard defect -> IMAGE_REPAIR_REQUIRED. Unknown SKU/identity/reference fidelity -> UNKNOWN. Preserve actual garment, identity, scene, framing; locked camera default; no new props or unseen footwork. FACE-FIRST when applicable: intentional expression and compatible action from frame 0, purposeful first 2s; no forced wink/smile/dance. Choose one compatible sequence, never force a source. Use exact timed source cues; relative t = source t - selected start; mark adaptation DESIGN. Grouped observations do NOT assign exact actions to sample times. No interpolation across cuts. Keep product visible. If no match report NO_COMPATIBLE_RECORD. Output copy-ready English video prompt (unless otherwise requested), no internal IDs/placeholders; receipt separately: pack version, source commit, chosen IDs/span/cues, adaptations, QC and limits. No Drive/other URL required; BACKGROUNDS/LOGS deferred. Flow is normalized image motion per second, not joint speed; face boxes are normalized image coordinates, not gaze; no anatomical tracking, verified beat map, exact replication, render or performance validation. No image -> no final image QC.
+COMMON_SOURCE=MOTION_ENGINE/R005_COMMON_DNA/COMMON_DNA.json blob=9b887cc8b9ff68d06c7134084c89eb94826cb91d
+MOTION_SOURCE=MOTION_ENGINE/V1.6.0_B014/MOTION_DNA.json blob=94091807ed6926b99d1cf94aa974ea314cc57860
+
+RECORD DNA-V132-DENSE02 | Bước trình diễn ngắn hướng camera
+source=V132; category=["dress","flared_dress","accessories"]; purpose=["CATWALK","PRODUCT_SHOWCASE"]; kind=SOURCE_SEQUENCE_REFINED
+span_s=[11.029029,14.011723]; boundary=SAMPLED_NOT_EXACT_ACTION_BOUNDARY; pose={"value":"Chính diện, túi thấp, chân trước chân sau","status":"OBSERVED"}; framing={"value":"Đầu tới chân ở một số mẫu; chân dưới đôi lúc crop","status":"OBSERVED"}
+OBSERVED TIMED CUES (source seconds):
+11.029029s | Chính diện, túi thấp, chân trước chân sau
+11.514584s | Chính diện, một chân trước, tay giữ bụng
+12.000139s | Chính diện, bước nhẹ, túi bên thân
+12.520376s | Chính diện, chân đổi vị trí
+13.005931s | Chính diện, gấu váy hơi lệch
+13.526168s | Chính diện, chân đổi vị trí
+14.011723s | Chính diện, một chân trước
+COMMON: no exact-cue link selected; use original Motion/QDNA, do not claim COMMON motif evidence.
+QDNA=Q-DNA-V132-DENSE02; parent=DNA-V132-DENSE02; status=MEASURED_IMAGE_SIGNAL_PARTIAL_ANATOMY; actual_sample_span_s=[10.959664,14.011723]; samples=23; valid_flow_intervals=22; cuts_s=[]
+flow_norm_per_s_p50_p90_quantiles_over_time=[[0.03721,0.11689],[0.05162,0.13157],[0.07644,0.14454]]; face_box_center_xy_width_height_top_left_quantiles=[[0.50238,0.12902,0.18254,0.10268,0.40793,0.07768],[0.5119,0.13616,0.18254,0.10268,0.42063,0.08482],[0.51825,0.14866,0.18889,0.10625,0.42698,0.09553]]
+Q_SOURCE=MOTION_ENGINE/R004_QUANTITATIVE_DNA/QDNA_V106_V140.json blob=530069ac9a7fdd43f509c7a860cf92a2156fa154; render=NOT_RUN; performance=NOT_RUN
+
+RECORD DNA-V132-DENSE01 | Trình diễn trước, nghiêng và sau với túi
+source=V132; category=["dress","flared_dress","accessories"]; purpose=["TRY_ON","PRODUCT_SHOWCASE"]; kind=SOURCE_SEQUENCE_REFINED
+span_s=[0,2.531821]; boundary=SAMPLED_NOT_EXACT_ACTION_BOUNDARY; pose={"value":"Chính diện, một tay cầm túi, tay kia trên bụng","status":"OBSERVED"}; framing={"value":"Đầu đến gần gấu váy; chân bị crop","status":"OBSERVED"}
+OBSERVED TIMED CUES (source seconds):
+0s | Chính diện, một tay cầm túi, tay kia trên bụng
+0.520237s | Thân nghiêng nhẹ, tay trên bụng
+1.005792s | Góc bên, túi thấp
+1.526029s | Góc sau nghiêng, tóc phủ lưng
+2.011584s | Mặt sau, nơ tóc rõ, túi bên thân
+2.531821s | Góc bên đối diện, túi thấp
+COMMON: no exact-cue link selected; use original Motion/QDNA, do not claim COMMON motif evidence.
+QDNA=Q-DNA-V132-DENSE01; parent=DNA-V132-DENSE01; status=MEASURED_IMAGE_SIGNAL_PARTIAL_ANATOMY; actual_sample_span_s=[0,2.497139]; samples=19; valid_flow_intervals=18; cuts_s=[]
+flow_norm_per_s_p50_p90_quantiles_over_time=[[0.13673,0.25934],[0.17816,0.37462],[0.2323,0.44884]]; face_box_center_xy_width_height_top_left_quantiles=[[0.80158,0.38392,0.34921,0.19643,0.62698,0.28571],[0.80158,0.38392,0.34921,0.19643,0.62698,0.28571],[0.80158,0.38392,0.34921,0.19643,0.62698,0.28571]]
+Q_SOURCE=MOTION_ENGINE/R004_QUANTITATIVE_DNA/QDNA_V106_V140.json blob=530069ac9a7fdd43f509c7a860cf92a2156fa154; render=NOT_RUN; performance=NOT_RUN
+
+RECORD DNA-V085-E01 | Bộ hồng gồm áo cổ bẻ, váy dài, túi; cỡ cảnh gần ở 11.583s, nâng tà ở 17.333s, góc nghiêng 23.125–28.875s.
+source=V085; category=["dress","accessory"]; purpose=["CATWALK","PRODUCT_DETAIL"]; kind=SOURCE_EVENT_COARSE
+span_s=[0,40.45833]; boundary=SAMPLED_NOT_EXACT; pose={"value":null,"status":"UNKNOWN"}; framing={"value":null,"status":"UNKNOWN"}
+GROUPED OBSERVATIONS: Bộ hồng gồm áo cổ bẻ, váy dài, túi; cỡ cảnh gần ở 11.583s, nâng tà ở 17.333s, góc nghiêng 23.125–28.875s.; samples_s=[0,5.79167,11.58333,17.33333,23.125,28.875,34.66667,40.45833]; per_pose_timestamp=null; Các mốc thuộc cùng nhóm quan sát; không gán từng hành động cho từng mốc nếu bản ghi không nêu.
+COMMON: no exact-cue link selected; use original Motion/QDNA, do not claim COMMON motif evidence.
+QDNA=Q-DNA-V085-E01; parent=DNA-V085-E01; status=MEASURED_IMAGE_SIGNAL_PARTIAL_ANATOMY; actual_sample_span_s=[0,40.5]; samples=325; valid_flow_intervals=323; cuts_s=[14.625]
+flow_norm_per_s_p50_p90_quantiles_over_time=[[0.04834,0.13794],[0.14635,0.3311],[0.22287,0.43481]]; face_box_center_xy_width_height_top_left_quantiles=[[0.4254,0.19598,0.28254,0.15893,0.23333,0.10268],[0.48412,0.45536,0.39683,0.22321,0.30952,0.36607],[0.52063,0.59197,0.43175,0.24286,0.34921,0.47054]]
+Q_SOURCE=MOTION_ENGINE/R004_QUANTITATIVE_DNA/QDNA_V071_V105.json blob=ae6c714ef92b86074cac7c4e03157f3a798502b1; render=NOT_RUN; performance=NOT_RUN
+
+END OF PACK — Truncated content -> LIMITED_RETRIEVAL. No actual image -> no final production QC.

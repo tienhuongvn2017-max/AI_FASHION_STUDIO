@@ -1,0 +1,51 @@
+RAW PRODUCTION PACK PRODUCT_SHOWCASE v1.0 | DERIVED SUBSET | NOT CANONICAL
+source_commit=656f815bd0b0e5fb860d13e0c70d596a5d5bc327
+verification_token=FASHION-PRODUCT_SHOWCASE-R1-1206
+SCOPE: Ưu tiên cổ, tay áo, thân, eo, gấu, chi tiết thực thấy; không ép nhảy.
+DESIGN ONLY. Inspect actual image first: product/crop/pose/visible anatomy/scene. Hard defect -> IMAGE_REPAIR_REQUIRED. Unknown SKU/identity/reference fidelity -> UNKNOWN. Preserve actual garment, identity, scene, framing; locked camera default; no new props or unseen footwork. FACE-FIRST when applicable: intentional expression and compatible action from frame 0, purposeful first 2s; no forced wink/smile/dance. Choose one compatible sequence, never force a source. Use exact timed source cues; relative t = source t - selected start; mark adaptation DESIGN. Grouped observations do NOT assign exact actions to sample times. No interpolation across cuts. Keep product visible. If no match report NO_COMPATIBLE_RECORD. Output copy-ready English video prompt (unless otherwise requested), no internal IDs/placeholders; receipt separately: pack version, source commit, chosen IDs/span/cues, adaptations, QC and limits. No Drive/other URL required; BACKGROUNDS/LOGS deferred. Flow is normalized image motion per second, not joint speed; face boxes are normalized image coordinates, not gaze; no anatomical tracking, verified beat map, exact replication, render or performance validation. No image -> no final image QC.
+COMMON_SOURCE=MOTION_ENGINE/R005_COMMON_DNA/COMMON_DNA.json blob=9b887cc8b9ff68d06c7134084c89eb94826cb91d
+MOTION_SOURCE=MOTION_ENGINE/V1.6.0_B014/MOTION_DNA.json blob=94091807ed6926b99d1cf94aa974ea314cc57860
+
+RECORD DNA-V132-DENSE03 | Trình diễn cận cổ áo rồi nơ và thân váy
+source=V132; category=["dress","flared_dress","accessories"]; purpose=["PRODUCT_DETAIL","PRODUCT_SHOWCASE"]; kind=SOURCE_SEQUENCE_REFINED
+span_s=[19.526237,22.508931]; boundary=SAMPLED_NOT_EXACT_ACTION_BOUNDARY; pose={"value":"Tay gần cổ/ngực, túi thấp","status":"OBSERVED"}; framing={"value":"Cận cổ–thân–gấu; đoạn có thể gồm cut","status":"OBSERVED"}
+OBSERVED TIMED CUES (source seconds):
+19.526237s | Tay gần cổ/ngực, túi thấp
+20.011792s | Cận cổ viền sáng, tay ngang ngực
+20.532029s | Cận cổ và hai nơ, tay gần vai
+21.017584s | Cận tay chạm vùng vai/cổ
+21.503139s | Cận thân trước, tay hạ xuống
+22.023376s | Cận hai nơ, tay ngang bụng
+22.508931s | Cận thân dưới, tay gần nơ
+COMMON: no exact-cue link selected; use original Motion/QDNA, do not claim COMMON motif evidence.
+QDNA=Q-DNA-V132-DENSE03; parent=DNA-V132-DENSE03; status=MEASURED_IMAGE_SIGNAL_PARTIAL_ANATOMY; actual_sample_span_s=[19.526237,22.439566]; samples=22; valid_flow_intervals=21; cuts_s=[]
+flow_norm_per_s_p50_p90_quantiles_over_time=[[0.03966,0.077],[0.15848,0.19915],[0.17468,0.22686]]; face_box_center_xy_width_height_top_left_quantiles=null
+Q_SOURCE=MOTION_ENGINE/R004_QUANTITATIVE_DNA/QDNA_V106_V140.json blob=530069ac9a7fdd43f509c7a860cf92a2156fa154; render=NOT_RUN; performance=NOT_RUN
+
+RECORD DNA-V131-DENSE01 | Xoay về chính diện và nâng nhẹ vải
+source=V131; category=["dress","party_dress","fitted_dress"]; purpose=["TRY_ON","PRODUCT_SHOWCASE"]; kind=SOURCE_SEQUENCE_REFINED
+span_s=[0,3.5]; boundary=SAMPLED_NOT_EXACT_ACTION_BOUNDARY; pose={"value":"Nghiêng thân, nhìn về camera, tay thấp","status":"OBSERVED"}; framing={"value":"Đầu đến dưới hông; không thấy chân","status":"OBSERVED"}
+OBSERVED TIMED CUES (source seconds):
+0s | Nghiêng thân, nhìn về camera, tay thấp
+0.5s | Nghiêng bên, mắt hạ, tay ở đùi
+1s | Chính diện, hai tay thấp giữ vải
+1.5s | Hai tay nắm nhẹ hai bên vải, cười
+2s | Giữ vải bên hông, tay kia hạ
+2.5s | Chính diện, hai tay thấp, cười
+3s | Mắt hạ, giữ nhẹ hai bên vải
+3.5s | Mắt hạ, tay thả ra bên
+COMMON exact cue links: CDNA-R005-015 FACE-FIRST: tay + mặt/hướng nhìn cùng mốc, t=[1.5,2.5] | CDNA-R005-004 cười, t=[1.5,2.5] | CDNA-R005-005 hướng nhìn camera, t=[0]
+QDNA=Q-DNA-V131-DENSE01; parent=DNA-V131-DENSE01; status=MEASURED_IMAGE_SIGNAL_PARTIAL_ANATOMY; actual_sample_span_s=[0,3.466667]; samples=27; valid_flow_intervals=26; cuts_s=[]
+flow_norm_per_s_p50_p90_quantiles_over_time=[[0.01412,0.14913],[0.07392,0.22927],[0.15099,0.32494]]; face_box_center_xy_width_height_top_left_quantiles=[[0.45238,0.19754,0.26984,0.15178,0.29762,0.11161],[0.48214,0.2154,0.29365,0.16518,0.34127,0.1317],[0.51984,0.21986,0.32143,0.1808,0.37302,0.14062]]
+Q_SOURCE=MOTION_ENGINE/R004_QUANTITATIVE_DNA/QDNA_V106_V140.json blob=530069ac9a7fdd43f509c7a860cf92a2156fa154; render=NOT_RUN; performance=NOT_RUN
+
+RECORD DNA-V008-E01 | Áo cardigan hồng, cúc sáng, váy/quần ngắn sáng; góc nghiêng và chính diện; cận cổ tay áo ở 7.5s.
+source=V008; category=["cardigan"]; purpose=["TRY_ON","PRODUCT_DETAIL"]; kind=SOURCE_EVENT_COARSE
+span_s=[0,17]; boundary=SAMPLED_NOT_EXACT; pose={"value":null,"status":"UNKNOWN"}; framing={"value":["cận cổ tay áo ở 7.5s"],"status":"OBSERVED"}
+GROUPED OBSERVATIONS: Áo cardigan hồng, cúc sáng, váy/quần ngắn sáng; góc nghiêng và chính diện; cận cổ tay áo ở 7.5s.; samples_s=[0,2.5,5,7.5,9.5,12,14.5,17]; per_pose_timestamp=null; Các mốc thuộc cùng nhóm quan sát; không gán từng hành động cho từng mốc nếu bản ghi không nêu.
+COMMON: no exact-cue link selected; use original Motion/QDNA, do not claim COMMON motif evidence.
+QDNA=Q-DNA-V008-E01; parent=DNA-V008-E01; status=MEASURED_IMAGE_SIGNAL_PARTIAL_ANATOMY; actual_sample_span_s=[0,16.933333]; samples=128; valid_flow_intervals=127; cuts_s=[]
+flow_norm_per_s_p50_p90_quantiles_over_time=[[0.00428,0.04194],[0.01713,0.11206],[0.08004,0.31011]]; face_box_center_xy_width_height_top_left_quantiles=[[0.45278,0.23906,0.23889,0.13438,0.29444,0.15625],[0.4762,0.2567,0.26587,0.14956,0.34921,0.18304],[0.51151,0.27857,0.31746,0.17857,0.3881,0.20982]]
+Q_SOURCE=MOTION_ENGINE/R004_QUANTITATIVE_DNA/QDNA_V001_V035.json blob=f6f1d097e1d1094d19abfa46f4cb1110ef3c2467; render=NOT_RUN; performance=NOT_RUN
+
+END OF PACK — Truncated content -> LIMITED_RETRIEVAL. No actual image -> no final production QC.
