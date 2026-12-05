@@ -1,0 +1,66 @@
+{
+  "id": "MODEL_012",
+  "name": "Khánh Linh",
+  "age": "25–34",
+  "gender": "female",
+  "body": "slim_straight_candidate",
+  "look": "Tóc pixie ngắn, nét mặt sắc, biểu cảm điềm tĩnh",
+  "style": "cool, modern",
+  "products": [
+    "streetwear",
+    "denim",
+    "blazer",
+    "office",
+    "bottom"
+  ],
+  "age_is_design_not_inferred_age": true,
+  "size_and_measurements": "UNKNOWN; require verified SKU size and fit",
+  "identity_lock": [
+    "face structure",
+    "body silhouette",
+    "age appearance",
+    "reference ID"
+  ],
+  "flex": [
+    "hair approved variants",
+    "makeup",
+    "wardrobe",
+    "expression",
+    "accessories",
+    "camera",
+    "motion"
+  ],
+  "motion_policy": "Adapt to ability, character and garment, not age/body stereotypes; no motion validated.",
+  "expression_profile": {
+    "neutral": "relaxed gaze",
+    "warm": "natural smile",
+    "interest": "brief brow raise or head tilt",
+    "playful": "optional light hand cue",
+    "ending": "product visible"
+  },
+  "motion_source_dna": [
+    "DNA-V107-DENSE01",
+    "DNA-V171-DENSE01",
+    "DNA-V132-DENSE02"
+  ],
+  "accessory_default": "NONE",
+  "validation": {
+    "still_visual_review": false,
+    "identity_consistency_quantified": false,
+    "render_tested": false,
+    "commercial_validated": false
+  },
+  "reference_prompt": "Create a single photorealistic turnaround sheet for MODEL_012, using only the selected casting face as identity anchor. Fictional adult Vietnamese-looking female, design age 25–34, body target slim_straight_candidate, Tóc pixie ngắn, nét mặt sắc, biểu cảm điềm tĩnh. Keep same face, skin appearance, body shape and hair across large headshot, full-body front, three-quarter, profile and rear; five expression portraits neutral, soft smile, genuine smile, interest, playful if appropriate. Neutral studio, opaque plain tee and trousers, both feet visible, no accessories, no infographic, no other people. Do not infer measurements or force height/size from casting image. Verify intended proportions before approval.",
+  "version": "2.1.0",
+  "status": "CASTING_CANDIDATE_NEEDS_FULL_SHEET",
+  "casting": {
+    "board": "CASTING_BOARD_B001.png",
+    "card": "MODEL_012/CASTING_CARD.png",
+    "face_crop": "MODEL_012/CASTING_FACE_CROP.png",
+    "appearance_observed": "Tóc pixie ngắn, nét mặt sắc, biểu cảm điềm tĩnh",
+    "design_age": "25–34",
+    "body_target": "slim_straight_candidate",
+    "image_review": "PASS_CASTING_ONLY",
+    "limitations": "Single generated composite, small full-body view, identity across views not verified; not canonical reference; no render test."
+  }
+}

@@ -1,0 +1,710 @@
+{
+  "version": "R005.1",
+  "entries": [
+    {
+      "COMMON_DNA_ID": "CDNA-R005-021",
+      "NAME": "Cặp V107/V112 — chuỗi 12 mốc",
+      "TYPE": "SIMILARITY_FAMILY",
+      "PRIORITY": "HIGH",
+      "EVIDENCE_STATUS": "SOURCE_DESCRIPTIVE_NOT_PERFORMANCE_VALIDATED",
+      "SOURCE_VIDEO_IDS": [
+        "V107",
+        "V112"
+      ],
+      "SOURCE_COUNT": 2,
+      "INDEPENDENT_SOURCE_COUNT": null,
+      "EVIDENCE": {
+        "ids": [
+          "V107",
+          "V112"
+        ],
+        "kind": "identical recorded 12 pose cues at 0-5.5s; possible shared choreography/audio; not independent evidence",
+        "relation_record": {
+          "a": "V107",
+          "b": "V112",
+          "relation": "POSSIBLE_SHARED_CHOREOGRAPHY_AND_AUDIO",
+          "screening": {
+            "pair": [
+              "V107",
+              "V112"
+            ],
+            "audio_corr_first_10s_max_abs_lag_0_5s": 0.96575,
+            "lag_s": 0.084125,
+            "phash_same_index_mean": 28.075,
+            "status": "SOURCE_RELATION_UNVERIFIED"
+          },
+          "confirmed_independent": false,
+          "confirmed_duplicate": false,
+          "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Four 4s windows agree; paired pose samples; footage unverified."
+        },
+        "poses": [
+          {
+            "source_s": 0.0,
+            "relative_s": 0.0,
+            "observed_pose_and_coordination": "Hai tay tạo hình ngón gần miệng, đầu lệch",
+            "status": "OBSERVED"
+          },
+          {
+            "source_s": 0.5,
+            "relative_s": 0.5,
+            "observed_pose_and_coordination": "Ngón tay gần môi, môi tròn",
+            "status": "OBSERVED"
+          },
+          {
+            "source_s": 1.0,
+            "relative_s": 1.0,
+            "observed_pose_and_coordination": "Hai tay dựng gần má, nhìn máy",
+            "status": "OBSERVED"
+          },
+          {
+            "source_s": 1.5,
+            "relative_s": 1.5,
+            "observed_pose_and_coordination": "Một lòng bàn tay mở cạnh mặt, một tay ngang ngực, cười",
+            "status": "OBSERVED"
+          },
+          {
+            "source_s": 2.0,
+            "relative_s": 2.0,
+            "observed_pose_and_coordination": "Đổi bên lòng bàn tay mở, tay ngang dưới",
+            "status": "OBSERVED"
+          },
+          {
+            "source_s": 2.5,
+            "relative_s": 2.5,
+            "observed_pose_and_coordination": "Hai ngón trỏ giơ cạnh má, cười",
+            "status": "OBSERVED"
+          },
+          {
+            "source_s": 3.0,
+            "relative_s": 3.0,
+            "observed_pose_and_coordination": "Một lòng bàn tay ngang, một bàn tay dựng, mắt khép",
+            "status": "OBSERVED"
+          },
+          {
+            "source_s": 3.5,
+            "relative_s": 3.5,
+            "observed_pose_and_coordination": "Một lòng bàn tay ngang đỡ tay dựng, cười",
+            "status": "OBSERVED"
+          },
+          {
+            "source_s": 4.0,
+            "relative_s": 4.0,
+            "observed_pose_and_coordination": "Hai tay chỉ về má, miệng mở",
+            "status": "OBSERVED"
+          },
+          {
+            "source_s": 4.5,
+            "relative_s": 4.5,
+            "observed_pose_and_coordination": "Giữ chỉ má, nhìn máy",
+            "status": "OBSERVED"
+          },
+          {
+            "source_s": 5.0,
+            "relative_s": 5.0,
+            "observed_pose_and_coordination": "Hai tay tạo hình tròn gần ngực, mắt khép",
+            "status": "OBSERVED"
+          },
+          {
+            "source_s": 5.5,
+            "relative_s": 5.5,
+            "observed_pose_and_coordination": "Hai bàn tay mở gần mặt, một tay dựng",
+            "status": "OBSERVED"
+          }
+        ]
+      },
+      "EXACT_OBSERVED_CUES": [
+        {
+          "source_s": 0.0,
+          "relative_s": 0.0,
+          "observed_pose_and_coordination": "Hai tay tạo hình ngón gần miệng, đầu lệch",
+          "status": "OBSERVED"
+        },
+        {
+          "source_s": 0.5,
+          "relative_s": 0.5,
+          "observed_pose_and_coordination": "Ngón tay gần môi, môi tròn",
+          "status": "OBSERVED"
+        },
+        {
+          "source_s": 1.0,
+          "relative_s": 1.0,
+          "observed_pose_and_coordination": "Hai tay dựng gần má, nhìn máy",
+          "status": "OBSERVED"
+        },
+        {
+          "source_s": 1.5,
+          "relative_s": 1.5,
+          "observed_pose_and_coordination": "Một lòng bàn tay mở cạnh mặt, một tay ngang ngực, cười",
+          "status": "OBSERVED"
+        },
+        {
+          "source_s": 2.0,
+          "relative_s": 2.0,
+          "observed_pose_and_coordination": "Đổi bên lòng bàn tay mở, tay ngang dưới",
+          "status": "OBSERVED"
+        },
+        {
+          "source_s": 2.5,
+          "relative_s": 2.5,
+          "observed_pose_and_coordination": "Hai ngón trỏ giơ cạnh má, cười",
+          "status": "OBSERVED"
+        },
+        {
+          "source_s": 3.0,
+          "relative_s": 3.0,
+          "observed_pose_and_coordination": "Một lòng bàn tay ngang, một bàn tay dựng, mắt khép",
+          "status": "OBSERVED"
+        },
+        {
+          "source_s": 3.5,
+          "relative_s": 3.5,
+          "observed_pose_and_coordination": "Một lòng bàn tay ngang đỡ tay dựng, cười",
+          "status": "OBSERVED"
+        },
+        {
+          "source_s": 4.0,
+          "relative_s": 4.0,
+          "observed_pose_and_coordination": "Hai tay chỉ về má, miệng mở",
+          "status": "OBSERVED"
+        },
+        {
+          "source_s": 4.5,
+          "relative_s": 4.5,
+          "observed_pose_and_coordination": "Giữ chỉ má, nhìn máy",
+          "status": "OBSERVED"
+        },
+        {
+          "source_s": 5.0,
+          "relative_s": 5.0,
+          "observed_pose_and_coordination": "Hai tay tạo hình tròn gần ngực, mắt khép",
+          "status": "OBSERVED"
+        },
+        {
+          "source_s": 5.5,
+          "relative_s": 5.5,
+          "observed_pose_and_coordination": "Hai bàn tay mở gần mặt, một tay dựng",
+          "status": "OBSERVED"
+        }
+      ],
+      "RETRIEVAL_CANDIDATES": [
+        {
+          "QDNA_ID": "Q-DNA-V107-E01",
+          "parent": "DNA-V107-E01",
+          "video_id": "V107",
+          "span_s": [
+            0.0,
+            19.8667
+          ],
+          "file": "QDNA_V106_V140.json",
+          "record_kind": "SOURCE_EVENT_COARSE"
+        },
+        {
+          "QDNA_ID": "Q-DNA-V107-E02",
+          "parent": "DNA-V107-E02",
+          "video_id": "V107",
+          "span_s": [
+            0.0,
+            5.5
+          ],
+          "file": "QDNA_V106_V140.json",
+          "record_kind": "SOURCE_EVENT_COARSE"
+        },
+        {
+          "QDNA_ID": "Q-DNA-V107-DENSE01",
+          "parent": "DNA-V107-DENSE01",
+          "video_id": "V107",
+          "span_s": [
+            0.0,
+            5.5
+          ],
+          "file": "QDNA_V106_V140.json",
+          "record_kind": "SOURCE_SEQUENCE_REFINED"
+        },
+        {
+          "QDNA_ID": "Q-DNA-V107-M01",
+          "parent": "DNA-V107-M01",
+          "video_id": "V107",
+          "span_s": [
+            0.0,
+            1.5
+          ],
+          "file": "QDNA_V106_V140.json",
+          "record_kind": "SOURCE_MOTIF_REFINED"
+        },
+        {
+          "QDNA_ID": "Q-DNA-V107-M02",
+          "parent": "DNA-V107-M02",
+          "video_id": "V107",
+          "span_s": [
+            2.0,
+            3.5
+          ],
+          "file": "QDNA_V106_V140.json",
+          "record_kind": "SOURCE_MOTIF_REFINED"
+        },
+        {
+          "QDNA_ID": "Q-DNA-V107-M03",
+          "parent": "DNA-V107-M03",
+          "video_id": "V107",
+          "span_s": [
+            4.0,
+            5.5
+          ],
+          "file": "QDNA_V106_V140.json",
+          "record_kind": "SOURCE_MOTIF_REFINED"
+        },
+        {
+          "QDNA_ID": "Q-DNA-V112-E01",
+          "parent": "DNA-V112-E01",
+          "video_id": "V112",
+          "span_s": [
+            0.0,
+            19.8667
+          ],
+          "file": "QDNA_V106_V140.json",
+          "record_kind": "SOURCE_EVENT_COARSE"
+        },
+        {
+          "QDNA_ID": "Q-DNA-V112-E02",
+          "parent": "DNA-V112-E02",
+          "video_id": "V112",
+          "span_s": [
+            0.0,
+            5.5
+          ],
+          "file": "QDNA_V106_V140.json",
+          "record_kind": "SOURCE_EVENT_COARSE"
+        },
+        {
+          "QDNA_ID": "Q-DNA-V112-DENSE01",
+          "parent": "DNA-V112-DENSE01",
+          "video_id": "V112",
+          "span_s": [
+            0.0,
+            5.5
+          ],
+          "file": "QDNA_V106_V140.json",
+          "record_kind": "SOURCE_SEQUENCE_REFINED"
+        },
+        {
+          "QDNA_ID": "Q-DNA-V112-M01",
+          "parent": "DNA-V112-M01",
+          "video_id": "V112",
+          "span_s": [
+            0.0,
+            1.5
+          ],
+          "file": "QDNA_V106_V140.json",
+          "record_kind": "SOURCE_MOTIF_REFINED"
+        },
+        {
+          "QDNA_ID": "Q-DNA-V112-M02",
+          "parent": "DNA-V112-M02",
+          "video_id": "V112",
+          "span_s": [
+            2.0,
+            3.5
+          ],
+          "file": "QDNA_V106_V140.json",
+          "record_kind": "SOURCE_MOTIF_REFINED"
+        },
+        {
+          "QDNA_ID": "Q-DNA-V112-M03",
+          "parent": "DNA-V112-M03",
+          "video_id": "V112",
+          "span_s": [
+            4.0,
+            5.5
+          ],
+          "file": "QDNA_V106_V140.json",
+          "record_kind": "SOURCE_MOTIF_REFINED"
+        }
+      ],
+      "PRODUCTION_STATUS": "PROMPT_DESIGNED_NOT_RENDER_TESTED",
+      "PRODUCTION_RULE": "Truy xuất cả hai timeline 0–5,5s, chọn một bản tham chiếu thích hợp. Giữ thứ tự cue, thích nghi tay/mặt và khung theo SKU; không tính hai lần độc lập.",
+      "APPLICABILITY": "Nguồn có pose/crop/character tương thích.",
+      "AVOID": "Không xem cùng nhạc hoặc cùng ghi chú là footage độc lập hay cùng motion capture.",
+      "QUALITY_GATE": "So cue và QDNA từng nguồn; kiểm tra render thực tế.",
+      "VALIDATION_STATUS": "NOT_RUN",
+      "PERFORMANCE_STATUS": "UNVERIFIED",
+      "RETRIEVAL_NOTE": "RETRIEVAL_CANDIDATES are source-linked candidates; inspect actual record and span before use. EXACT_OBSERVED_CUES are sampled annotations, not tracked trajectories. Shared footage/creator not resolved."
+    },
+    {
+      "COMMON_DNA_ID": "CDNA-R005-022",
+      "NAME": "Cặp V312/V331 — motif hông/cằm/trán/cổ tay",
+      "TYPE": "SIMILARITY_FAMILY",
+      "PRIORITY": "HIGH",
+      "EVIDENCE_STATUS": "SOURCE_DESCRIPTIVE_NOT_PERFORMANCE_VALIDATED",
+      "SOURCE_VIDEO_IDS": [
+        "V312",
+        "V331"
+      ],
+      "SOURCE_COUNT": 2,
+      "INDEPENDENT_SOURCE_COUNT": null,
+      "EVIDENCE": {
+        "ids": [
+          "V312",
+          "V331"
+        ],
+        "kind": "similar hip/chin, smile, forehead, crossed wrists and open hands; first audio <=8s correlation proxy",
+        "relation_record": {
+          "a": "V312",
+          "b": "V331",
+          "relation": "SOURCE_RELATION_UNVERIFIED",
+          "confirmed_independent": false,
+          "confirmed_duplicate": false,
+          "screening": {
+            "waveform_r_proxy": 0.9956908738338671,
+            "lag_samples_8khz": 0,
+            "method": "first <=8s mono 8kHz centered waveform correlation ±0.5s, global norm; no speed or pitch search"
+          }
+        }
+      },
+      "EXACT_OBSERVED_CUES": [],
+      "RETRIEVAL_CANDIDATES": [
+        {
+          "QDNA_ID": "Q-DNA-V312-SAMPLE01",
+          "parent": "DNA-V312-SAMPLE01",
+          "video_id": "V312",
+          "span_s": [
+            0.0,
+            14.75
+          ],
+          "file": "QDNA_V281_V315.json",
+          "record_kind": "SOURCE_EVENT_COARSE"
+        },
+        {
+          "QDNA_ID": "Q-DNA-V331-SAMPLE01",
+          "parent": "DNA-V331-SAMPLE01",
+          "video_id": "V331",
+          "span_s": [
+            0.0,
+            9.75
+          ],
+          "file": "QDNA_V316_V345.json",
+          "record_kind": "SOURCE_EVENT_COARSE"
+        }
+      ],
+      "PRODUCTION_STATUS": "PROMPT_DESIGNED_NOT_RENDER_TESTED",
+      "PRODUCTION_RULE": "Lấy timeline riêng từng nguồn, so thứ tự hông → gần cằm → gần trán → cổ tay theo cue thật; chỉ ghép phần tương thích.",
+      "APPLICABILITY": "Nguồn có pose/crop/character tương thích.",
+      "AVOID": "Không xem cùng nhạc hoặc cùng ghi chú là footage độc lập hay cùng motion capture.",
+      "QUALITY_GATE": "So cue và QDNA từng nguồn; kiểm tra render thực tế.",
+      "VALIDATION_STATUS": "NOT_RUN",
+      "PERFORMANCE_STATUS": "UNVERIFIED",
+      "RETRIEVAL_NOTE": "RETRIEVAL_CANDIDATES are source-linked candidates; inspect actual record and span before use. EXACT_OBSERVED_CUES are sampled annotations, not tracked trajectories. Shared footage/creator not resolved."
+    },
+    {
+      "COMMON_DNA_ID": "CDNA-R005-023",
+      "NAME": "Nhóm V137/V321/V340 — giao tiếp bằng tay/mặt",
+      "TYPE": "SIMILARITY_FAMILY",
+      "PRIORITY": "HIGH",
+      "EVIDENCE_STATUS": "SOURCE_DESCRIPTIVE_NOT_PERFORMANCE_VALIDATED",
+      "SOURCE_VIDEO_IDS": [
+        "V137",
+        "V321",
+        "V340"
+      ],
+      "SOURCE_COUNT": 3,
+      "INDEPENDENT_SOURCE_COUNT": null,
+      "EVIDENCE": {
+        "ids": [
+          "V137",
+          "V321",
+          "V340"
+        ],
+        "kind": "different sequences sharing hand-face communication; not exact motion matches"
+      },
+      "EXACT_OBSERVED_CUES": [],
+      "RETRIEVAL_CANDIDATES": [
+        {
+          "QDNA_ID": "Q-DNA-V137-SAMPLE01",
+          "parent": "DNA-V137-SAMPLE01",
+          "video_id": "V137",
+          "span_s": [
+            0.0,
+            9.1
+          ],
+          "file": "QDNA_V106_V140.json",
+          "record_kind": "SOURCE_EVENT_COARSE"
+        },
+        {
+          "QDNA_ID": "Q-DNA-V137-DENSE01",
+          "parent": "DNA-V137-DENSE01",
+          "video_id": "V137",
+          "span_s": [
+            1.0,
+            4.0
+          ],
+          "file": "QDNA_V106_V140.json",
+          "record_kind": "SOURCE_SEQUENCE_REFINED"
+        },
+        {
+          "QDNA_ID": "Q-DNA-V137-M01",
+          "parent": "DNA-V137-M01",
+          "video_id": "V137",
+          "span_s": [
+            1.0,
+            2.5
+          ],
+          "file": "QDNA_V106_V140.json",
+          "record_kind": "SOURCE_MOTIF_REFINED"
+        },
+        {
+          "QDNA_ID": "Q-DNA-V137-M02",
+          "parent": "DNA-V137-M02",
+          "video_id": "V137",
+          "span_s": [
+            2.5,
+            4.0
+          ],
+          "file": "QDNA_V106_V140.json",
+          "record_kind": "SOURCE_MOTIF_REFINED"
+        },
+        {
+          "QDNA_ID": "Q-DNA-V321-SAMPLE01",
+          "parent": "DNA-V321-SAMPLE01",
+          "video_id": "V321",
+          "span_s": [
+            0.0,
+            19.75
+          ],
+          "file": "QDNA_V316_V345.json",
+          "record_kind": "SOURCE_EVENT_COARSE"
+        },
+        {
+          "QDNA_ID": "Q-DNA-V321-DENSE01",
+          "parent": "DNA-V321-DENSE01",
+          "video_id": "V321",
+          "span_s": [
+            5.0,
+            8.0
+          ],
+          "file": "QDNA_V316_V345.json",
+          "record_kind": "SOURCE_SEQUENCE_REFINED"
+        },
+        {
+          "QDNA_ID": "Q-DNA-V340-SAMPLE01",
+          "parent": "DNA-V340-SAMPLE01",
+          "video_id": "V340",
+          "span_s": [
+            0.0,
+            14.25
+          ],
+          "file": "QDNA_V316_V345.json",
+          "record_kind": "SOURCE_EVENT_COARSE"
+        },
+        {
+          "QDNA_ID": "Q-DNA-V340-DENSE01",
+          "parent": "DNA-V340-DENSE01",
+          "video_id": "V340",
+          "span_s": [
+            3.0,
+            6.0
+          ],
+          "file": "QDNA_V316_V345.json",
+          "record_kind": "SOURCE_SEQUENCE_REFINED"
+        }
+      ],
+      "PRODUCTION_STATUS": "PROMPT_DESIGNED_NOT_RENDER_TESTED",
+      "PRODUCTION_RULE": "Chọn một trong các chuỗi thực tế; có thể thay sắc thái và cử chỉ theo character, không khẳng định cùng vũ đạo.",
+      "APPLICABILITY": "Nguồn có pose/crop/character tương thích.",
+      "AVOID": "Không xem cùng nhạc hoặc cùng ghi chú là footage độc lập hay cùng motion capture.",
+      "QUALITY_GATE": "So cue và QDNA từng nguồn; kiểm tra render thực tế.",
+      "VALIDATION_STATUS": "NOT_RUN",
+      "PERFORMANCE_STATUS": "UNVERIFIED",
+      "RETRIEVAL_NOTE": "RETRIEVAL_CANDIDATES are source-linked candidates; inspect actual record and span before use. EXACT_OBSERVED_CUES are sampled annotations, not tracked trajectories. Shared footage/creator not resolved."
+    },
+    {
+      "COMMON_DNA_ID": "CDNA-R005-024",
+      "NAME": "Nhóm V076/V093/V104/V340/V341 — tạo tim",
+      "TYPE": "SIMILARITY_FAMILY",
+      "PRIORITY": "HIGH",
+      "EVIDENCE_STATUS": "SOURCE_DESCRIPTIVE_NOT_PERFORMANCE_VALIDATED",
+      "SOURCE_VIDEO_IDS": [
+        "V076",
+        "V093",
+        "V104",
+        "V340",
+        "V341"
+      ],
+      "SOURCE_COUNT": 5,
+      "INDEPENDENT_SOURCE_COUNT": null,
+      "EVIDENCE": {
+        "ids": [
+          "V076",
+          "V093",
+          "V104",
+          "V340",
+          "V341"
+        ],
+        "kind": "heart gestures adapted to different outfits, not same choreography"
+      },
+      "EXACT_OBSERVED_CUES": [],
+      "RETRIEVAL_CANDIDATES": [
+        {
+          "QDNA_ID": "Q-DNA-V076-E01",
+          "parent": "DNA-V076-E01",
+          "video_id": "V076",
+          "span_s": [
+            0.0,
+            9.5667
+          ],
+          "file": "QDNA_V071_V105.json",
+          "record_kind": "SOURCE_EVENT_COARSE"
+        },
+        {
+          "QDNA_ID": "Q-DNA-V076-DENSE01",
+          "parent": "DNA-V076-DENSE01",
+          "video_id": "V076",
+          "span_s": [
+            0.0,
+            5.5
+          ],
+          "file": "QDNA_V071_V105.json",
+          "record_kind": "SOURCE_SEQUENCE_REFINED"
+        },
+        {
+          "QDNA_ID": "Q-DNA-V076-M01",
+          "parent": "DNA-V076-M01",
+          "video_id": "V076",
+          "span_s": [
+            0.0,
+            1.5
+          ],
+          "file": "QDNA_V071_V105.json",
+          "record_kind": "SOURCE_MOTIF_REFINED"
+        },
+        {
+          "QDNA_ID": "Q-DNA-V076-M02",
+          "parent": "DNA-V076-M02",
+          "video_id": "V076",
+          "span_s": [
+            2.0,
+            3.5
+          ],
+          "file": "QDNA_V071_V105.json",
+          "record_kind": "SOURCE_MOTIF_REFINED"
+        },
+        {
+          "QDNA_ID": "Q-DNA-V076-M03",
+          "parent": "DNA-V076-M03",
+          "video_id": "V076",
+          "span_s": [
+            4.0,
+            5.5
+          ],
+          "file": "QDNA_V071_V105.json",
+          "record_kind": "SOURCE_MOTIF_REFINED"
+        },
+        {
+          "QDNA_ID": "Q-DNA-V093-E01",
+          "parent": "DNA-V093-E01",
+          "video_id": "V093",
+          "span_s": [
+            0.0,
+            19.83333
+          ],
+          "file": "QDNA_V071_V105.json",
+          "record_kind": "SOURCE_EVENT_COARSE"
+        },
+        {
+          "QDNA_ID": "Q-DNA-V104-E01",
+          "parent": "DNA-V104-E01",
+          "video_id": "V104",
+          "span_s": [
+            0.0,
+            14.9333
+          ],
+          "file": "QDNA_V071_V105.json",
+          "record_kind": "SOURCE_EVENT_COARSE"
+        },
+        {
+          "QDNA_ID": "Q-DNA-V104-DENSE01",
+          "parent": "DNA-V104-DENSE01",
+          "video_id": "V104",
+          "span_s": [
+            0.0,
+            5.5
+          ],
+          "file": "QDNA_V071_V105.json",
+          "record_kind": "SOURCE_SEQUENCE_REFINED"
+        },
+        {
+          "QDNA_ID": "Q-DNA-V104-M01",
+          "parent": "DNA-V104-M01",
+          "video_id": "V104",
+          "span_s": [
+            0.0,
+            1.5
+          ],
+          "file": "QDNA_V071_V105.json",
+          "record_kind": "SOURCE_MOTIF_REFINED"
+        },
+        {
+          "QDNA_ID": "Q-DNA-V104-M02",
+          "parent": "DNA-V104-M02",
+          "video_id": "V104",
+          "span_s": [
+            2.0,
+            3.5
+          ],
+          "file": "QDNA_V071_V105.json",
+          "record_kind": "SOURCE_MOTIF_REFINED"
+        },
+        {
+          "QDNA_ID": "Q-DNA-V104-M03",
+          "parent": "DNA-V104-M03",
+          "video_id": "V104",
+          "span_s": [
+            4.0,
+            5.5
+          ],
+          "file": "QDNA_V071_V105.json",
+          "record_kind": "SOURCE_MOTIF_REFINED"
+        },
+        {
+          "QDNA_ID": "Q-DNA-V340-SAMPLE01",
+          "parent": "DNA-V340-SAMPLE01",
+          "video_id": "V340",
+          "span_s": [
+            0.0,
+            14.25
+          ],
+          "file": "QDNA_V316_V345.json",
+          "record_kind": "SOURCE_EVENT_COARSE"
+        },
+        {
+          "QDNA_ID": "Q-DNA-V340-DENSE01",
+          "parent": "DNA-V340-DENSE01",
+          "video_id": "V340",
+          "span_s": [
+            3.0,
+            6.0
+          ],
+          "file": "QDNA_V316_V345.json",
+          "record_kind": "SOURCE_SEQUENCE_REFINED"
+        },
+        {
+          "QDNA_ID": "Q-DNA-V341-SAMPLE01",
+          "parent": "DNA-V341-SAMPLE01",
+          "video_id": "V341",
+          "span_s": [
+            0.0,
+            14.75
+          ],
+          "file": "QDNA_V316_V345.json",
+          "record_kind": "SOURCE_EVENT_COARSE"
+        }
+      ],
+      "PRODUCTION_STATUS": "PROMPT_DESIGNED_NOT_RENDER_TESTED",
+      "PRODUCTION_RULE": "Chọn biến thể tim tay/ngón có bằng chứng, phù hợp tay rảnh và không che sản phẩm; không ép cùng timeline.",
+      "APPLICABILITY": "Nguồn có pose/crop/character tương thích.",
+      "AVOID": "Không xem cùng nhạc hoặc cùng ghi chú là footage độc lập hay cùng motion capture.",
+      "QUALITY_GATE": "So cue và QDNA từng nguồn; kiểm tra render thực tế.",
+      "VALIDATION_STATUS": "NOT_RUN",
+      "PERFORMANCE_STATUS": "UNVERIFIED",
+      "RETRIEVAL_NOTE": "RETRIEVAL_CANDIDATES are source-linked candidates; inspect actual record and span before use. EXACT_OBSERVED_CUES are sampled annotations, not tracked trajectories. Shared footage/creator not resolved."
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+RP-B013: Process all accessible unregistered MP4 after UP XONG; 4Hz sampling timestamps approximate; four annotated windows per video, not exact cues; dense native PTS used for three focus sequences. Keep variant transitions separate under occlusion. No verified retention, beat, pose or render. View counts screenshot is only a provisional visual match, never retention.

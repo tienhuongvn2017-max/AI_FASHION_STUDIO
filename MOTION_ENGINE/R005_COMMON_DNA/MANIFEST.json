@@ -1,0 +1,41 @@
+{
+  "version": "R005.1",
+  "files": {
+    "AUDIT.json": {
+      "sha256": "045cfe85921887919993cea50909bd60bd4a272c8343d1d4e6d1747bb8f99bdb",
+      "bytes": 477
+    },
+    "CHECKPOINT.json": {
+      "sha256": "3157b05c8f9bc6a1246a1905f657da1844ee779043fdab2fca58e496b243f6ed",
+      "bytes": 443
+    },
+    "COMMON_COMPILER.txt": {
+      "sha256": "b4ce609ebcca23af8cd6c86fccb542d2bd53d6f67ce2832d10297a83514bb4e8",
+      "bytes": 3776
+    },
+    "COMMON_DNA.json": {
+      "sha256": "6a9732cedfb580c0de31ca7a17867823409699fdf2b1f0980d4f9ee6c5156ebd",
+      "bytes": 668882
+    },
+    "COMMON_DNA_REGISTRY.json": {
+      "sha256": "aac518e482912ba06345b45648a1b7e03ef1bec2e0a480466d7d85fdca9a9162",
+      "bytes": 41693
+    },
+    "COMMON_EXPERIMENT_BACKLOG.json": {
+      "sha256": "f3437e6591c676a9e91bec686599279291fee8e1ce2205648e49c4cd028452df",
+      "bytes": 2159
+    },
+    "COMMON_QUANTITATIVE_PROFILES.json": {
+      "sha256": "f42fb6e728c928649a7c901efc748a85ef1f0e811aaea3f0b6aaaed0d3c2637c",
+      "bytes": 271291
+    },
+    "COMMON_SIMILARITY_FAMILIES.json": {
+      "sha256": "422501e89c7f72f14da40166710bba6d6d7a4d609fee050ad94bfef4a08b5241",
+      "bytes": 22706
+    },
+    "R005_COMMON_PATTERN_RESEARCH.json": {
+      "sha256": "517a93aad1ae9047f35ad07f7739ac67b2c4d400328347e580c51160935f9d0b",
+      "bytes": 82762
+    }
+  }
+}

@@ -1,0 +1,1 @@
+RP-B012: Khóa họa tiết và lớp trong khi tay tiến sát ống kính rồi thu về; không quy sai phối cảnh thành lỗi giải phẫu. Tách cue cổ tay khỏi tay áo loe trong mờ, không suy thông số vật lý. Kiểm tra registry theo SHA-256; 8 file trùng không cấp ID. 77 file tồn đọng giữ nguyên.

@@ -1,0 +1,89 @@
+{
+  "id": "MODEL_007",
+  "name": "Bảo Vy",
+  "age": "30–42",
+  "gender": "female",
+  "body": "plus_size",
+  "look": "Tóc bob đen ngang vai, da tông ấm, mặt tròn mềm, bắp tay và bụng/hông đầy đặn tự nhiên; không ép eo.",
+  "style": "Vui vẻ, gần gũi, chic",
+  "products": [
+    "plus_size",
+    "top",
+    "bottom",
+    "wrap_dress",
+    "office",
+    "casual",
+    "set"
+  ],
+  "motion": [
+    "NV01",
+    "NV03",
+    "NV04",
+    "NV05"
+  ],
+  "energy": "adjustable",
+  "accessories": [
+    "small studs",
+    "simple bag only if needed"
+  ],
+  "status": "CASTING_CANDIDATE_NEEDS_FULL_SHEET",
+  "design": "Fictional adult Vietnamese woman around 36, clearly plus-size with naturally full upper arms, abdomen and hips, broad soft silhouette retained in front side and back, distinct dark bob, warm approachable smile, plain opaque light tee and straight dark trousers. No waist cinching, no slimming between views.",
+  "version": "2.1.0",
+  "age_is_design_not_inferred_age": true,
+  "size_and_measurements": "UNKNOWN — verify SKU size chart and actual fit reference; do not assign kg/cm from image",
+  "identity_lock": [
+    "face structure",
+    "skin appearance",
+    "body silhouette/proportions",
+    "age appearance",
+    "reference ID"
+  ],
+  "flex": [
+    "hair only within approved variants",
+    "makeup",
+    "wardrobe",
+    "expression",
+    "accessory state",
+    "camera",
+    "motion"
+  ],
+  "framing": {
+    "top": "knee-up / waist-up, enough neckline and hem; show arms",
+    "bottom": "waist-to-shoes / full body; keep waistband, inseam silhouette and feet visible",
+    "bodycon": "3/4 to full, front/side/back as separate shots, no body morph",
+    "face_hook": "brief close then return to product"
+  },
+  "motion_policy": "Energy, amplitude and pace adjustable to ability and garment; no assumption age or size prevents dancing. Source motions are suggestions not verified for this identity.",
+  "motion_source_dna": [
+    "DNA-V107-DENSE01",
+    "DNA-V171-DENSE01",
+    "DNA-V131-DENSE02",
+    "DNA-V132-DENSE02"
+  ],
+  "expression_profile": {
+    "neutral": "relaxed face, gaze camera",
+    "warm": "soft smile then natural open smile",
+    "interest": "slight eyebrow raise and head tilt",
+    "playful": "optional brief wink or gesture only if personality fits",
+    "ending": "return to natural product-visible stance",
+    "status": "DESIGNED_NOT_RENDER_TESTED"
+  },
+  "accessory_default": "NONE in identity refs; optional after product lock; per-shot ID state",
+  "validation": {
+    "still_visual_review": false,
+    "identity_consistency_quantified": false,
+    "render_tested": false,
+    "commercial_validated": false
+  },
+  "reference_prompt": "Fictional adult Vietnamese woman around 36, clearly plus-size with naturally full upper arms, abdomen and hips, broad soft silhouette retained in front side and back, distinct dark bob, warm approachable smile, plain opaque light tee and straight dark trousers. No waist cinching, no slimming between views. Single independent photorealistic character sheet, neutral studio background, one large unobstructed portrait and four full-body views front, 3/4, side, rear. Five closeups neutral, soft smile, genuine joyful smile, surprised, playful. Hands relaxed, both feet shown. Same facial identity, body size, hairstyle, clothing and lighting throughout. No infographic, no unrelated people, no accessories, no measurement claims. Label MODEL_007.",
+  "casting": {
+    "board": "CASTING_BOARD_B001.png",
+    "card": "MODEL_007/CASTING_CARD.png",
+    "face_crop": "MODEL_007/CASTING_FACE_CROP.png",
+    "appearance_observed": "Mặt tròn, tóc bob đen, má đầy, nụ cười rộng",
+    "design_age": "30–42",
+    "body_target": "plus_size",
+    "image_review": "PASS_CASTING_ONLY",
+    "limitations": "Single generated composite, small full-body view, identity across views not verified; not canonical reference; no render test."
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "MODEL_009",
+  "name": "Minh Khang",
+  "age": "24–32",
+  "gender": "male",
+  "body": "balanced_male",
+  "look": "Tóc đen ngắn gọn, mặt góc cạnh nhẹ, da tông ấm, nụ cười thân thiện, vai và thân cân đối.",
+  "style": "Casual, lịch sự, năng động",
+  "products": [
+    "menswear",
+    "couple_set",
+    "top",
+    "bottom",
+    "sportswear",
+    "casual"
+  ],
+  "motion": [
+    "NV05",
+    "NV07",
+    "NV08",
+    "NV03"
+  ],
+  "energy": "adjustable",
+  "accessories": [
+    "simple watch",
+    "minimal belt"
+  ],
+  "status": "CASTING_CANDIDATE_NEEDS_FULL_SHEET",
+  "design": "Fictional adult Vietnamese man around 28, short black hair, relaxed friendly expression, natural balanced male build, plain cream crew neck tee, dark straight trousers, simple shoes. Same person and dimensions in each view.",
+  "version": "2.1.0",
+  "age_is_design_not_inferred_age": true,
+  "size_and_measurements": "UNKNOWN — verify SKU size chart and actual fit reference; do not assign kg/cm from image",
+  "identity_lock": [
+    "face structure",
+    "skin appearance",
+    "body silhouette/proportions",
+    "age appearance",
+    "reference ID"
+  ],
+  "flex": [
+    "hair only within approved variants",
+    "makeup",
+    "wardrobe",
+    "expression",
+    "accessory state",
+    "camera",
+    "motion"
+  ],
+  "framing": {
+    "top": "knee-up / waist-up, enough neckline and hem; show arms",
+    "bottom": "waist-to-shoes / full body; keep waistband, inseam silhouette and feet visible",
+    "bodycon": "3/4 to full, front/side/back as separate shots, no body morph",
+    "face_hook": "brief close then return to product"
+  },
+  "motion_policy": "Energy, amplitude and pace adjustable to ability and garment; no assumption age or size prevents dancing. Source motions are suggestions not verified for this identity.",
+  "motion_source_dna": [
+    "DNA-V171-DENSE01",
+    "DNA-V132-DENSE02",
+    "DNA-V214-DENSE01",
+    "DNA-V161-DENSE01"
+  ],
+  "expression_profile": {
+    "neutral": "relaxed face, gaze camera",
+    "warm": "soft smile then natural open smile",
+    "interest": "slight eyebrow raise and head tilt",
+    "playful": "optional brief wink or gesture only if personality fits",
+    "ending": "return to natural product-visible stance",
+    "status": "DESIGNED_NOT_RENDER_TESTED"
+  },
+  "accessory_default": "NONE in identity refs; optional after product lock; per-shot ID state",
+  "validation": {
+    "still_visual_review": false,
+    "identity_consistency_quantified": false,
+    "render_tested": false,
+    "commercial_validated": false
+  },
+  "reference_prompt": "Fictional adult Vietnamese man around 28, short black hair, relaxed friendly expression, natural balanced male build, plain cream crew neck tee, dark straight trousers, simple shoes. Same person and dimensions in each view. Single independent photorealistic character sheet, neutral studio background, one large unobstructed portrait and four full-body views front, 3/4, side, rear. Five closeups neutral, soft smile, genuine joyful smile, surprised, playful. Hands relaxed, both feet shown. Same facial identity, body size, hairstyle, clothing and lighting throughout. No infographic, no unrelated people, no accessories, no measurement claims. Label MODEL_009.",
+  "casting": {
+    "board": "CASTING_BOARD_B001.png",
+    "card": "MODEL_009/CASTING_CARD.png",
+    "face_crop": "MODEL_009/CASTING_FACE_CROP.png",
+    "appearance_observed": "Tóc đen rẽ, hàm rõ, nụ cười nhẹ",
+    "design_age": "24–32",
+    "body_target": "balanced_male",
+    "image_review": "PASS_CASTING_ONLY",
+    "limitations": "Single generated composite, small full-body view, identity across views not verified; not canonical reference; no render test."
+  }
+}

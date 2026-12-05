@@ -1,0 +1,65 @@
+{
+  "version": "2.0.0",
+  "records": [
+    {
+      "character_id": "MODEL_001",
+      "folder_id": "109eQfivakSSCjVl5EDCqFLg5N4ow8vV7",
+      "sheet_file_id": "1Y-UDs7_b3JCYOK5x1ZpNFOXfq0ag7N91",
+      "printed_id": "MODEL_001",
+      "age_design_from_sheet": "20–26",
+      "body_visual": "slim_balanced",
+      "style": "sweet, tóc tết, thân thiện",
+      "status": "REVIEWED_ONE_OF_FIVE_SHEETS",
+      "reference_status": "EXISTING_SHEET_NOT_RENDER_VALIDATED",
+      "notes": "Không đổi ảnh, tên hoặc ID. Nếu xung đột, dừng khóa identity tự động; kiểm tra ORIGINAL và sheet còn lại. MODEL_001 đã xem sheet-5, chưa kiểm tra 4 sheet còn lại."
+    },
+    {
+      "character_id": "MODEL_002",
+      "folder_id": "1IZv5hijQkl_Tx4A7DBPw3btWWRhANOGk",
+      "sheet_file_id": "1ZRC_96Ixeih-dW5MtIcjAYcuKUvxVhd_",
+      "printed_id": "MODEL_002",
+      "age_design_from_sheet": "20–26",
+      "body_visual": "slim",
+      "style": "hiện đại, nữ tính, tóc búi",
+      "status": "REVIEWED",
+      "reference_status": "EXISTING_SHEET_NOT_RENDER_VALIDATED",
+      "notes": "Không đổi ảnh, tên hoặc ID. Nếu xung đột, dừng khóa identity tự động; kiểm tra ORIGINAL và sheet còn lại. MODEL_001 đã xem sheet-5, chưa kiểm tra 4 sheet còn lại."
+    },
+    {
+      "character_id": "MODEL_003",
+      "folder_id": "1dDtwXixAXM1KWlBsfoDqrr84Zc8v5xTY",
+      "sheet_file_id": "1A-or3L22zJaAZTXssv6eb_1okwKp9WnO",
+      "printed_id": "MODEL_001",
+      "age_design_from_sheet": "20–26",
+      "body_visual": "slim_balanced",
+      "style": "nữ tính, áo bèo, tóc tết",
+      "status": "ID_CONFLICT_HOLD",
+      "reference_status": "EXISTING_SHEET_NOT_RENDER_VALIDATED",
+      "notes": "Không đổi ảnh, tên hoặc ID. Nếu xung đột, dừng khóa identity tự động; kiểm tra ORIGINAL và sheet còn lại. MODEL_001 đã xem sheet-5, chưa kiểm tra 4 sheet còn lại."
+    },
+    {
+      "character_id": "MODEL_004",
+      "folder_id": "1Dwapi1yGc6kut762XoLqUKQiUdE0tfmB",
+      "sheet_file_id": "1OHcIB7Nw3gLJxczIsL4hLEw9osj3Iwze",
+      "printed_id": "MODEL_003",
+      "age_design_from_sheet": "20–26",
+      "body_visual": "slim_balanced",
+      "style": "tối giản, tóc nâu dài",
+      "status": "ID_CONFLICT_HOLD",
+      "reference_status": "EXISTING_SHEET_NOT_RENDER_VALIDATED",
+      "notes": "Không đổi ảnh, tên hoặc ID. Nếu xung đột, dừng khóa identity tự động; kiểm tra ORIGINAL và sheet còn lại. MODEL_001 đã xem sheet-5, chưa kiểm tra 4 sheet còn lại."
+    },
+    {
+      "character_id": "MODEL_005",
+      "folder_id": "1dh7s4k7xHXO3TiB48seFEo-v4FxypmrW",
+      "sheet_file_id": "14i_tIoZuzDEWHyhJ7NrQxKJ6zGGPAVV2",
+      "printed_id": "C001–C006",
+      "age_design_from_sheet": "18–30 (concept)",
+      "body_visual": "various_slim",
+      "style": "bảng C001–C006, không phải một identity",
+      "status": "ROSTER_ONLY_HOLD",
+      "reference_status": "EXISTING_SHEET_NOT_RENDER_VALIDATED",
+      "notes": "Không đổi ảnh, tên hoặc ID. Nếu xung đột, dừng khóa identity tự động; kiểm tra ORIGINAL và sheet còn lại. MODEL_001 đã xem sheet-5, chưa kiểm tra 4 sheet còn lại."
+    }
+  ]
+}

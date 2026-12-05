@@ -1,0 +1,477 @@
+R004.1 | source video; QDNA; source span seconds; actual sample count; median over time of pixel-flow p90 (normalized/s); face detection positives/runs; affine-proxy intervals; semantic observation.
+V002 | Q-DNA-V002-E01 | [4.0, 28.0] | n=207 | p90=0.2883 | face=0/42 | affine=101 | QDNA_V001_V035.json | ['cận cổ, mặc thử qua gương']
+V003 | Q-DNA-V003-E01 | [0.0, 14.0] | n=106 | p90=0.22073 | face=27/27 | affine=91 | QDNA_V001_V035.json | ['mở đầu cận mặt', 'sau đó trung cảnh, lòng bàn tay mở, nắm tay cạnh vai']
+V004 | Q-DNA-V004-E01 | [0.0, 42.03] | n=314 | p90=0.17543 | face=66/79 | affine=192 | QDNA_V001_V035.json | None
+V005 | Q-DNA-V005-E01 | [0.0, 49.0] | n=368 | p90=0.17221 | face=19/92 | affine=259 | QDNA_V001_V035.json | None
+V006 | Q-DNA-V006-E01 | [0.0, 48.0] | n=361 | p90=0.17192 | face=75/91 | affine=359 | QDNA_V001_V035.json | None
+V007 | Q-DNA-V007-E01 | [0.0, 14.0] | n=106 | p90=0.08732 | face=20/27 | affine=74 | QDNA_V001_V035.json | None
+V008 | Q-DNA-V008-E01 | [0.0, 17.0] | n=128 | p90=0.11206 | face=22/32 | affine=107 | QDNA_V001_V035.json | ['cận cổ tay áo ở 7.5s']
+V009 | Q-DNA-V009-E01 | [0.0, 15.0] | n=113 | p90=0.1621 | face=13/29 | affine=83 | QDNA_V001_V035.json | None
+V010 | Q-DNA-V010-E01 | [0.0, 34.0] | n=256 | p90=0.09856 | face=17/64 | affine=223 | QDNA_V001_V035.json | None
+V011 | Q-DNA-V011-E01 | [0.0, 20.5] | n=155 | p90=0.23438 | face=0/39 | affine=97 | QDNA_V001_V035.json | None
+V012 | Q-DNA-V012-E01 | [0.0, 14.5] | n=110 | p90=0.14539 | face=17/28 | affine=70 | QDNA_V001_V035.json | None
+V013 | Q-DNA-V013-E01 | [0.0, 47.5] | n=357 | p90=0.14295 | face=79/90 | affine=220 | QDNA_V001_V035.json | ['cận mở đầu', 'toàn thân']
+V014 | Q-DNA-V014-E01 | [0.0, 14.5] | n=110 | p90=0.15924 | face=17/28 | affine=93 | QDNA_V001_V035.json | None
+V015 | Q-DNA-V015-E01 | [0.0, 14.5] | n=110 | p90=0.1806 | face=28/28 | affine=99 | QDNA_V001_V035.json | None
+V016 | Q-DNA-V016-E01 | [0.0, 18.5] | n=140 | p90=0.19115 | face=0/35 | affine=87 | QDNA_V001_V035.json | None
+V017 | Q-DNA-V017-E01 | [0.0, 32.0] | n=241 | p90=0.11536 | face=56/61 | affine=81 | QDNA_V001_V035.json | None
+V018 | Q-DNA-V018-E01 | [0.0, 36.0] | n=271 | p90=0.11782 | face=19/68 | affine=261 | QDNA_V001_V035.json | ['nâng chân, đứng toàn thân', 'cận cổ áo, che mặt bằng tay áo']
+V019 | Q-DNA-V019-E01 | [0.0, 4.5333] | n=35 | p90=0.26993 | face=0/9 | affine=7 | QDNA_V001_V035.json | None
+V019 | Q-DNA-V019-E02 | [6.6667, 11.2] | n=35 | p90=0.25155 | face=0/9 | affine=16 | QDNA_V001_V035.json | None
+V019 | Q-DNA-V019-E03 | [13.6, 20.2667] | n=51 | p90=0.17318 | face=0/13 | affine=37 | QDNA_V001_V035.json | None
+V020 | Q-DNA-V020-E01 | [0.0, 8.8] | n=67 | p90=0.19999 | face=0/17 | affine=64 | QDNA_V001_V035.json | None
+V020 | Q-DNA-V020-E02 | [13.0667, 21.8667] | n=67 | p90=0.18 | face=0/17 | affine=41 | QDNA_V001_V035.json | None
+V020 | Q-DNA-V020-E03 | [26.4, 39.4667] | n=99 | p90=0.16234 | face=0/25 | affine=96 | QDNA_V001_V035.json | None
+V021 | Q-DNA-V021-E01 | [0.0, 3.4667] | n=27 | p90=0.29882 | face=6/7 | affine=11 | QDNA_V001_V035.json | None
+V021 | Q-DNA-V021-E02 | [6.9333, 17.0667] | n=77 | p90=0.31044 | face=8/20 | affine=27 | QDNA_V001_V035.json | None
+V021 | Q-DNA-V021-E03 | [20.5333, 30.6667] | n=77 | p90=0.15268 | face=18/19 | affine=63 | QDNA_V001_V035.json | None
+V022 | Q-DNA-V022-E01 | [0.0, 4.2667] | n=33 | p90=0.05217 | face=7/9 | affine=32 | QDNA_V001_V035.json | None
+V022 | Q-DNA-V022-E02 | [5.8667, 8.8] | n=23 | p90=0.14146 | face=1/6 | affine=22 | QDNA_V001_V035.json | None
+V022 | Q-DNA-V022-E03 | [10.1333, 13.0667] | n=23 | p90=0.13734 | face=2/6 | affine=21 | QDNA_V001_V035.json | None
+V023 | Q-DNA-V023-E01 | [0.0, 3.2] | n=25 | p90=0.17463 | face=0/7 | affine=6 | QDNA_V001_V035.json | None
+V023 | Q-DNA-V023-E02 | [4.5333, 9.3333] | n=37 | p90=0.20659 | face=0/9 | affine=20 | QDNA_V001_V035.json | None
+V023 | Q-DNA-V023-E03 | [10.6667, 13.8667] | n=25 | p90=0.17998 | face=0/7 | affine=6 | QDNA_V001_V035.json | None
+V024 | Q-DNA-V024-E01 | [0.0, 8.6895] | n=71 | p90=0.04152 | face=0/18 | affine=66 | QDNA_V001_V035.json | ['Ảnh gương', 'khung có viền đen']
+V024 | Q-DNA-V024-E02 | [11.0067, 19.6963] | n=71 | p90=0.0198 | face=1/17 | affine=67 | QDNA_V001_V035.json | ['Ảnh gương', 'khung có viền đen']
+V025 | Q-DNA-V025-E01 | [0.0, 7.2] | n=55 | p90=0.23138 | face=0/14 | affine=21 | QDNA_V001_V035.json | ['cận cúc rồi lộ mặt sau']
+V025 | Q-DNA-V025-E02 | [9.6, 14.4] | n=37 | p90=0.12078 | face=0/10 | affine=19 | QDNA_V001_V035.json | ['cận cúc rồi lộ mặt sau']
+V025 | Q-DNA-V025-E03 | [16.8, 21.6] | n=37 | p90=0.22116 | face=0/9 | affine=9 | QDNA_V001_V035.json | ['cận cúc rồi lộ mặt sau']
+V026 | Q-DNA-V026-E01 | [0.0, 2.9333] | n=23 | p90=0.21586 | face=2/6 | affine=10 | QDNA_V001_V035.json | None
+V026 | Q-DNA-V026-E02 | [5.6, 14.1333] | n=65 | p90=0.06932 | face=14/16 | affine=60 | QDNA_V001_V035.json | None
+V026 | Q-DNA-V026-E03 | [16.8, 25.3333] | n=65 | p90=0.04464 | face=16/16 | affine=51 | QDNA_V001_V035.json | None
+V027 | Q-DNA-V027-E01 | [0.0, 2.4] | n=19 | p90=0.2179 | face=0/5 | affine=1 | QDNA_V001_V035.json | None
+V027 | Q-DNA-V027-E02 | [3.4667, 6.9333] | n=27 | p90=0.2087 | face=0/7 | affine=2 | QDNA_V001_V035.json | None
+V027 | Q-DNA-V027-E03 | [8.0, 10.4] | n=19 | p90=0.2641 | face=0/5 | affine=0 | QDNA_V001_V035.json | None
+V028 | Q-DNA-V028-E01 | [0.0, 4.2667] | n=33 | p90=0.05768 | face=4/9 | affine=32 | QDNA_V001_V035.json | None
+V028 | Q-DNA-V028-E02 | [5.6, 7.2] | n=13 | p90=0.08684 | face=2/3 | affine=12 | QDNA_V001_V035.json | None
+V028 | Q-DNA-V028-E03 | [8.5333, 12.8] | n=33 | p90=0.1028 | face=6/9 | affine=32 | QDNA_V001_V035.json | None
+V029 | Q-DNA-V029-E01 | [0.0, 3.2] | n=25 | p90=0.06792 | face=0/7 | affine=24 | QDNA_V001_V035.json | ['Toàn thân trang phục sáng, đạo cụ hình hộp che đầu có hình mặt']
+V029 | Q-DNA-V029-E02 | [4.8, 9.8667] | n=39 | p90=0.01512 | face=0/10 | affine=38 | QDNA_V001_V035.json | ['Toàn thân trang phục sáng, đạo cụ hình hộp che đầu có hình mặt']
+V029 | Q-DNA-V029-E03 | [11.4667, 14.6667] | n=25 | p90=0.01588 | face=0/6 | affine=24 | QDNA_V001_V035.json | ['Toàn thân trang phục sáng, đạo cụ hình hộp che đầu có hình mặt']
+V030 | Q-DNA-V030-E01 | [0.0, 5.3333] | n=41 | p90=0.33998 | face=0/11 | affine=12 | QDNA_V001_V035.json | None
+V030 | Q-DNA-V030-E02 | [6.9333, 10.4] | n=27 | p90=0.34906 | face=0/7 | affine=6 | QDNA_V001_V035.json | None
+V030 | Q-DNA-V030-E03 | [12.2667, 15.7333] | n=27 | p90=0.37316 | face=0/7 | affine=4 | QDNA_V001_V035.json | None
+V031 | Q-DNA-V031-E01 | [0.0, 5.3387] | n=41 | p90=0.07676 | face=0/11 | affine=40 | QDNA_V001_V035.json | ['cận cổ, cúc và bo tay']
+V031 | Q-DNA-V031-E02 | [8.008, 16.016] | n=61 | p90=0.14901 | face=0/16 | affine=30 | QDNA_V001_V035.json | ['cận cổ, cúc và bo tay']
+V031 | Q-DNA-V031-E03 | [18.6854, 24.024] | n=41 | p90=0.23276 | face=0/11 | affine=27 | QDNA_V001_V035.json | ['cận cổ, cúc và bo tay']
+V032 | Q-DNA-V032-E01 | [0.0, 6.4] | n=49 | p90=0.25209 | face=0/13 | affine=12 | QDNA_V001_V035.json | ['cận cúc']
+V032 | Q-DNA-V032-E02 | [8.5333, 12.8] | n=33 | p90=0.14503 | face=0/9 | affine=21 | QDNA_V001_V035.json | ['cận cúc']
+V032 | Q-DNA-V032-E03 | [14.9333, 19.2] | n=33 | p90=0.17137 | face=0/9 | affine=23 | QDNA_V001_V035.json | ['cận cúc']
+V033 | Q-DNA-V033-E01 | [0.0, 8.0] | n=61 | p90=0.2421 | face=0/16 | affine=5 | QDNA_V001_V035.json | ['Cận thân người mặc áo xám cúc vàng, áo trong trắng']
+V033 | Q-DNA-V033-E02 | [10.6667, 16.2667] | n=43 | p90=0.294 | face=1/11 | affine=5 | QDNA_V001_V035.json | ['Cận thân người mặc áo xám cúc vàng, áo trong trắng']
+V033 | Q-DNA-V033-E03 | [18.9333, 24.2667] | n=41 | p90=0.20371 | face=0/10 | affine=38 | QDNA_V001_V035.json | ['Cận thân người mặc áo xám cúc vàng, áo trong trắng']
+V034 | Q-DNA-V034-E01 | [0.0, 11.4667] | n=87 | p90=0.08647 | face=22/22 | affine=86 | QDNA_V001_V035.json | None
+V034 | Q-DNA-V034-E02 | [15.4667, 23.2] | n=59 | p90=0.09637 | face=9/15 | affine=50 | QDNA_V001_V035.json | None
+V034 | Q-DNA-V034-E03 | [26.9333, 34.6667] | n=59 | p90=0.07254 | face=4/15 | affine=58 | QDNA_V001_V035.json | None
+V035 | Q-DNA-V035-E01 | [0.0, 6.1333] | n=47 | p90=0.11106 | face=9/12 | affine=46 | QDNA_V001_V035.json | None
+V035 | Q-DNA-V035-E02 | [8.0, 12.0] | n=31 | p90=0.15026 | face=2/8 | affine=30 | QDNA_V001_V035.json | None
+V035 | Q-DNA-V035-E03 | [14.1333, 18.1333] | n=31 | p90=0.1798 | face=3/8 | affine=29 | QDNA_V001_V035.json | None
+V036 | Q-DNA-V036-E01 | [0.0, 3.4667] | n=27 | p90=0.02952 | face=4/7 | affine=21 | QDNA_V036_V070.json | None
+V036 | Q-DNA-V036-E02 | [6.9333, 17.3333] | n=79 | p90=0.05404 | face=6/20 | affine=71 | QDNA_V036_V070.json | None
+V036 | Q-DNA-V036-E03 | [20.8, 31.2] | n=79 | p90=0.07051 | face=5/20 | affine=63 | QDNA_V036_V070.json | None
+V037 | Q-DNA-V037-E01 | [0.0, 14.6667] | n=111 | p90=0.24538 | face=26/28 | affine=108 | QDNA_V036_V070.json | None
+V038 | Q-DNA-V038-E01 | [0.0, 18.1333] | n=137 | p90=0.08523 | face=9/35 | affine=82 | QDNA_V036_V070.json | ['khung xa toàn thân rồi gần']
+V039 | Q-DNA-V039-E01 | [0.0, 14.4] | n=109 | p90=0.11199 | face=0/28 | affine=91 | QDNA_V036_V070.json | ['tay chạm thân áo, đưa cận cổ']
+V040 | Q-DNA-V040-E01 | [0.0, 20.5333] | n=155 | p90=0.17692 | face=0/39 | affine=110 | QDNA_V036_V070.json | ['cận kính treo và vân dệt']
+V041 | Q-DNA-V041-E01 | [0.0, 9.3333] | n=71 | p90=0.27868 | face=18/18 | affine=55 | QDNA_V036_V070.json | None
+V042 | Q-DNA-V042-E01 | [0.0, 10.6667] | n=81 | p90=0.09496 | face=0/21 | affine=80 | QDNA_V036_V070.json | None
+V043 | Q-DNA-V043-E01 | [0.0, 9.6] | n=73 | p90=0.21078 | face=18/19 | affine=61 | QDNA_V036_V070.json | None
+V044 | Q-DNA-V044-E01 | [0.0, 9.8667] | n=75 | p90=0.12092 | face=15/19 | affine=69 | QDNA_V036_V070.json | None
+V045 | Q-DNA-V045-E01 | [0.0, 18.9333] | n=143 | p90=0.11669 | face=6/36 | affine=98 | QDNA_V036_V070.json | ['cận hai thân áo xếp dọc']
+V046 | Q-DNA-V046-E01 | [0.0, 20.0] | n=151 | p90=0.1578 | face=0/38 | affine=147 | QDNA_V036_V070.json | None
+V047 | Q-DNA-V047-E01 | [0.0, 12.0] | n=91 | p90=0.20519 | face=1/23 | affine=86 | QDNA_V036_V070.json | None
+V048 | Q-DNA-V048-E01 | [0.0, 14.9333] | n=113 | p90=0.1494 | face=0/29 | affine=112 | QDNA_V036_V070.json | None
+V049 | Q-DNA-V049-E01 | [0.0, 14.4] | n=109 | p90=0.18781 | face=1/28 | affine=89 | QDNA_V036_V070.json | ['cận áo treo']
+V050 | Q-DNA-V050-E01 | [0.0, 20.0] | n=151 | p90=0.10203 | face=0/38 | affine=120 | QDNA_V036_V070.json | None
+V051 | Q-DNA-V051-E01 | [0.0, 18.6667] | n=141 | p90=0.18413 | face=22/36 | affine=139 | QDNA_V036_V070.json | ['mở đầu cận vẫy tay', 'khung xa']
+V052 | Q-DNA-V052-E01 | [0.0, 14.9333] | n=113 | p90=0.23493 | face=28/29 | affine=49 | QDNA_V036_V070.json | ['tạo khung ngang']
+V053 | Q-DNA-V053-E01 | [0.0, 9.8667] | n=75 | p90=0.16484 | face=16/19 | affine=54 | QDNA_V036_V070.json | None
+V054 | Q-DNA-V054-E01 | [0.0, 17.3333] | n=131 | p90=0.19513 | face=6/33 | affine=117 | QDNA_V036_V070.json | ['cận mặt rồi xa toàn thân']
+V055 | Q-DNA-V055-E01 | [0.0, 14.9333] | n=113 | p90=0.15197 | face=29/29 | affine=29 | QDNA_V036_V070.json | None
+V056 | Q-DNA-V056-E01 | [0.0, 9.75] | n=79 | p90=0.12396 | face=0/20 | affine=47 | QDNA_V036_V070.json | ['nghiêng đầu, thay cỡ khung']
+V057 | Q-DNA-V057-E01 | [0.0, 35.2] | n=265 | p90=0.09172 | face=31/67 | affine=243 | QDNA_V036_V070.json | ['cuối cận mặt']
+V058 | Q-DNA-V058-E01 | [0.0, 19.7333] | n=149 | p90=0.15537 | face=0/38 | affine=115 | QDNA_V036_V070.json | ['cận mắt dệt và kính']
+V059 | Q-DNA-V059-E01 | [0.0, 15.4667] | n=117 | p90=0.24059 | face=30/30 | affine=51 | QDNA_V036_V070.json | None
+V060 | Q-DNA-V060-E01 | [0.0, 30.6667] | n=231 | p90=0.21074 | face=0/58 | affine=142 | QDNA_V036_V070.json | ['đổi cỡ khung', 'cận cổ/bo gấu']
+V061 | Q-DNA-V061-E01 | [0.0, 13.6] | n=103 | p90=0.16224 | face=0/26 | affine=76 | QDNA_V036_V070.json | ['cận mặt vải và cổ']
+V062 | Q-DNA-V062-E01 | [0.0, 16.2667] | n=123 | p90=0.19573 | face=0/31 | affine=104 | QDNA_V036_V070.json | ['mở đầu khung mờ', 'sau đó toàn thân', 'cận tay áo và hoa văn']
+V063 | Q-DNA-V063-E01 | [0.0, 19.7333] | n=149 | p90=0.288 | face=33/38 | affine=92 | QDNA_V036_V070.json | None
+V064 | Q-DNA-V064-E01 | [0.0, 12.8] | n=97 | p90=0.10219 | face=0/25 | affine=95 | QDNA_V036_V070.json | ['khung xa']
+V065 | Q-DNA-V065-E01 | [0.0, 18.1333] | n=137 | p90=0.20722 | face=33/35 | affine=121 | QDNA_V036_V070.json | None
+V066 | Q-DNA-V066-E01 | [0.0, 12.2667] | n=93 | p90=0.1636 | face=20/24 | affine=89 | QDNA_V036_V070.json | ['khung rộng hơn']
+V067 | Q-DNA-V067-E01 | [0.0, 8.0] | n=65 | p90=0.08944 | face=0/17 | affine=63 | QDNA_V036_V070.json | None
+V068 | Q-DNA-V068-E01 | [0.0, 9.8667] | n=75 | p90=0.11724 | face=18/19 | affine=60 | QDNA_V036_V070.json | None
+V069 | Q-DNA-V069-E01 | [0.0, 9.8667] | n=75 | p90=0.23493 | face=19/19 | affine=15 | QDNA_V036_V070.json | None
+V070 | Q-DNA-V070-E01 | [0.0, 27.6667] | n=222 | p90=0.19492 | face=0/56 | affine=203 | QDNA_V036_V070.json | ['khung sau quần màu đậm hơn và hai tay mở ống']
+V071 | Q-DNA-V071-E01 | [0.0, 28.4] | n=214 | p90=0.16038 | face=23/54 | affine=175 | QDNA_V071_V105.json | None
+V072 | Q-DNA-V072-E01 | [0.0, 12.9667] | n=98 | p90=0.42082 | face=2/25 | affine=29 | QDNA_V071_V105.json | None
+V073 | Q-DNA-V073-E01 | [0.0, 27.8] | n=210 | p90=0.13044 | face=21/53 | affine=178 | QDNA_V071_V105.json | None
+V074 | Q-DNA-V074-E01 | [0.0, 19.6667] | n=158 | p90=0.23693 | face=11/40 | affine=150 | QDNA_V071_V105.json | ['có khung toàn thân']
+V075 | Q-DNA-V075-E01 | [0.0, 19.875] | n=160 | p90=0.21117 | face=22/40 | affine=136 | QDNA_V071_V105.json | None
+V076 | Q-DNA-V076-E01 | [0.0, 9.5667] | n=73 | p90=0.17306 | face=19/19 | affine=1 | QDNA_V071_V105.json | None
+V077 | Q-DNA-V077-E01 | [0.0, 14.7333] | n=111 | p90=0.29509 | face=26/28 | affine=37 | QDNA_V071_V105.json | None
+V078 | Q-DNA-V078-E01 | [0.0, 9.5667] | n=73 | p90=0.28046 | face=11/19 | affine=4 | QDNA_V071_V105.json | None
+V079 | Q-DNA-V079-E01 | [0.0, 9.7333] | n=74 | p90=0.26878 | face=18/19 | affine=36 | QDNA_V071_V105.json | None
+V080 | Q-DNA-V080-E01 | [0.0, 14.7083] | n=119 | p90=0.08033 | face=7/30 | affine=110 | QDNA_V071_V105.json | ['khung hòa hình và cận trẻ cuối']
+V081 | Q-DNA-V081-E01 | [0.0, 19.5667] | n=148 | p90=0.21452 | face=36/37 | affine=14 | QDNA_V071_V105.json | None
+V082 | Q-DNA-V082-E01 | [0.0, 18.5417] | n=149 | p90=0.47052 | face=16/38 | affine=83 | QDNA_V071_V105.json | ['Mở bằng collage trước/sau/cận cổ', 'khung cận', 'khung vignette đen, hòa hình chồng chủ thể']
+V083 | Q-DNA-V083-E01 | [0.0, 35.0667] | n=264 | p90=0.21254 | face=37/66 | affine=158 | QDNA_V071_V105.json | ['cận bề mặt bóng, cổ đứng và phụ kiện']
+V084 | Q-DNA-V084-E01 | [0.0, 7.91667] | n=64 | p90=0.04685 | face=0/16 | affine=63 | QDNA_V071_V105.json | None
+V085 | Q-DNA-V085-E01 | [0.0, 40.45833] | n=325 | p90=0.3311 | face=7/82 | affine=125 | QDNA_V071_V105.json | None
+V086 | Q-DNA-V086-E01 | [0.0, 36.76667] | n=277 | p90=0.22202 | face=6/70 | affine=204 | QDNA_V071_V105.json | ['khung sáng trắng ở 10.533s']
+V087 | Q-DNA-V087-E01 | [0.0, 37.96667] | n=239 | p90=0.36114 | face=2/74 | affine=77 | QDNA_V071_V105.json | ['cận tà 16.3s', 'cận cổ/thân 21.7s', 'toàn thân trở lại 27.1s']
+V088 | Q-DNA-V088-E01 | [0.0, 40.86667] | n=289 | p90=0.30798 | face=5/79 | affine=107 | QDNA_V071_V105.json | ['cận eo 23.367s', 'cận gấu và giày 40.867s']
+V089 | Q-DNA-V089-E01 | [0.0, 14.9] | n=113 | p90=0.18584 | face=28/29 | affine=112 | QDNA_V071_V105.json | None
+V090 | Q-DNA-V090-E01 | [0.0, 51.375] | n=412 | p90=0.32477 | face=8/103 | affine=171 | QDNA_V071_V105.json | None
+V091 | Q-DNA-V091-E01 | [0.0, 42.4] | n=281 | p90=0.34139 | face=5/81 | affine=129 | QDNA_V071_V105.json | ['cận gấu và giày 18.167s', 'toàn thân 24.233s', 'góc cận tà 30.267s', 'cận eo 36.333s']
+V092 | Q-DNA-V092-E01 | [0.0, 9.8] | n=75 | p90=0.2108 | face=19/19 | affine=32 | QDNA_V071_V105.json | None
+V093 | Q-DNA-V093-E01 | [0.0, 19.83333] | n=150 | p90=0.18501 | face=38/38 | affine=45 | QDNA_V071_V105.json | None
+V094 | Q-DNA-V094-E01 | [0.0, 23.1] | n=174 | p90=0.11021 | face=3/44 | affine=172 | QDNA_V071_V105.json | None
+V095 | Q-DNA-V095-E01 | [0.0, 9.8667] | n=75 | p90=0.24681 | face=19/19 | affine=27 | QDNA_V071_V105.json | None
+V096 | Q-DNA-V096-E01 | [0.0, 19.2] | n=145 | p90=0.20736 | face=18/37 | affine=47 | QDNA_V071_V105.json | None
+V097 | Q-DNA-V097-E01 | [0.0, 21.9] | n=165 | p90=0.08336 | face=0/42 | affine=160 | QDNA_V071_V105.json | None
+V098 | Q-DNA-V098-E01 | [0.0, 19.0] | n=143 | p90=0.05522 | face=0/36 | affine=142 | QDNA_V071_V105.json | None
+V099 | Q-DNA-V099-E01 | [0.0, 25.8] | n=194 | p90=0.19977 | face=0/49 | affine=106 | QDNA_V071_V105.json | ['cận tay áo, áo cầm tay và móc']
+V100 | Q-DNA-V100-E01 | [0.0, 23.7667] | n=179 | p90=0.20824 | face=15/45 | affine=140 | QDNA_V071_V105.json | None
+V101 | Q-DNA-V101-E01 | [0.0, 40.3667] | n=303 | p90=0.13376 | face=21/76 | affine=252 | QDNA_V071_V105.json | ['cảnh ngồi cầm vải, gương', 'cận áo, cửa hàng có người']
+V102 | Q-DNA-V102-E01 | [0.0, 33.2667] | n=250 | p90=0.14095 | face=23/63 | affine=133 | QDNA_V071_V105.json | None
+V103 | Q-DNA-V103-E01 | [0.0, 28.5333] | n=215 | p90=0.20248 | face=24/54 | affine=212 | QDNA_V071_V105.json | None
+V104 | Q-DNA-V104-E01 | [0.0, 14.9333] | n=113 | p90=0.2495 | face=22/29 | affine=56 | QDNA_V071_V105.json | None
+V105 | Q-DNA-V105-E01 | [0.0, 24.9333] | n=188 | p90=0.15677 | face=17/47 | affine=94 | QDNA_V071_V105.json | None
+V106 | Q-DNA-V106-E01 | [0.0, 14.9333] | n=113 | p90=0.29844 | face=23/29 | affine=52 | QDNA_V106_V140.json | None
+V107 | Q-DNA-V107-E01 | [0.0, 19.8667] | n=150 | p90=0.18445 | face=37/38 | affine=65 | QDNA_V106_V140.json | None
+V108 | Q-DNA-V108-E01 | [0.0, 9.8667] | n=75 | p90=0.1455 | face=12/19 | affine=38 | QDNA_V106_V140.json | None
+V109 | Q-DNA-V109-E01 | [0.0, 19.8667] | n=150 | p90=0.22032 | face=22/38 | affine=58 | QDNA_V106_V140.json | None
+V110 | Q-DNA-V110-E01 | [0.0, 19.8667] | n=150 | p90=0.25716 | face=38/38 | affine=23 | QDNA_V106_V140.json | None
+V111 | Q-DNA-V111-E01 | [0.0, 19.8667] | n=150 | p90=0.22128 | face=29/38 | affine=28 | QDNA_V106_V140.json | None
+V112 | Q-DNA-V112-E01 | [0.0, 19.8667] | n=150 | p90=0.17255 | face=38/38 | affine=48 | QDNA_V106_V140.json | None
+V113 | Q-DNA-V113-E01 | [0.0, 24.9333] | n=188 | p90=0.20006 | face=42/47 | affine=65 | QDNA_V106_V140.json | None
+V114 | Q-DNA-V114-E01 | [0.0, 14.9333] | n=113 | p90=0.27098 | face=26/29 | affine=66 | QDNA_V106_V140.json | None
+V115 | Q-DNA-V115-E01 | [0.0, 19.8667] | n=150 | p90=0.24053 | face=38/38 | affine=32 | QDNA_V106_V140.json | None
+V116 | Q-DNA-V116-E01 | [0.0, 17.2] | n=130 | p90=0.25218 | face=31/33 | affine=44 | QDNA_V106_V140.json | None
+V117 | Q-DNA-V117-E01 | [0.0, 14.7] | n=111 | p90=0.28528 | face=22/28 | affine=56 | QDNA_V106_V140.json | None
+V118 | Q-DNA-V118-E01 | [0.0, 17.2] | n=130 | p90=0.20001 | face=22/33 | affine=32 | QDNA_V106_V140.json | None
+V119 | Q-DNA-V119-E01 | [0.0, 19.8667] | n=150 | p90=0.19154 | face=27/38 | affine=64 | QDNA_V106_V140.json | None
+V120 | Q-DNA-V120-E01 | [0.0, 19.6667] | n=148 | p90=0.28303 | face=37/37 | affine=53 | QDNA_V106_V140.json | None
+V107 | Q-DNA-V107-E02 | [0.0, 5.5] | n=42 | p90=0.2019 | face=11/11 | affine=12 | QDNA_V106_V140.json | None
+V112 | Q-DNA-V112-E02 | [0.0, 5.5] | n=42 | p90=0.18409 | face=11/11 | affine=11 | QDNA_V106_V140.json | None
+V121 | Q-DNA-V121-E01 | [0.0, 9.866667] | n=75 | p90=0.24812 | face=19/19 | affine=55 | QDNA_V106_V140.json | None
+V122 | Q-DNA-V122-E01 | [0.0, 9.866667] | n=75 | p90=0.23145 | face=19/19 | affine=57 | QDNA_V106_V140.json | None
+V123 | Q-DNA-V123-E01 | [0.0, 12.7] | n=96 | p90=0.1749 | face=22/24 | affine=84 | QDNA_V106_V140.json | None
+V124 | Q-DNA-V124-E01 | [0.0, 12.2] | n=92 | p90=0.26155 | face=22/23 | affine=74 | QDNA_V106_V140.json | None
+V125 | Q-DNA-V125-E01 | [0.0, 9.7] | n=73 | p90=0.19014 | face=19/19 | affine=63 | QDNA_V106_V140.json | None
+V126 | Q-DNA-V126-E01 | [0.0, 15.033333] | n=113 | p90=0.21206 | face=29/29 | affine=42 | QDNA_V106_V140.json | ['Góc máy cao nhìn xuống']
+V127 | Q-DNA-V127-E01 | [0.0, 9.733333] | n=74 | p90=0.1338 | face=19/19 | affine=67 | QDNA_V106_V140.json | ['chân dưới ngoài khung']
+V128 | Q-DNA-V128-E01 | [0.0, 18.7] | n=141 | p90=0.20165 | face=30/36 | affine=112 | QDNA_V106_V140.json | None
+V129 | Q-DNA-V129-E01 | [0.0, 10.5] | n=79 | p90=0.12403 | face=20/20 | affine=46 | QDNA_V106_V140.json | None
+V130 | Q-DNA-V130-E01 | [0.0, 12.366667] | n=93 | p90=0.09896 | face=23/24 | affine=86 | QDNA_V106_V140.json | None
+V126 | Q-DNA-V126-E02 | [6.0, 7.2] | n=10 | p90=0.22779 | face=2/2 | affine=6 | QDNA_V106_V140.json | ['Góc máy cao nhìn xuống']
+V003 | Q-DNA-V003-DENSE01 | [0.0, 5.5] | n=42 | p90=0.22651 | face=11/11 | affine=29 | QDNA_V001_V035.json | Cận mặt, đầu nghiêng, môi cười nhẹ
+V003 | Q-DNA-V003-M01 | [0.0, 1.5] | n=12 | p90=0.28522 | face=3/3 | affine=2 | QDNA_V001_V035.json | Cận mặt, đầu nghiêng, môi cười nhẹ
+V003 | Q-DNA-V003-M02 | [2.0, 3.5] | n=12 | p90=0.12934 | face=3/3 | affine=10 | QDNA_V001_V035.json | Một lòng bàn tay mở cạnh mặt, cười
+V003 | Q-DNA-V003-M03 | [4.0, 5.5] | n=12 | p90=0.16765 | face=3/3 | affine=11 | QDNA_V001_V035.json | Ngón cái hướng lên trước ngực, tay kia thấp
+V037 | Q-DNA-V037-DENSE01 | [0.0, 5.5] | n=42 | p90=0.24988 | face=11/11 | affine=41 | QDNA_V036_V070.json | Thân nghiêng, tay mở, môi tròn
+V037 | Q-DNA-V037-M01 | [0.0, 1.5] | n=12 | p90=0.24862 | face=3/3 | affine=11 | QDNA_V036_V070.json | Thân nghiêng, tay mở, môi tròn
+V037 | Q-DNA-V037-M02 | [2.0, 3.5] | n=12 | p90=0.25203 | face=3/3 | affine=11 | QDNA_V036_V070.json | Tay thấp gần tà, mắt hướng máy
+V037 | Q-DNA-V037-M03 | [4.0, 5.5] | n=12 | p90=0.25735 | face=3/3 | affine=11 | QDNA_V036_V070.json | Tạo tim bằng hai tay gần miệng
+V052 | Q-DNA-V052-DENSE01 | [0.0, 5.5] | n=42 | p90=0.22916 | face=10/11 | affine=12 | QDNA_V036_V070.json | Một tay ngang dưới cằm, một tay dựng cạnh ngực, đầu nghiêng
+V052 | Q-DNA-V052-M01 | [0.0, 1.5] | n=12 | p90=0.23662 | face=2/3 | affine=3 | QDNA_V036_V070.json | Một tay ngang dưới cằm, một tay dựng cạnh ngực, đầu nghiêng
+V052 | Q-DNA-V052-M02 | [2.0, 3.5] | n=12 | p90=0.22089 | face=3/3 | affine=0 | QDNA_V036_V070.json | Hai tay tạo khung ngang và dựng trước ngực
+V052 | Q-DNA-V052-M03 | [4.0, 5.5] | n=12 | p90=0.21802 | face=3/3 | affine=4 | QDNA_V036_V070.json | Một tay gần thái dương, tay kia ngang dưới cằm
+V076 | Q-DNA-V076-DENSE01 | [0.0, 5.5] | n=42 | p90=0.1667 | face=11/11 | affine=1 | QDNA_V071_V105.json | Tay thấp, đầu hướng lệch, môi tròn
+V076 | Q-DNA-V076-M01 | [0.0, 1.5] | n=12 | p90=0.19269 | face=3/3 | affine=1 | QDNA_V071_V105.json | Tay thấp, đầu hướng lệch, môi tròn
+V076 | Q-DNA-V076-M02 | [2.0, 3.5] | n=12 | p90=0.19129 | face=3/3 | affine=0 | QDNA_V071_V105.json | Giữ chắp tay, nhìn xuống
+V076 | Q-DNA-V076-M03 | [4.0, 5.5] | n=12 | p90=0.15696 | face=3/3 | affine=0 | QDNA_V071_V105.json | Hai tay bắt chéo chạm vùng cánh tay trên
+V092 | Q-DNA-V092-DENSE01 | [0.0, 5.5] | n=42 | p90=0.21169 | face=11/11 | affine=17 | QDNA_V071_V105.json | Một nắm tay trước ngực, tay kia thấp
+V092 | Q-DNA-V092-M01 | [0.0, 1.5] | n=12 | p90=0.21169 | face=3/3 | affine=7 | QDNA_V071_V105.json | Một nắm tay trước ngực, tay kia thấp
+V092 | Q-DNA-V092-M02 | [2.0, 3.5] | n=12 | p90=0.21733 | face=3/3 | affine=3 | QDNA_V071_V105.json | Hai tay chạm ngón tạo hình trước ngực
+V092 | Q-DNA-V092-M03 | [4.0, 5.5] | n=12 | p90=0.21061 | face=3/3 | affine=3 | QDNA_V071_V105.json | Hai tay chỉ ngón ở ngang ngực, miệng mở
+V104 | Q-DNA-V104-DENSE01 | [0.0, 5.5] | n=42 | p90=0.19048 | face=9/11 | affine=24 | QDNA_V071_V105.json | Hai tay hông, đầu nhìn lệch lên
+V104 | Q-DNA-V104-M01 | [0.0, 1.5] | n=12 | p90=0.1701 | face=3/3 | affine=5 | QDNA_V071_V105.json | Hai tay hông, đầu nhìn lệch lên
+V104 | Q-DNA-V104-M02 | [2.0, 3.5] | n=12 | p90=0.17362 | face=3/3 | affine=10 | QDNA_V071_V105.json | Một ngón gần cằm, một tay chỉ trước
+V104 | Q-DNA-V104-M03 | [4.0, 5.5] | n=12 | p90=0.23505 | face=1/3 | affine=5 | QDNA_V071_V105.json | Hai tay tạo tim trước ngực, cười
+V107 | Q-DNA-V107-DENSE01 | [0.0, 5.5] | n=42 | p90=0.2019 | face=11/11 | affine=12 | QDNA_V106_V140.json | Hai tay tạo hình ngón gần miệng, đầu lệch
+V107 | Q-DNA-V107-M01 | [0.0, 1.5] | n=12 | p90=0.22068 | face=3/3 | affine=4 | QDNA_V106_V140.json | Hai tay tạo hình ngón gần miệng, đầu lệch
+V107 | Q-DNA-V107-M02 | [2.0, 3.5] | n=12 | p90=0.19648 | face=3/3 | affine=2 | QDNA_V106_V140.json | Đổi bên lòng bàn tay mở, tay ngang dưới
+V107 | Q-DNA-V107-M03 | [4.0, 5.5] | n=12 | p90=0.18445 | face=3/3 | affine=5 | QDNA_V106_V140.json | Hai tay chỉ về má, miệng mở
+V112 | Q-DNA-V112-DENSE01 | [0.0, 5.5] | n=42 | p90=0.18409 | face=11/11 | affine=11 | QDNA_V106_V140.json | Hai tay tạo hình ngón gần miệng, đầu lệch
+V112 | Q-DNA-V112-M01 | [0.0, 1.5] | n=12 | p90=0.21282 | face=3/3 | affine=5 | QDNA_V106_V140.json | Hai tay tạo hình ngón gần miệng, đầu lệch
+V112 | Q-DNA-V112-M02 | [2.0, 3.5] | n=12 | p90=0.18894 | face=3/3 | affine=2 | QDNA_V106_V140.json | Đổi bên lòng bàn tay mở, tay ngang dưới
+V112 | Q-DNA-V112-M03 | [4.0, 5.5] | n=12 | p90=0.15724 | face=3/3 | affine=1 | QDNA_V106_V140.json | Hai tay chỉ về má, miệng mở
+V122 | Q-DNA-V122-DENSE01 | [0.0, 5.5] | n=42 | p90=0.22124 | face=11/11 | affine=36 | QDNA_V106_V140.json | Tay gần hông, chính diện
+V122 | Q-DNA-V122-M01 | [0.0, 1.5] | n=12 | p90=0.21825 | face=3/3 | affine=11 | QDNA_V106_V140.json | Tay gần hông, chính diện
+V122 | Q-DNA-V122-M02 | [2.0, 3.5] | n=12 | p90=0.2099 | face=3/3 | affine=9 | QDNA_V106_V140.json | Một nắm tay gần vai, tay kia gần ngực
+V122 | Q-DNA-V122-M03 | [4.0, 5.5] | n=12 | p90=0.25218 | face=3/3 | affine=9 | QDNA_V106_V140.json | Tay gần tóc, tay kia mở ra bên
+V126 | Q-DNA-V126-DENSE01 | [6.0, 11.5] | n=42 | p90=0.23731 | face=10/10 | affine=16 | QDNA_V106_V140.json | Hai tay hông, nhìn lên camera
+V126 | Q-DNA-V126-M01 | [6.0, 7.5] | n=12 | p90=0.22779 | face=3/3 | affine=6 | QDNA_V106_V140.json | Hai tay hông, nhìn lên camera
+V126 | Q-DNA-V126-M02 | [8.0, 9.5] | n=12 | p90=0.23889 | face=3/3 | affine=4 | QDNA_V106_V140.json | Thân đổi hướng, tay gần eo, nhìn lên
+V126 | Q-DNA-V126-M03 | [10.0, 11.5] | n=12 | p90=0.26547 | face=3/3 | affine=1 | QDNA_V106_V140.json | Hai tay gần eo, nhìn lên
+V124 | Q-DNA-V124-DENSE01 | [0.0, 5.5] | n=42 | p90=0.22166 | face=11/11 | affine=34 | QDNA_V106_V140.json | Tay thấp, thân nghiêng nhẹ, miệng mở
+V124 | Q-DNA-V124-M01 | [0.0, 1.5] | n=12 | p90=0.19916 | face=3/3 | affine=10 | QDNA_V106_V140.json | Tay thấp, thân nghiêng nhẹ, miệng mở
+V124 | Q-DNA-V124-M02 | [2.0, 3.5] | n=12 | p90=0.17141 | face=3/3 | affine=10 | QDNA_V106_V140.json | Hai tay bắt chéo thấp, hông lệch
+V124 | Q-DNA-V124-M03 | [4.0, 5.5] | n=12 | p90=0.29296 | face=3/3 | affine=7 | QDNA_V106_V140.json | Tay tách, một tay thấp ra bên
+V128 | Q-DNA-V128-DENSE01 | [3.0, 8.5] | n=43 | p90=0.22004 | face=11/11 | affine=33 | QDNA_V106_V140.json | Hai tay hông, nhìn máy
+V128 | Q-DNA-V128-M01 | [3.0, 4.5] | n=13 | p90=0.14931 | face=3/3 | affine=12 | QDNA_V106_V140.json | Hai tay hông, nhìn máy
+V128 | Q-DNA-V128-M02 | [5.0, 6.5] | n=13 | p90=0.2215 | face=3/3 | affine=11 | QDNA_V106_V140.json | Hai lòng bàn tay mở trước thân
+V128 | Q-DNA-V128-M03 | [7.0, 8.5] | n=13 | p90=0.28397 | face=4/4 | affine=5 | QDNA_V106_V140.json | Thân nghiêng, hai tay thấp chéo
+V131 | Q-DNA-V131-DENSE01 | [0.0, 3.5] | n=27 | p90=0.22927 | face=6/7 | affine=13 | QDNA_V106_V140.json | Nghiêng thân, nhìn về camera, tay thấp
+V131 | Q-DNA-V131-DENSE02 | [4.0, 6.5] | n=20 | p90=0.27073 | face=5/5 | affine=11 | QDNA_V106_V140.json | Một tay ngang ngực, nhìn máy
+V131 | Q-DNA-V131-DENSE03 | [7.0, 9.5] | n=20 | p90=0.27405 | face=2/5 | affine=6 | QDNA_V106_V140.json | Hai cẳng tay bắt chéo trước thân, mắt hạ
+V132 | Q-DNA-V132-DENSE01 | [0.0, 2.531821] | n=19 | p90=0.37462 | face=1/5 | affine=3 | QDNA_V106_V140.json | Chính diện, một tay cầm túi, tay kia trên bụng
+V132 | Q-DNA-V132-DENSE02 | [11.029029, 14.011723] | n=23 | p90=0.13157 | face=3/6 | affine=21 | QDNA_V106_V140.json | Chính diện, túi thấp, chân trước chân sau
+V132 | Q-DNA-V132-DENSE03 | [19.526237, 22.508931] | n=22 | p90=0.19915 | face=0/6 | affine=18 | QDNA_V106_V140.json | Tay gần cổ/ngực, túi thấp
+V132 | Q-DNA-V132-DENSE04 | [38.012, 40.509139] | n=19 | p90=0.3434 | face=1/5 | affine=2 | QDNA_V106_V140.json | Chính diện, túi thấp, gấu váy mở nhẹ
+V131 | Q-DNA-V131-M01 | [4.0, 5.5] | n=12 | p90=0.26617 | face=3/3 | affine=9 | QDNA_V106_V140.json | Một tay ngang ngực, nhìn máy
+V131 | Q-DNA-V131-M02 | [7.0, 8.5] | n=13 | p90=0.27464 | face=2/4 | affine=3 | QDNA_V106_V140.json | Hai cẳng tay bắt chéo trước thân, mắt hạ
+V132 | Q-DNA-V132-M01 | [19.526237, 21.017584] | n=12 | p90=0.10058 | face=0/3 | affine=8 | QDNA_V106_V140.json | Tay gần cổ/ngực, túi thấp
+V132 | Q-DNA-V132-M02 | [38.532237, 40.023584] | n=12 | p90=0.33971 | face=0/3 | affine=2 | QDNA_V106_V140.json | Nghiêng bên, túi ở cạnh thân
+V133 | Q-DNA-V133-SAMPLE01 | [0.0, 13.766667] | n=104 | p90=0.26658 | face=25/26 | affine=61 | QDNA_V106_V140.json | Chống hông, tay thấp
+V134 | Q-DNA-V134-SAMPLE01 | [0.0, 28.833333] | n=217 | p90=0.26309 | face=1/55 | affine=168 | QDNA_V106_V140.json | Áo đen chính diện, tay túi
+V135 | Q-DNA-V135-SAMPLE01 | [0.0, 18.333333] | n=138 | p90=0.24384 | face=19/35 | affine=19 | QDNA_V106_V140.json | Nghiêng đầu, tay mở thấp
+V136 | Q-DNA-V136-SAMPLE01 | [0.0, 27.266667] | n=206 | p90=0.19308 | face=12/52 | affine=197 | QDNA_V106_V140.json | Áo đỏ trên cầu thang, tay eo
+V137 | Q-DNA-V137-SAMPLE01 | [0.0, 9.1] | n=69 | p90=0.25597 | face=18/18 | affine=9 | QDNA_V106_V140.json | Tay mở thấp, cười
+V137 | Q-DNA-V137-DENSE01 | [1.0, 4.0] | n=24 | p90=0.23861 | face=6/6 | affine=5 | QDNA_V106_V140.json | Hai tay thấp, chính diện
+V137 | Q-DNA-V137-M01 | [1.0, 2.5] | n=13 | p90=0.21154 | face=3/3 | affine=2 | QDNA_V106_V140.json | Hai tay thấp, chính diện
+V137 | Q-DNA-V137-M02 | [2.5, 4.0] | n=12 | p90=0.26578 | face=3/3 | affine=3 | QDNA_V106_V140.json | Hai lòng bàn tay mở cạnh mặt
+V138 | Q-DNA-V138-SAMPLE01 | [0.0, 18.266667] | n=138 | p90=0.29176 | face=34/35 | affine=30 | QDNA_V106_V140.json | Tay mở thấp
+V139 | Q-DNA-V139-SAMPLE01 | [0.0, 13.733333] | n=104 | p90=0.23938 | face=23/26 | affine=102 | QDNA_V106_V140.json | Tay hông, một tay nâng
+V140 | Q-DNA-V140-SAMPLE01 | [0.0, 9.2] | n=70 | p90=0.1637 | face=10/18 | affine=5 | QDNA_V106_V140.json | Một tay mở thấp
+V141 | Q-DNA-V141-SAMPLE01 | [0.0, 10.933333] | n=83 | p90=0.11952 | face=18/21 | affine=25 | QDNA_V141_V175.json | Hai tay thấp
+V142 | Q-DNA-V142-SAMPLE01 | [0.0, 9.1] | n=69 | p90=0.24408 | face=17/18 | affine=14 | QDNA_V141_V175.json | Hai tay gần eo
+V143 | Q-DNA-V143-SAMPLE01 | [0.0, 15.133333] | n=114 | p90=0.22054 | face=25/29 | affine=104 | QDNA_V141_V175.json | Mặt sau, tóc phủ lưng
+V144 | Q-DNA-V144-SAMPLE01 | [0.0, 16.666667] | n=126 | p90=0.14463 | face=29/32 | affine=125 | QDNA_V141_V175.json | Hai tay mở thấp
+V145 | Q-DNA-V145-SAMPLE01 | [0.0, 28.233333] | n=213 | p90=0.20294 | face=26/54 | affine=212 | QDNA_V141_V175.json | Góc nghiêng, tay thấp
+V145 | Q-DNA-V145-DENSE01 | [15.0, 19.0] | n=31 | p90=0.28476 | face=4/8 | affine=30 | QDNA_V141_V175.json | Góc nghiêng, một tay trước eo
+V145 | Q-DNA-V145-M01 | [15.0, 16.5] | n=13 | p90=0.2771 | face=4/4 | affine=12 | QDNA_V141_V175.json | Góc nghiêng, một tay trước eo
+V145 | Q-DNA-V145-M02 | [16.5, 19.0] | n=19 | p90=0.29215 | face=1/5 | affine=18 | QDNA_V141_V175.json | Chính diện nghiêng, tay thấp
+V146 | Q-DNA-V146-SAMPLE01 | [0.0, 9.033333] | n=69 | p90=0.165 | face=12/18 | affine=26 | QDNA_V141_V175.json | Một tay gần ngực
+V147 | Q-DNA-V147-SAMPLE01 | [0.0, 8.333333] | n=63 | p90=0.23551 | face=16/16 | affine=44 | QDNA_V141_V175.json | Hai tay thấp
+V148 | Q-DNA-V148-SAMPLE01 | [0.0, 9.1] | n=69 | p90=0.1838 | face=15/18 | affine=64 | QDNA_V141_V175.json | Hai tay mở thấp
+V149 | Q-DNA-V149-SAMPLE01 | [0.0, 9.033333] | n=69 | p90=0.22782 | face=17/18 | affine=34 | QDNA_V141_V175.json | Tay hông, tay kia ngửa
+V149 | Q-DNA-V149-DENSE01 | [3.0, 6.0] | n=24 | p90=0.25139 | face=6/6 | affine=10 | QDNA_V141_V175.json | Hai tay nâng thấp, ngón cái
+V149 | Q-DNA-V149-M01 | [3.0, 4.5] | n=13 | p90=0.25158 | face=3/3 | affine=5 | QDNA_V141_V175.json | Hai tay nâng thấp, ngón cái
+V149 | Q-DNA-V149-M02 | [4.5, 6.0] | n=12 | p90=0.24498 | face=3/3 | affine=5 | QDNA_V141_V175.json | Hai ngón cái cạnh vai
+V150 | Q-DNA-V150-SAMPLE01 | [0.0, 18.1] | n=137 | p90=0.19812 | face=35/35 | affine=129 | QDNA_V141_V175.json | Chống hông, nghiêng chân
+V151 | Q-DNA-V151-SAMPLE01 | [0.0, 12.816667] | n=111 | p90=0.19538 | face=23/23 | affine=92 | QDNA_V141_V175.json | Tay trên ngực, cười
+V152 | Q-DNA-V152-SAMPLE01 | [0.0, 6.883333] | n=53 | p90=0.15984 | face=0/14 | affine=42 | QDNA_V141_V175.json | Đứng nghiêng trên thang cuốn
+V153 | Q-DNA-V153-SAMPLE01 | [0.0, 11.2] | n=87 | p90=0.12479 | face=2/21 | affine=61 | QDNA_V141_V175.json | Nhìn điện thoại
+V153 | Q-DNA-V153-DENSE01 | [5.516667, 8.5] | n=24 | p90=0.29778 | face=0/6 | affine=11 | QDNA_V141_V175.json | Nhìn điện thoại
+V153 | Q-DNA-V153-M01 | [5.516667, 7.016667] | n=13 | p90=0.3159 | face=0/4 | affine=3 | QDNA_V141_V175.json | Nhìn điện thoại
+V153 | Q-DNA-V153-M02 | [7.016667, 8.5] | n=12 | p90=0.29404 | face=0/3 | affine=8 | QDNA_V141_V175.json | Vật tiền cảnh che phần lớn ảnh
+V154 | Q-DNA-V154-SAMPLE01 | [0.0, 24.5] | n=185 | p90=0.29132 | face=12/47 | affine=93 | QDNA_V141_V175.json | Khung đen với hình nhỏ
+V155 | Q-DNA-V155-SAMPLE01 | [0.0, 67.5] | n=507 | p90=0.04256 | face=23/127 | affine=461 | QDNA_V141_V175.json | Đứng xa, tay thấp
+V156 | Q-DNA-V156-SAMPLE01 | [0.0, 35.766667] | n=269 | p90=0.10027 | face=36/68 | affine=268 | QDNA_V141_V175.json | Tay thao tác vùng cổ
+V157 | Q-DNA-V157-SAMPLE01 | [0.0, 9.2] | n=70 | p90=0.05049 | face=0/18 | affine=69 | QDNA_V141_V175.json | Điện thoại che mặt, tay thấp
+V158 | Q-DNA-V158-SAMPLE01 | [0.0, 13.6] | n=103 | p90=0.20788 | face=19/26 | affine=4 | QDNA_V141_V175.json | Hai tay hông
+V158 | Q-DNA-V158-DENSE01 | [3.0, 6.0] | n=24 | p90=0.2271 | face=3/6 | affine=0 | QDNA_V141_V175.json | Hai tay gần ngực
+V158 | Q-DNA-V158-M01 | [3.0, 4.5] | n=13 | p90=0.20347 | face=2/3 | affine=0 | QDNA_V141_V175.json | Hai tay gần ngực
+V158 | Q-DNA-V158-M02 | [4.5, 6.0] | n=12 | p90=0.23796 | face=1/3 | affine=0 | QDNA_V141_V175.json | Hai tay thấp, miệng mở
+V159 | Q-DNA-V159-SAMPLE01 | [0.0, 31.866667] | n=240 | p90=0.10934 | face=9/60 | affine=199 | QDNA_V141_V175.json | Góc nghiêng
+V160 | Q-DNA-V160-SAMPLE01 | [0.0, 13.833333] | n=105 | p90=0.2334 | face=21/27 | affine=75 | QDNA_V141_V175.json | Nghiêng đầu, môi tròn
+V161 | Q-DNA-V161-SAMPLE01 | [0.0, 13.8] | n=105 | p90=0.14416 | face=25/27 | affine=73 | QDNA_V141_V175.json | Tay thấp, người đỏ phía sau trái
+V161 | Q-DNA-V161-DENSE01 | [7.0, 10.0] | n=24 | p90=0.14072 | face=4/6 | affine=17 | QDNA_V141_V175.json | Cả hai tay gần cằm, tay kia thấp
+V161 | Q-DNA-V161-M01 | [7.0, 8.5] | n=13 | p90=0.157 | face=3/4 | affine=9 | QDNA_V141_V175.json | Cả hai tay gần cằm, tay kia thấp
+V161 | Q-DNA-V161-M02 | [8.5, 10.0] | n=12 | p90=0.13851 | face=2/3 | affine=8 | QDNA_V141_V175.json | Trước tay ngang cằm, sau tay thấp
+V162 | Q-DNA-V162-SAMPLE01 | [0.0, 13.766667] | n=104 | p90=0.13441 | face=24/26 | affine=90 | QDNA_V141_V175.json | Nghiêng đầu, cười
+V163 | Q-DNA-V163-SAMPLE01 | [0.0, 44.0] | n=331 | p90=0.12782 | face=3/83 | affine=293 | QDNA_V141_V175.json | Đi trong nhà, cầm túi hồng
+V164 | Q-DNA-V164-SAMPLE01 | [0.0, 17.733333] | n=134 | p90=0.05552 | face=32/34 | affine=116 | QDNA_V141_V175.json | Khung tối
+V165 | Q-DNA-V165-SAMPLE01 | [0.0, 17.3] | n=131 | p90=0.23212 | face=31/33 | affine=49 | QDNA_V141_V175.json | Chống hông
+V166 | Q-DNA-V166-SAMPLE01 | [0.0, 31.0] | n=233 | p90=0.13017 | face=0/59 | affine=186 | QDNA_V141_V175.json | Điện thoại che mặt, tay gấu
+V167 | Q-DNA-V167-SAMPLE01 | [0.0, 12.133333] | n=92 | p90=0.29218 | face=0/23 | affine=27 | QDNA_V141_V175.json | Chính diện tay thấp
+V168 | Q-DNA-V168-SAMPLE01 | [0.0, 13.766667] | n=104 | p90=0.18655 | face=26/26 | affine=30 | QDNA_V141_V175.json | Hai tay gần vai, miệng mở
+V169 | Q-DNA-V169-SAMPLE01 | [0.0, 9.1] | n=69 | p90=0.22236 | face=17/18 | affine=68 | QDNA_V141_V175.json | Tay thấp
+V170 | Q-DNA-V170-SAMPLE01 | [0.0, 9.1] | n=69 | p90=0.2473 | face=18/18 | affine=3 | QDNA_V141_V175.json | Một lòng bàn tay mở, tay kia gấu
+V171 | Q-DNA-V171-SAMPLE01 | [0.0, 13.666667] | n=104 | p90=0.18799 | face=23/26 | affine=60 | QDNA_V141_V175.json | Hai nắm tay gần má, mắt nhắm
+V171 | Q-DNA-V171-DENSE01 | [5.0, 8.0] | n=24 | p90=0.26479 | face=6/6 | affine=12 | QDNA_V141_V175.json | Nắm tay cạnh má, mắt nhắm
+V171 | Q-DNA-V171-M01 | [5.0, 6.5] | n=13 | p90=0.15955 | face=3/3 | affine=9 | QDNA_V141_V175.json | Nắm tay cạnh má, mắt nhắm
+V171 | Q-DNA-V171-M02 | [6.5, 8.0] | n=12 | p90=0.30195 | face=3/3 | affine=3 | QDNA_V141_V175.json | Bàn tay gần ống kính và nhòe
+V172 | Q-DNA-V172-SAMPLE01 | [0.0, 9.1] | n=69 | p90=0.2057 | face=18/18 | affine=3 | QDNA_V141_V175.json | Hai tay thấp
+V172 | Q-DNA-V172-DENSE01 | [4.0, 7.0] | n=23 | p90=0.21159 | face=6/6 | affine=2 | QDNA_V141_V175.json | Hai ngón trỏ hướng lên trước ngực
+V172 | Q-DNA-V172-M01 | [4.0, 5.5] | n=12 | p90=0.17172 | face=3/3 | affine=2 | QDNA_V141_V175.json | Hai ngón trỏ hướng lên trước ngực
+V172 | Q-DNA-V172-M02 | [5.5, 7.0] | n=12 | p90=0.23797 | face=3/3 | affine=0 | QDNA_V141_V175.json | Hai cổ tay gập ở hai độ cao
+V173 | Q-DNA-V173-SAMPLE01 | [0.0, 18.266667] | n=138 | p90=0.21736 | face=25/35 | affine=60 | QDNA_V141_V175.json | Hai tay cao mở
+V174 | Q-DNA-V174-SAMPLE01 | [0.0, 13.8] | n=105 | p90=0.23407 | face=26/27 | affine=103 | QDNA_V141_V175.json | Mắt nhắm, tay ngoài khung
+V175 | Q-DNA-V175-SAMPLE01 | [0.0, 18.266667] | n=138 | p90=0.25713 | face=33/35 | affine=7 | QDNA_V141_V175.json | Thân hơi nghiêng, tay thấp
+V176 | Q-DNA-V176-SAMPLE01 | [0.0, 10.25] | n=76 | p90=0.30599 | face=13/19 | affine=59 | QDNA_V176_V210.json | Tay đưa ngang trước thân
+V177 | Q-DNA-V177-SAMPLE01 | [0.0, 20.25] | n=153 | p90=0.23082 | face=28/39 | affine=152 | QDNA_V176_V210.json | Quay lưng
+V178 | Q-DNA-V178-SAMPLE01 | [0.0, 14.75] | n=112 | p90=0.16721 | face=5/28 | affine=98 | QDNA_V176_V210.json | Ngồi nghiêng đầu
+V179 | Q-DNA-V179-SAMPLE01 | [0.0, 15.5] | n=117 | p90=0.07479 | face=16/30 | affine=102 | QDNA_V176_V210.json | Đứng trước ống kính
+V180 | Q-DNA-V180-SAMPLE01 | [0.0, 16.75] | n=127 | p90=0.18505 | face=26/32 | affine=126 | QDNA_V176_V210.json | Nghiêng thân
+V181 | Q-DNA-V181-SAMPLE01 | [0.0, 14.75] | n=112 | p90=0.17229 | face=26/28 | affine=51 | QDNA_V176_V210.json | Cận mặt
+V182 | Q-DNA-V182-SAMPLE01 | [0.0, 12.25] | n=93 | p90=0.27482 | face=0/24 | affine=33 | QDNA_V176_V210.json | Mặt sau
+V183 | Q-DNA-V183-SAMPLE01 | [0.0, 12.25] | n=93 | p90=0.26055 | face=5/24 | affine=80 | QDNA_V176_V210.json | Tay gần tóc
+V184 | Q-DNA-V184-SAMPLE01 | [0.0, 9.75] | n=74 | p90=0.1513 | face=19/19 | affine=67 | QDNA_V176_V210.json | Tay thấp
+V185 | Q-DNA-V185-SAMPLE01 | [0.0, 9.75] | n=79 | p90=0.17922 | face=0/20 | affine=67 | QDNA_V176_V210.json | Hai người đứng cạnh
+V186 | Q-DNA-V186-SAMPLE01 | [0.0, 9.75] | n=74 | p90=0.17633 | face=19/19 | affine=37 | QDNA_V176_V210.json | Chống hông
+V187 | Q-DNA-V187-SAMPLE01 | [0.0, 9.75] | n=74 | p90=0.19894 | face=18/19 | affine=70 | QDNA_V176_V210.json | Tay chắp thấp
+V188 | Q-DNA-V188-SAMPLE01 | [0.0, 15.75] | n=119 | p90=0.0433 | face=0/30 | affine=2 | QDNA_V176_V210.json | Điện thoại che mặt
+V189 | Q-DNA-V189-SAMPLE01 | [0.0, 11.0] | n=83 | p90=0.11445 | face=6/21 | affine=81 | QDNA_V176_V210.json | Cận thân trên
+V190 | Q-DNA-V190-SAMPLE01 | [0.0, 23.5] | n=177 | p90=0.15371 | face=19/45 | affine=140 | QDNA_V176_V210.json | Cầm quạt
+V191 | Q-DNA-V191-SAMPLE01 | [0.0, 21.75] | n=164 | p90=0.24971 | face=32/41 | affine=64 | QDNA_V176_V210.json | Cầm áo trên móc
+V192 | Q-DNA-V192-SAMPLE01 | [0.0, 25.75] | n=194 | p90=0.08077 | face=42/49 | affine=164 | QDNA_V176_V210.json | Thân nghiêng
+V193 | Q-DNA-V193-SAMPLE01 | [0.0, 14.75] | n=112 | p90=0.20955 | face=8/28 | affine=107 | QDNA_V176_V210.json | Xoay nghiêng
+V194 | Q-DNA-V194-SAMPLE01 | [0.0, 10.0] | n=76 | p90=0.17068 | face=4/19 | affine=53 | QDNA_V176_V210.json | Nghiêng thân
+V195 | Q-DNA-V195-SAMPLE01 | [0.0, 22.5] | n=169 | p90=0.12784 | face=16/43 | affine=122 | QDNA_V176_V210.json | Giữ váy trên móc
+V196 | Q-DNA-V196-SAMPLE01 | [0.0, 9.75] | n=74 | p90=0.10269 | face=1/19 | affine=44 | QDNA_V176_V210.json | Chính diện cầm điện thoại
+V197 | Q-DNA-V197-SAMPLE01 | [0.0, 12.0] | n=91 | p90=0.19183 | face=0/23 | affine=88 | QDNA_V176_V210.json | Giữ jean
+V198 | Q-DNA-V198-SAMPLE01 | [0.0, 14.5] | n=110 | p90=0.22685 | face=12/28 | affine=100 | QDNA_V176_V210.json | Quay lưng nghiêng
+V199 | Q-DNA-V199-SAMPLE01 | [0.0, 9.75] | n=74 | p90=0.19032 | face=18/19 | affine=50 | QDNA_V176_V210.json | Tay thấp
+V200 | Q-DNA-V200-SAMPLE01 | [0.0, 14.5] | n=110 | p90=0.27036 | face=24/28 | affine=62 | QDNA_V176_V210.json | Tay thấp
+V201 | Q-DNA-V201-SAMPLE01 | [0.0, 14.5] | n=110 | p90=0.18254 | face=27/28 | affine=104 | QDNA_V176_V210.json | Một tay cao
+V202 | Q-DNA-V202-SAMPLE01 | [0.0, 13.25] | n=100 | p90=0.20219 | face=0/25 | affine=72 | QDNA_V176_V210.json | Quay gương
+V203 | Q-DNA-V203-SAMPLE01 | [0.0, 14.75] | n=112 | p90=0.2729 | face=22/28 | affine=43 | QDNA_V176_V210.json | Tay thấp
+V204 | Q-DNA-V204-SAMPLE01 | [0.0, 16.5] | n=125 | p90=0.07901 | face=0/32 | affine=106 | QDNA_V176_V210.json | Khung nhòe
+V205 | Q-DNA-V205-SAMPLE01 | [0.0, 14.0] | n=106 | p90=0.17134 | face=10/27 | affine=65 | QDNA_V176_V210.json | Toàn thân nghiêng
+V206 | Q-DNA-V206-SAMPLE01 | [0.0, 19.5] | n=147 | p90=0.21563 | face=37/37 | affine=146 | QDNA_V176_V210.json | Hai tay mở
+V207 | Q-DNA-V207-SAMPLE01 | [0.0, 13.0] | n=98 | p90=0.1731 | face=9/25 | affine=91 | QDNA_V176_V210.json | Toàn thân cầm túi
+V208 | Q-DNA-V208-SAMPLE01 | [0.0, 19.5] | n=147 | p90=0.27307 | face=33/37 | affine=15 | QDNA_V176_V210.json | Tay gần eo
+V209 | Q-DNA-V209-SAMPLE01 | [0.0, 13.0] | n=98 | p90=0.12155 | face=0/25 | affine=96 | QDNA_V176_V210.json | Nâng chân
+V210 | Q-DNA-V210-SAMPLE01 | [0.0, 9.75] | n=74 | p90=0.18273 | face=18/19 | affine=66 | QDNA_V176_V210.json | Tay hông
+V211 | Q-DNA-V211-SAMPLE01 | [0.0, 9.75] | n=74 | p90=0.20756 | face=18/19 | affine=16 | QDNA_V211_V245.json | Tay thấp
+V212 | Q-DNA-V212-SAMPLE01 | [0.0, 14.75] | n=112 | p90=0.1913 | face=16/28 | affine=86 | QDNA_V211_V245.json | Đứng tay thấp
+V213 | Q-DNA-V213-SAMPLE01 | [0.0, 62.5] | n=469 | p90=0.07256 | face=7/118 | affine=391 | QDNA_V211_V245.json | Tay giữ túi
+V214 | Q-DNA-V214-SAMPLE01 | [0.0, 17.0] | n=128 | p90=0.31365 | face=30/32 | affine=16 | QDNA_V211_V245.json | Đứng cạnh nhau
+V214 | Q-DNA-V214-DENSE01 | [9.0, 12.0] | n=24 | p90=0.30332 | face=5/6 | affine=2 | QDNA_V211_V245.json | Hai người đứng trước/sau, tay gần vai
+V214 | Q-DNA-V214-M01 | [9.0, 10.5] | n=13 | p90=0.26992 | face=2/3 | affine=1 | QDNA_V211_V245.json | Hai người đứng trước/sau, tay gần vai
+V214 | Q-DNA-V214-M02 | [10.5, 12.0] | n=12 | p90=0.31804 | face=3/3 | affine=1 | QDNA_V211_V245.json | Tay trước thấp và hướng ra
+V215 | Q-DNA-V215-SAMPLE01 | [0.0, 16.75] | n=127 | p90=0.09504 | face=0/32 | affine=120 | QDNA_V211_V245.json | Nghiêng cầm điện thoại
+V216 | Q-DNA-V216-SAMPLE01 | [0.0, 19.75] | n=159 | p90=0.12914 | face=38/40 | affine=120 | QDNA_V211_V245.json | Chính diện
+V217 | Q-DNA-V217-SAMPLE01 | [0.0, 12.25] | n=93 | p90=0.0689 | face=0/24 | affine=92 | QDNA_V211_V245.json | Chân chéo
+V218 | Q-DNA-V218-SAMPLE01 | [0.0, 27.0] | n=203 | p90=0.22591 | face=1/51 | affine=78 | QDNA_V211_V245.json | Một người hạ thấp
+V219 | Q-DNA-V219-SAMPLE01 | [0.0, 14.75] | n=112 | p90=0.18278 | face=7/28 | affine=108 | QDNA_V211_V245.json | Tay ngang eo
+V220 | Q-DNA-V220-SAMPLE01 | [0.0, 13.25] | n=100 | p90=0.09331 | face=14/25 | affine=43 | QDNA_V211_V245.json | Tay gần tóc
+V221 | Q-DNA-V221-SAMPLE01 | [0.0, 9.75] | n=74 | p90=0.26622 | face=19/19 | affine=26 | QDNA_V211_V245.json | Mở tay
+V222 | Q-DNA-V222-SAMPLE01 | [0.0, 22.25] | n=167 | p90=0.31954 | face=16/42 | affine=103 | QDNA_V211_V245.json | Bước cạnh cây
+V223 | Q-DNA-V223-SAMPLE01 | [0.0, 9.75] | n=74 | p90=0.18765 | face=19/19 | affine=43 | QDNA_V211_V245.json | Tay thấp
+V224 | Q-DNA-V224-SAMPLE01 | [0.0, 24.5] | n=185 | p90=0.15328 | face=47/47 | affine=142 | QDNA_V211_V245.json | Nghiêng mặt
+V225 | Q-DNA-V225-SAMPLE01 | [0.0, 11.0] | n=83 | p90=0.14724 | face=12/21 | affine=78 | QDNA_V211_V245.json | Quay lưng
+V226 | Q-DNA-V226-SAMPLE01 | [0.0, 16.0] | n=121 | p90=0.08778 | face=0/31 | affine=103 | QDNA_V211_V245.json | Khung nhòe
+V227 | Q-DNA-V227-SAMPLE01 | [0.0, 14.75] | n=112 | p90=0.09323 | face=28/28 | affine=96 | QDNA_V211_V245.json | Chính diện
+V228 | Q-DNA-V228-SAMPLE01 | [0.0, 14.0] | n=106 | p90=0.13393 | face=5/27 | affine=86 | QDNA_V211_V245.json | Hai người đứng xa
+V229 | Q-DNA-V229-SAMPLE01 | [0.0, 8.25] | n=63 | p90=0.09931 | face=0/16 | affine=54 | QDNA_V211_V245.json | Áo trắng
+V230 | Q-DNA-V230-SAMPLE01 | [0.0, 16.0] | n=121 | p90=0.23882 | face=22/31 | affine=70 | QDNA_V211_V245.json | Tay thấp
+V231 | Q-DNA-V231-SAMPLE01 | [0.0, 11.75] | n=89 | p90=0.24042 | face=23/23 | affine=4 | QDNA_V211_V245.json | Tay thấp
+V232 | Q-DNA-V232-SAMPLE01 | [0.0, 19.75] | n=149 | p90=0.25178 | face=0/38 | affine=97 | QDNA_V211_V245.json | Toàn thân
+V233 | Q-DNA-V233-SAMPLE01 | [0.0, 13.5] | n=102 | p90=0.30167 | face=22/26 | affine=26 | QDNA_V211_V245.json | Cận mặt
+V234 | Q-DNA-V234-SAMPLE01 | [0.0, 9.5] | n=72 | p90=0.27334 | face=1/18 | affine=32 | QDNA_V211_V245.json | Nâng áo hoa
+V235 | Q-DNA-V235-SAMPLE01 | [0.0, 19.5] | n=142 | p90=0.15856 | face=24/36 | affine=111 | QDNA_V211_V245.json | Nghiêng
+V236 | Q-DNA-V236-SAMPLE01 | [0.0, 16.5] | n=125 | p90=0.0698 | face=0/32 | affine=118 | QDNA_V211_V245.json | Cầm điện thoại
+V237 | Q-DNA-V237-SAMPLE01 | [0.0, 14.75] | n=112 | p90=0.30536 | face=27/28 | affine=33 | QDNA_V211_V245.json | Tay thấp
+V238 | Q-DNA-V238-SAMPLE01 | [0.0, 26.75] | n=202 | p90=0.16981 | face=16/51 | affine=168 | QDNA_V211_V245.json | Mặc váy nghiêng
+V239 | Q-DNA-V239-SAMPLE01 | [0.0, 14.75] | n=112 | p90=0.08646 | face=27/28 | affine=111 | QDNA_V211_V245.json | Tay cạnh hông
+V240 | Q-DNA-V240-SAMPLE01 | [0.0, 17.25] | n=130 | p90=0.16732 | face=14/33 | affine=114 | QDNA_V211_V245.json | Cầm quạt
+V241 | Q-DNA-V241-SAMPLE01 | [0.0, 9.75] | n=74 | p90=0.1121 | face=19/19 | affine=69 | QDNA_V211_V245.json | Tay thấp
+V242 | Q-DNA-V242-SAMPLE01 | [0.0, 15.0] | n=113 | p90=0.21552 | face=5/29 | affine=24 | QDNA_V211_V245.json | Tay cao
+V243 | Q-DNA-V243-SAMPLE01 | [0.0, 9.75] | n=74 | p90=0.21859 | face=19/19 | affine=67 | QDNA_V211_V245.json | Tay hông
+V244 | Q-DNA-V244-SAMPLE01 | [0.0, 26.25] | n=198 | p90=0.18411 | face=1/50 | affine=156 | QDNA_V211_V245.json | Tay cao
+V245 | Q-DNA-V245-SAMPLE01 | [0.0, 14.0] | n=106 | p90=0.32377 | face=0/27 | affine=16 | QDNA_V211_V245.json | Mặt sau
+V246 | Q-DNA-V246-SAMPLE01 | [0.0, 14.75] | n=95 | p90=0.16044 | face=0/24 | affine=25 | QDNA_V246_V280.json | Áo xanh đứng
+V246 | Q-DNA-V246-DENSE01 | [6.052069, 9.02593] | n=20 | p90=0.15306 | face=0/5 | affine=4 | QDNA_V246_V280.json | Áo xanh, nằm, tay thấp
+V246 | Q-DNA-V246-M01 | [6.052069, 7.512913] | n=10 | p90=0.1462 | face=0/3 | affine=2 | QDNA_V246_V280.json | Áo xanh, nằm, tay thấp
+V246 | Q-DNA-V246-M02 | [7.512913, 9.02593] | n=11 | p90=0.15758 | face=0/3 | affine=2 | QDNA_V246_V280.json | Cánh quạt giữa khung, lộ vải hồng cạnh phải
+V247 | Q-DNA-V247-SAMPLE01 | [0.0, 22.75] | n=172 | p90=0.18878 | face=27/43 | affine=107 | QDNA_V246_V280.json | Nghiêng thân
+V248 | Q-DNA-V248-SAMPLE01 | [0.0, 20.0] | n=151 | p90=0.15149 | face=0/38 | affine=150 | QDNA_V246_V280.json | Tay gần mũ
+V249 | Q-DNA-V249-SAMPLE01 | [0.0, 9.75] | n=74 | p90=0.26953 | face=15/19 | affine=9 | QDNA_V246_V280.json | Tay thấp
+V250 | Q-DNA-V250-SAMPLE01 | [0.0, 19.5] | n=147 | p90=0.22962 | face=37/37 | affine=146 | QDNA_V246_V280.json | Tay thấp
+V251 | Q-DNA-V251-SAMPLE01 | [0.0, 22.75] | n=172 | p90=0.16754 | face=22/43 | affine=154 | QDNA_V246_V280.json | Cầm áo trên móc
+V252 | Q-DNA-V252-SAMPLE01 | [0.0, 14.75] | n=112 | p90=0.21172 | face=21/28 | affine=108 | QDNA_V246_V280.json | Thân nghiêng
+V253 | Q-DNA-V253-SAMPLE01 | [0.0, 20.75] | n=157 | p90=0.11031 | face=25/40 | affine=88 | QDNA_V246_V280.json | Cầm túi
+V254 | Q-DNA-V254-SAMPLE01 | [0.0, 22.75] | n=171 | p90=0.10882 | face=17/43 | affine=124 | QDNA_V246_V280.json | Nghiêng mặc
+V255 | Q-DNA-V255-SAMPLE01 | [0.0, 14.75] | n=112 | p90=0.03208 | face=1/28 | affine=85 | QDNA_V246_V280.json | Khung nhòe
+V256 | Q-DNA-V256-SAMPLE01 | [0.0, 24.0] | n=181 | p90=0.05155 | face=6/46 | affine=163 | QDNA_V246_V280.json | Đứng trên bậc
+V257 | Q-DNA-V257-SAMPLE01 | [0.0, 19.75] | n=149 | p90=0.17564 | face=34/38 | affine=109 | QDNA_V246_V280.json | Tay cao trước thân
+V258 | Q-DNA-V258-SAMPLE01 | [0.0, 14.5] | n=110 | p90=0.16316 | face=28/28 | affine=27 | QDNA_V246_V280.json | Tay thấp
+V259 | Q-DNA-V259-SAMPLE01 | [0.0, 14.75] | n=112 | p90=0.31233 | face=4/28 | affine=65 | QDNA_V246_V280.json | Một tay nâng
+V260 | Q-DNA-V260-SAMPLE01 | [0.0, 14.75] | n=112 | p90=0.24969 | face=28/28 | affine=111 | QDNA_V246_V280.json | Mở tay
+V261 | Q-DNA-V261-SAMPLE01 | [0.0, 26.75] | n=202 | p90=0.11038 | face=0/51 | affine=182 | QDNA_V246_V280.json | Đứng
+V262 | Q-DNA-V262-SAMPLE01 | [0.0, 14.75] | n=112 | p90=0.33512 | face=14/28 | affine=65 | QDNA_V246_V280.json | Bước
+V263 | Q-DNA-V263-SAMPLE01 | [0.0, 9.75] | n=74 | p90=0.3163 | face=19/19 | affine=4 | QDNA_V246_V280.json | Chống hông
+V264 | Q-DNA-V264-SAMPLE01 | [0.0, 23.5] | n=177 | p90=0.19404 | face=0/45 | affine=130 | QDNA_V246_V280.json | Cúi người
+V265 | Q-DNA-V265-SAMPLE01 | [0.0, 14.75] | n=112 | p90=0.21615 | face=19/28 | affine=64 | QDNA_V246_V280.json | Tay hông
+V266 | Q-DNA-V266-SAMPLE01 | [0.0, 21.5] | n=162 | p90=0.34767 | face=19/41 | affine=74 | QDNA_V246_V280.json | Đi cạnh cây
+V267 | Q-DNA-V267-SAMPLE01 | [0.0, 30.75] | n=232 | p90=0.09957 | face=0/58 | affine=227 | QDNA_V246_V280.json | Điện thoại che mặt
+V268 | Q-DNA-V268-SAMPLE01 | [0.0, 10.5] | n=80 | p90=0.14329 | face=17/20 | affine=79 | QDNA_V246_V280.json | Nghiêng thân
+V269 | Q-DNA-V269-SAMPLE01 | [0.0, 9.75] | n=74 | p90=0.16186 | face=16/19 | affine=43 | QDNA_V246_V280.json | Chắp tay cạnh mặt
+V270 | Q-DNA-V270-SAMPLE01 | [0.0, 45.0] | n=338 | p90=0.19476 | face=41/85 | affine=302 | QDNA_V246_V280.json | Nghiêng tay cao
+V271 | Q-DNA-V271-SAMPLE01 | [0.0, 9.75] | n=74 | p90=0.29641 | face=0/19 | affine=7 | QDNA_V246_V280.json | Tay mở
+V272 | Q-DNA-V272-SAMPLE01 | [0.0, 9.5] | n=72 | p90=0.24853 | face=14/18 | affine=63 | QDNA_V246_V280.json | Hai tay cao
+V273 | Q-DNA-V273-SAMPLE01 | [0.0, 13.25] | n=100 | p90=0.07894 | face=0/25 | affine=99 | QDNA_V246_V280.json | Đứng toàn thân
+V274 | Q-DNA-V274-SAMPLE01 | [0.0, 10.75] | n=82 | p90=0.29612 | face=2/21 | affine=54 | QDNA_V246_V280.json | Đi ngoài trời
+V275 | Q-DNA-V275-SAMPLE01 | [0.0, 9.75] | n=74 | p90=0.21555 | face=19/19 | affine=71 | QDNA_V246_V280.json | Đi trước
+V276 | Q-DNA-V276-SAMPLE01 | [0.0, 9.75] | n=74 | p90=0.05482 | face=19/19 | affine=57 | QDNA_V246_V280.json | Tay ngang cổ
+V277 | Q-DNA-V277-SAMPLE01 | [0.0, 14.75] | n=112 | p90=0.25448 | face=28/28 | affine=21 | QDNA_V246_V280.json | Tay tạo tim
+V278 | Q-DNA-V278-SAMPLE01 | [0.0, 24.0] | n=181 | p90=0.27131 | face=24/46 | affine=77 | QDNA_V246_V280.json | Nghiêng
+V279 | Q-DNA-V279-SAMPLE01 | [0.0, 38.5] | n=290 | p90=0.08686 | face=55/73 | affine=242 | QDNA_V246_V280.json | Tay giữ túi
+V280 | Q-DNA-V280-SAMPLE01 | [0.0, 18.25] | n=138 | p90=0.23693 | face=11/35 | affine=93 | QDNA_V246_V280.json | Tay gần tóc
+V281 | Q-DNA-V281-SAMPLE01 | [0.0, 13.0] | n=98 | p90=0.10207 | face=10/25 | affine=58 | QDNA_V281_V315.json | Tay trước eo
+V282 | Q-DNA-V282-SAMPLE01 | [0.0, 18.5] | n=140 | p90=0.11847 | face=20/35 | affine=127 | QDNA_V281_V315.json | Cận mặt
+V283 | Q-DNA-V283-SAMPLE01 | [0.0, 29.5] | n=222 | p90=0.16102 | face=41/56 | affine=165 | QDNA_V281_V315.json | Cầm lớp vải
+V284 | Q-DNA-V284-SAMPLE01 | [0.0, 14.5] | n=110 | p90=0.24076 | face=20/28 | affine=38 | QDNA_V281_V315.json | Tay thấp
+V285 | Q-DNA-V285-SAMPLE01 | [0.0, 17.0] | n=128 | p90=0.21615 | face=6/32 | affine=123 | QDNA_V281_V315.json | Giơ áo
+V286 | Q-DNA-V286-SAMPLE01 | [0.0, 24.75] | n=187 | p90=0.18918 | face=30/47 | affine=139 | QDNA_V281_V315.json | Chỉnh nơ
+V287 | Q-DNA-V287-SAMPLE01 | [0.0, 9.75] | n=74 | p90=0.27973 | face=19/19 | affine=32 | QDNA_V281_V315.json | Đứng
+V288 | Q-DNA-V288-SAMPLE01 | [0.0, 19.75] | n=149 | p90=0.16844 | face=16/38 | affine=83 | QDNA_V281_V315.json | Tay thấp
+V289 | Q-DNA-V289-SAMPLE01 | [0.0, 20.5] | n=155 | p90=0.15253 | face=20/39 | affine=120 | QDNA_V281_V315.json | Cầm lớp ngoài
+V290 | Q-DNA-V290-SAMPLE01 | [0.0, 13.0] | n=105 | p90=0.34075 | face=2/27 | affine=70 | QDNA_V281_V315.json | Bước nghiêng
+V291 | Q-DNA-V291-SAMPLE01 | [0.0, 14.0] | n=106 | p90=0.08223 | face=26/27 | affine=97 | QDNA_V281_V315.json | Toàn thân
+V292 | Q-DNA-V292-SAMPLE01 | [0.0, 14.75] | n=112 | p90=0.1735 | face=28/28 | affine=62 | QDNA_V281_V315.json | Tay trên tóc
+V293 | Q-DNA-V293-SAMPLE01 | [0.0, 24.0] | n=181 | p90=0.22038 | face=32/46 | affine=126 | QDNA_V281_V315.json | Nghiêng
+V294 | Q-DNA-V294-SAMPLE01 | [0.0, 14.5] | n=117 | p90=0.24748 | face=29/30 | affine=59 | QDNA_V281_V315.json | Tay thấp
+V295 | Q-DNA-V295-SAMPLE01 | [0.0, 17.5] | n=132 | p90=0.11823 | face=31/33 | affine=127 | QDNA_V281_V315.json | Tay thấp
+V296 | Q-DNA-V296-SAMPLE01 | [0.0, 19.5] | n=147 | p90=0.16159 | face=15/37 | affine=146 | QDNA_V281_V315.json | Cận mặt
+V297 | Q-DNA-V297-SAMPLE01 | [0.0, 9.75] | n=74 | p90=0.21594 | face=19/19 | affine=61 | QDNA_V281_V315.json | Tay thấp
+V298 | Q-DNA-V298-SAMPLE01 | [0.0, 19.75] | n=149 | p90=0.17354 | face=28/38 | affine=102 | QDNA_V281_V315.json | Tay thấp
+V299 | Q-DNA-V299-SAMPLE01 | [0.0, 9.5] | n=72 | p90=0.27019 | face=12/18 | affine=9 | QDNA_V281_V315.json | Tay thấp
+V300 | Q-DNA-V300-SAMPLE01 | [0.0, 9.5] | n=72 | p90=0.28853 | face=10/18 | affine=64 | QDNA_V281_V315.json | Tay thấp
+V301 | Q-DNA-V301-SAMPLE01 | [0.0, 9.75] | n=74 | p90=0.1752 | face=16/19 | affine=19 | QDNA_V281_V315.json | Tay thấp
+V302 | Q-DNA-V302-SAMPLE01 | [0.0, 15.25] | n=115 | p90=0.20342 | face=25/29 | affine=51 | QDNA_V281_V315.json | Cận thân
+V303 | Q-DNA-V303-SAMPLE01 | [0.0, 24.0] | n=180 | p90=0.05362 | face=0/45 | affine=139 | QDNA_V281_V315.json | Toàn váy
+V303 | Q-DNA-V303-DENSE01 | [6.0, 9.0] | n=23 | p90=0.23273 | face=0/5 | affine=11 | QDNA_V281_V315.json | Tà váy trên mannequin
+V303 | Q-DNA-V303-M01 | [6.0, 7.5] | n=12 | p90=0.23368 | face=0/3 | affine=4 | QDNA_V281_V315.json | Tà váy trên mannequin
+V303 | Q-DNA-V303-M02 | [7.5, 9.0] | n=12 | p90=0.23178 | face=0/3 | affine=7 | QDNA_V281_V315.json | Tay giữ mép trên
+V304 | Q-DNA-V304-SAMPLE01 | [0.0, 16.25] | n=123 | p90=0.23214 | face=0/31 | affine=110 | QDNA_V281_V315.json | Tay hông
+V305 | Q-DNA-V305-SAMPLE01 | [0.0, 9.75] | n=74 | p90=0.15527 | face=19/19 | affine=37 | QDNA_V281_V315.json | Chống hông
+V306 | Q-DNA-V306-SAMPLE01 | [0.0, 13.0] | n=98 | p90=0.09628 | face=16/25 | affine=92 | QDNA_V281_V315.json | Tay thấp
+V307 | Q-DNA-V307-SAMPLE01 | [0.0, 30.25] | n=228 | p90=0.17777 | face=0/57 | affine=189 | QDNA_V281_V315.json | Người đi ngang
+V308 | Q-DNA-V308-SAMPLE01 | [0.0, 8.75] | n=67 | p90=0.15392 | face=6/17 | affine=64 | QDNA_V281_V315.json | Ngồi ôm gấu
+V309 | Q-DNA-V309-SAMPLE01 | [0.0, 28.5] | n=215 | p90=0.11725 | face=0/54 | affine=210 | QDNA_V281_V315.json | Tay thấp chính diện
+V310 | Q-DNA-V310-SAMPLE01 | [0.0, 15.0] | n=113 | p90=0.06488 | face=3/29 | affine=92 | QDNA_V281_V315.json | Chống hông
+V311 | Q-DNA-V311-SAMPLE01 | [0.0, 9.75] | n=74 | p90=0.11859 | face=1/19 | affine=73 | QDNA_V281_V315.json | Tay tiến trước
+V312 | Q-DNA-V312-SAMPLE01 | [0.0, 14.75] | n=112 | p90=0.2264 | face=14/28 | affine=106 | QDNA_V281_V315.json | Tay ở hông, tay gần cằm
+V313 | Q-DNA-V313-SAMPLE01 | [0.0, 19.25] | n=146 | p90=0.04058 | face=0/37 | affine=142 | QDNA_V281_V315.json | Trang phục sáng mở đầu
+V314 | Q-DNA-V314-SAMPLE01 | [0.0, 16.75] | n=127 | p90=0.08034 | face=0/32 | affine=124 | QDNA_V281_V315.json | Một tay giữ điện thoại che mặt
+V315 | Q-DNA-V315-SAMPLE01 | [0.0, 14.25] | n=108 | p90=0.21069 | face=21/27 | affine=20 | QDNA_V281_V315.json | Tay ngang thân
+V316 | Q-DNA-V316-SAMPLE01 | [0.0, 12.75] | n=97 | p90=0.2056 | face=12/25 | affine=76 | QDNA_V316_V345.json | Một người tiến trước
+V316 | Q-DNA-V316-DENSE01 | [6.0, 9.0] | n=23 | p90=0.15428 | face=0/5 | affine=16 | QDNA_V316_V345.json | Người áo đen trước, tay mở, người áo trắng khuất một phần
+V317 | Q-DNA-V317-SAMPLE01 | [0.0, 7.75] | n=59 | p90=0.1958 | face=15/15 | affine=31 | QDNA_V316_V345.json | Tay dưới cằm
+V318 | Q-DNA-V318-SAMPLE01 | [0.0, 14.75] | n=112 | p90=0.23682 | face=28/28 | affine=75 | QDNA_V316_V345.json | Tay thấp
+V319 | Q-DNA-V319-SAMPLE01 | [0.0, 21.0] | n=158 | p90=0.16715 | face=3/40 | affine=94 | QDNA_V316_V345.json | Hai người nâng tay
+V320 | Q-DNA-V320-SAMPLE01 | [0.0, 9.75] | n=74 | p90=0.16883 | face=19/19 | affine=73 | QDNA_V316_V345.json | Tay thấp
+V321 | Q-DNA-V321-SAMPLE01 | [0.0, 19.75] | n=149 | p90=0.21855 | face=29/38 | affine=3 | QDNA_V316_V345.json | Nghiêng đầu
+V321 | Q-DNA-V321-DENSE01 | [5.0, 8.0] | n=24 | p90=0.20751 | face=6/6 | affine=0 | QDNA_V316_V345.json | Hai tay gần vai, miệng cười nhẹ
+V322 | Q-DNA-V322-SAMPLE01 | [0.0, 16.5] | n=125 | p90=0.1251 | face=1/32 | affine=119 | QDNA_V316_V345.json | Điện thoại che mặt
+V323 | Q-DNA-V323-SAMPLE01 | [0.0, 16.5] | n=125 | p90=0.15485 | face=29/32 | affine=115 | QDNA_V316_V345.json | Tay lên ngực
+V324 | Q-DNA-V324-SAMPLE01 | [0.0, 9.5] | n=72 | p90=0.21696 | face=15/18 | affine=13 | QDNA_V316_V345.json | Nắm mép áo
+V325 | Q-DNA-V325-SAMPLE01 | [0.0, 14.5] | n=110 | p90=0.23199 | face=15/28 | affine=81 | QDNA_V316_V345.json | Góc lưng nghiêng
+V326 | Q-DNA-V326-SAMPLE01 | [0.0, 14.75] | n=112 | p90=0.19016 | face=28/28 | affine=111 | QDNA_V316_V345.json | Tay hông
+V327 | Q-DNA-V327-SAMPLE01 | [0.0, 14.75] | n=112 | p90=0.18631 | face=21/28 | affine=110 | QDNA_V316_V345.json | Tay thấp
+V328 | Q-DNA-V328-SAMPLE01 | [0.0, 28.0] | n=211 | p90=0.04721 | face=40/53 | affine=177 | QDNA_V316_V345.json | Nâng tay và gấu
+V329 | Q-DNA-V329-SAMPLE01 | [0.0, 22.75] | n=172 | p90=0.13892 | face=0/43 | affine=167 | QDNA_V316_V345.json | Người trước tiến gần
+V330 | Q-DNA-V330-SAMPLE01 | [0.0, 14.75] | n=112 | p90=0.12997 | face=28/28 | affine=111 | QDNA_V316_V345.json | Chống hông
+V331 | Q-DNA-V331-SAMPLE01 | [0.0, 9.75] | n=74 | p90=0.21825 | face=5/19 | affine=73 | QDNA_V316_V345.json | Tay chống hông và gần cằm
+V332 | Q-DNA-V332-SAMPLE01 | [0.0, 9.75] | n=74 | p90=0.1223 | face=19/19 | affine=52 | QDNA_V316_V345.json | Tay hông, tay chỉnh tóc
+V333 | Q-DNA-V333-SAMPLE01 | [0.0, 21.25] | n=160 | p90=0.16106 | face=1/40 | affine=158 | QDNA_V316_V345.json | Luân phiên một người trong khung
+V334 | Q-DNA-V334-SAMPLE01 | [0.0, 23.0] | n=173 | p90=0.01931 | face=0/44 | affine=147 | QDNA_V316_V345.json | Bước chính diện
+V335 | Q-DNA-V335-SAMPLE01 | [0.0, 14.75] | n=112 | p90=0.18993 | face=27/28 | affine=109 | QDNA_V316_V345.json | Nghiêng thân
+V336 | Q-DNA-V336-SAMPLE01 | [0.0, 14.75] | n=112 | p90=0.26246 | face=24/28 | affine=105 | QDNA_V316_V345.json | Tay hông
+V337 | Q-DNA-V337-SAMPLE01 | [0.0, 23.0] | n=173 | p90=0.1457 | face=4/44 | affine=172 | QDNA_V316_V345.json | Hai người bước và đưa tay
+V338 | Q-DNA-V338-SAMPLE01 | [0.0, 9.75] | n=74 | p90=0.1778 | face=19/19 | affine=61 | QDNA_V316_V345.json | Tay ở túi quần
+V339 | Q-DNA-V339-SAMPLE01 | [0.0, 14.25] | n=108 | p90=0.0557 | face=5/27 | affine=106 | QDNA_V316_V345.json | Mặc khoác mở đầu
+V340 | Q-DNA-V340-SAMPLE01 | [0.0, 14.25] | n=108 | p90=0.17181 | face=19/27 | affine=104 | QDNA_V316_V345.json | Góc nghiêng
+V340 | Q-DNA-V340-DENSE01 | [3.0, 6.0] | n=24 | p90=0.16856 | face=6/6 | affine=23 | QDNA_V316_V345.json | Một tim ngón tay trước ống kính, tay kia trên ngực
+V341 | Q-DNA-V341-SAMPLE01 | [0.0, 14.75] | n=112 | p90=0.20241 | face=28/28 | affine=40 | QDNA_V316_V345.json | Tay hông
+V342 | Q-DNA-V342-SAMPLE01 | [0.0, 9.75] | n=74 | p90=0.14561 | face=17/19 | affine=71 | QDNA_V316_V345.json | Hai dấu V
+V343 | Q-DNA-V343-SAMPLE01 | [0.0, 20.25] | n=163 | p90=0.23955 | face=37/41 | affine=133 | QDNA_V316_V345.json | Nắm tà
+V344 | Q-DNA-V344-SAMPLE01 | [0.0, 14.75] | n=112 | p90=0.13952 | face=27/28 | affine=111 | QDNA_V316_V345.json | Đưa tay gần ống kính
+V345 | Q-DNA-V345-SAMPLE01 | [0.0, 21.5] | n=162 | p90=0.19084 | face=26/41 | affine=116 | QDNA_V316_V345.json | Chỉnh tóc
+V345 | Q-DNA-V345-DENSE01 | [15.0, 18.0] | n=24 | p90=0.25937 | face=3/6 | affine=7 | QDNA_V316_V345.json | Ôm gấu, đầu hơi nghiêng, nhìn camera

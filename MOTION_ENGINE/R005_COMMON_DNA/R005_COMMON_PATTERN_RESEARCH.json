@@ -1,0 +1,3245 @@
+{
+  "research_id": "R005-COMMON-PATTERNS-001",
+  "status": "RESEARCHED_DESCRIPTIVE_NOT_PERFORMANCE_VALIDATED",
+  "parent_versions": [
+    "V1.6.0_B014",
+    "R004.1"
+  ],
+  "scope": {
+    "source_analysis_count": 345,
+    "motion_dna_count": 476,
+    "fashion_source_count": 344,
+    "dance_gesture_source_count": 123,
+    "dense_dance_source_count": 23,
+    "dance_source_ids": [
+      "V003",
+      "V007",
+      "V009",
+      "V012",
+      "V014",
+      "V015",
+      "V018",
+      "V028",
+      "V029",
+      "V035",
+      "V037",
+      "V041",
+      "V043",
+      "V044",
+      "V047",
+      "V048",
+      "V052",
+      "V053",
+      "V055",
+      "V059",
+      "V063",
+      "V064",
+      "V065",
+      "V066",
+      "V068",
+      "V069",
+      "V072",
+      "V075",
+      "V076",
+      "V077",
+      "V078",
+      "V079",
+      "V081",
+      "V089",
+      "V092",
+      "V093",
+      "V095",
+      "V096",
+      "V102",
+      "V104",
+      "V105",
+      "V106",
+      "V107",
+      "V108",
+      "V109",
+      "V110",
+      "V111",
+      "V112",
+      "V113",
+      "V114",
+      "V115",
+      "V116",
+      "V117",
+      "V118",
+      "V119",
+      "V120",
+      "V121",
+      "V122",
+      "V123",
+      "V124",
+      "V125",
+      "V126",
+      "V127",
+      "V128",
+      "V129",
+      "V130",
+      "V131",
+      "V133",
+      "V135",
+      "V137",
+      "V138",
+      "V139",
+      "V140",
+      "V141",
+      "V142",
+      "V143",
+      "V144",
+      "V146",
+      "V147",
+      "V148",
+      "V149",
+      "V150",
+      "V151",
+      "V158",
+      "V160",
+      "V161",
+      "V162",
+      "V164",
+      "V165",
+      "V168",
+      "V169",
+      "V170",
+      "V171",
+      "V172",
+      "V173",
+      "V174",
+      "V175",
+      "V311",
+      "V312",
+      "V315",
+      "V316",
+      "V318",
+      "V319",
+      "V320",
+      "V321",
+      "V323",
+      "V324",
+      "V325",
+      "V326",
+      "V327",
+      "V329",
+      "V330",
+      "V331",
+      "V332",
+      "V335",
+      "V336",
+      "V337",
+      "V340",
+      "V341",
+      "V342",
+      "V343",
+      "V344",
+      "V345"
+    ],
+    "dense_source_ids": [
+      "V003",
+      "V037",
+      "V052",
+      "V076",
+      "V092",
+      "V104",
+      "V107",
+      "V112",
+      "V122",
+      "V124",
+      "V126",
+      "V128",
+      "V131",
+      "V137",
+      "V149",
+      "V158",
+      "V161",
+      "V171",
+      "V172",
+      "V316",
+      "V321",
+      "V340",
+      "V345"
+    ],
+    "source_independence": "UNVERIFIED; count source IDs once, not independent creators or footage"
+  },
+  "method": {
+    "qualitative": "Case-insensitive regex mentions in actual source description and MOTION_TIMELINE observed descriptions/cues; union by video ID. No claim that unmentioned features absent. Dense subset selected historically, not random. Same-cue regex is a separate check.",
+    "formats": [
+      "GESTURE_DANCE",
+      "FASHION_GESTURE",
+      "GROUP_DANCE",
+      "GESTURE_SHOWCASE",
+      "SEATED_GESTURE"
+    ],
+    "quantitative": "R004 source series: per-video median flow P90 in (0,1], (1,3], (3,end], excluding flagged cut candidates; median across video medians. Face center/height from largest detector box per sample t<=3, require >=3 detections; peripheral affine translation normalized to frame dimensions and absolute rotation per interval, require >=3 estimates. All are image proxies."
+  },
+  "observed_feature_mentions": [
+    {
+      "feature": "tay gần mặt/đầu",
+      "regex": "(?:tay|ngón|nắm tay|bàn tay|lòng bàn tay)[^;,.]{0,20}(?:gần|cạnh|quanh|trước|chỉ về|chỉ vào|chỉ)[^;,.]{0,12}(?:mặt|má|cằm|môi|miệng|mắt|trán|tai|đầu)|chỉ má|chỉ cằm|chỉ môi|tay quanh mặt",
+      "all_count": 48,
+      "dense_count": 15,
+      "video_ids": [
+        "V003",
+        "V009",
+        "V014",
+        "V015",
+        "V028",
+        "V035",
+        "V037",
+        "V044",
+        "V048",
+        "V052",
+        "V063",
+        "V075",
+        "V089",
+        "V093",
+        "V104",
+        "V107",
+        "V111",
+        "V112",
+        "V121",
+        "V122",
+        "V126",
+        "V131",
+        "V133",
+        "V135",
+        "V137",
+        "V138",
+        "V140",
+        "V142",
+        "V144",
+        "V146",
+        "V147",
+        "V148",
+        "V149",
+        "V151",
+        "V158",
+        "V161",
+        "V164",
+        "V168",
+        "V169",
+        "V170",
+        "V171",
+        "V175",
+        "V312",
+        "V315",
+        "V321",
+        "V323",
+        "V324",
+        "V331"
+      ]
+    },
+    {
+      "feature": "lòng bàn tay mở",
+      "regex": "lòng bàn tay mở|bàn tay mở|mở (?:hai |một )?(?:bàn )?tay|(?:hai |một )?tay mở|lòng bàn tay ngửa|ngửa (?:bàn )?tay",
+      "all_count": 71,
+      "dense_count": 21,
+      "video_ids": [
+        "V003",
+        "V014",
+        "V015",
+        "V028",
+        "V029",
+        "V037",
+        "V043",
+        "V048",
+        "V063",
+        "V064",
+        "V065",
+        "V068",
+        "V075",
+        "V076",
+        "V081",
+        "V092",
+        "V095",
+        "V104",
+        "V106",
+        "V107",
+        "V109",
+        "V112",
+        "V121",
+        "V122",
+        "V124",
+        "V126",
+        "V128",
+        "V131",
+        "V133",
+        "V135",
+        "V137",
+        "V138",
+        "V139",
+        "V140",
+        "V141",
+        "V142",
+        "V143",
+        "V144",
+        "V146",
+        "V147",
+        "V148",
+        "V149",
+        "V150",
+        "V151",
+        "V158",
+        "V161",
+        "V165",
+        "V169",
+        "V170",
+        "V171",
+        "V172",
+        "V173",
+        "V174",
+        "V175",
+        "V312",
+        "V315",
+        "V316",
+        "V318",
+        "V321",
+        "V323",
+        "V325",
+        "V326",
+        "V327",
+        "V331",
+        "V332",
+        "V335",
+        "V336",
+        "V340",
+        "V342",
+        "V343",
+        "V344"
+      ]
+    },
+    {
+      "feature": "nghiêng/quay đầu",
+      "regex": "nghiêng đầu|đầu nghiêng|đầu lệch|quay đầu|xoay đầu|đầu xoay|đổi hướng đầu",
+      "all_count": 24,
+      "dense_count": 11,
+      "video_ids": [
+        "V003",
+        "V007",
+        "V009",
+        "V014",
+        "V028",
+        "V052",
+        "V105",
+        "V107",
+        "V112",
+        "V126",
+        "V131",
+        "V135",
+        "V140",
+        "V148",
+        "V149",
+        "V158",
+        "V160",
+        "V162",
+        "V164",
+        "V171",
+        "V321",
+        "V332",
+        "V342",
+        "V345"
+      ]
+    },
+    {
+      "feature": "cười",
+      "regex": "\\bcười\\b",
+      "all_count": 39,
+      "dense_count": 19,
+      "video_ids": [
+        "V003",
+        "V037",
+        "V052",
+        "V076",
+        "V092",
+        "V104",
+        "V107",
+        "V112",
+        "V122",
+        "V124",
+        "V126",
+        "V131",
+        "V135",
+        "V137",
+        "V139",
+        "V141",
+        "V142",
+        "V149",
+        "V151",
+        "V158",
+        "V160",
+        "V162",
+        "V164",
+        "V171",
+        "V173",
+        "V174",
+        "V312",
+        "V315",
+        "V320",
+        "V321",
+        "V325",
+        "V326",
+        "V327",
+        "V331",
+        "V332",
+        "V340",
+        "V343",
+        "V344",
+        "V345"
+      ]
+    },
+    {
+      "feature": "hướng nhìn camera",
+      "regex": "nhìn (?:về |thẳng )?(?:camera|máy|ống kính)|hướng (?:về )?(?:camera|ống kính)|giao tiếp camera",
+      "all_count": 12,
+      "dense_count": 11,
+      "video_ids": [
+        "V092",
+        "V104",
+        "V107",
+        "V112",
+        "V126",
+        "V128",
+        "V131",
+        "V137",
+        "V316",
+        "V336",
+        "V340",
+        "V345"
+      ]
+    },
+    {
+      "feature": "nhắm mắt/nháy mắt",
+      "regex": "nhắm mắt|mắt (?:nhắm|khép)|nhắm một mắt|nháy mắt",
+      "all_count": 20,
+      "dense_count": 10,
+      "video_ids": [
+        "V037",
+        "V052",
+        "V104",
+        "V107",
+        "V112",
+        "V124",
+        "V128",
+        "V133",
+        "V135",
+        "V142",
+        "V151",
+        "V160",
+        "V162",
+        "V164",
+        "V168",
+        "V170",
+        "V171",
+        "V174",
+        "V321",
+        "V345"
+      ]
+    },
+    {
+      "feature": "môi tròn/chu môi",
+      "regex": "môi tròn|chu môi|môi chu|môi chúm|chúm môi|miệng tròn",
+      "all_count": 16,
+      "dense_count": 11,
+      "video_ids": [
+        "V003",
+        "V037",
+        "V076",
+        "V092",
+        "V104",
+        "V107",
+        "V112",
+        "V133",
+        "V137",
+        "V151",
+        "V160",
+        "V164",
+        "V174",
+        "V321",
+        "V340",
+        "V345"
+      ]
+    },
+    {
+      "feature": "hình tim",
+      "regex": "hình tim|tạo tim|tim ngón|tay tim|dấu tim|ngón tim",
+      "all_count": 10,
+      "dense_count": 4,
+      "video_ids": [
+        "V037",
+        "V076",
+        "V093",
+        "V096",
+        "V104",
+        "V138",
+        "V140",
+        "V174",
+        "V340",
+        "V341"
+      ]
+    },
+    {
+      "feature": "dấu V",
+      "regex": "dấu v\\b|hình v\\b|chữ v\\b(?!(?:;|,)?\\s*(?:áo|cổ))|hai ngón (?:dựng|giơ)",
+      "all_count": 6,
+      "dense_count": 2,
+      "video_ids": [
+        "V007",
+        "V028",
+        "V037",
+        "V330",
+        "V342",
+        "V345"
+      ]
+    },
+    {
+      "feature": "tay bắt chéo",
+      "regex": "bắt chéo (?:tay|cổ tay|cẳng tay)|(?:tay|cổ tay|cẳng tay) bắt chéo|giao tay|chéo tay",
+      "all_count": 16,
+      "dense_count": 6,
+      "video_ids": [
+        "V076",
+        "V096",
+        "V117",
+        "V124",
+        "V126",
+        "V130",
+        "V131",
+        "V138",
+        "V142",
+        "V148",
+        "V149",
+        "V151",
+        "V161",
+        "V312",
+        "V323",
+        "V331"
+      ]
+    },
+    {
+      "feature": "hông/chuyển trọng tâm",
+      "regex": "chuyển trọng tâm|đổi trọng tâm|nghiêng hông|xoay hông|lắc hông|hông (?:nghiêng|xoay|lắc)|chống hông|tay (?:ở|gần|trên) hông",
+      "all_count": 21,
+      "dense_count": 6,
+      "video_ids": [
+        "V003",
+        "V007",
+        "V012",
+        "V037",
+        "V068",
+        "V078",
+        "V093",
+        "V108",
+        "V113",
+        "V119",
+        "V122",
+        "V126",
+        "V128",
+        "V133",
+        "V150",
+        "V165",
+        "V169",
+        "V312",
+        "V321",
+        "V330",
+        "V331"
+      ]
+    },
+    {
+      "feature": "chạm/chỉnh tóc",
+      "regex": "chạm tóc|chỉnh tóc|vuốt tóc|vén tóc|hất tóc|tay (?:lên|chạm|gần) tóc",
+      "all_count": 12,
+      "dense_count": 3,
+      "video_ids": [
+        "V012",
+        "V014",
+        "V035",
+        "V069",
+        "V108",
+        "V113",
+        "V119",
+        "V122",
+        "V162",
+        "V171",
+        "V332",
+        "V345"
+      ]
+    },
+    {
+      "feature": "tay đưa gần camera",
+      "regex": "(?:tay|ngón|lòng bàn tay)[^;,.]{0,18}(?:gần|hướng|về|trước)[^;,.]{0,8}(?:camera|máy|ống kính)",
+      "all_count": 10,
+      "dense_count": 5,
+      "video_ids": [
+        "V053",
+        "V076",
+        "V078",
+        "V111",
+        "V126",
+        "V137",
+        "V171",
+        "V336",
+        "V340",
+        "V344"
+      ]
+    }
+  ],
+  "cooccurrence": {
+    "hands_open_or_near_face_and_expression_mention": {
+      "all_count": 41,
+      "dense_count": 20,
+      "video_ids": [
+        "V003",
+        "V037",
+        "V052",
+        "V076",
+        "V092",
+        "V104",
+        "V107",
+        "V112",
+        "V122",
+        "V124",
+        "V126",
+        "V128",
+        "V131",
+        "V133",
+        "V135",
+        "V137",
+        "V139",
+        "V141",
+        "V142",
+        "V149",
+        "V151",
+        "V158",
+        "V164",
+        "V168",
+        "V170",
+        "V171",
+        "V173",
+        "V174",
+        "V312",
+        "V315",
+        "V316",
+        "V321",
+        "V325",
+        "V326",
+        "V327",
+        "V331",
+        "V332",
+        "V336",
+        "V340",
+        "V343",
+        "V344"
+      ]
+    },
+    "same_sampled_pose_face_or_gaze_and_hand": {
+      "dense_source_count": 21,
+      "observed_cues": {
+        "V003": [
+          {
+            "dna": "DNA-V003-DENSE01",
+            "t": 1.5,
+            "cue": "tay một bên hông, tay kia nâng, cười"
+          },
+          {
+            "dna": "DNA-V003-DENSE01",
+            "t": 2.0,
+            "cue": "một lòng bàn tay mở cạnh mặt, cười"
+          },
+          {
+            "dna": "DNA-V003-DENSE01",
+            "t": 2.5,
+            "cue": "giữ lòng bàn tay mở, môi tròn"
+          },
+          {
+            "dna": "DNA-V003-DENSE01",
+            "t": 3.0,
+            "cue": "hai tay hạ gần hông, mắt nhìn xuống"
+          },
+          {
+            "dna": "DNA-V003-DENSE01",
+            "t": 3.5,
+            "cue": "một nắm tay cạnh vai, môi tròn"
+          },
+          {
+            "dna": "DNA-V003-DENSE01",
+            "t": 4.5,
+            "cue": "hai bàn tay gần ngực, cười"
+          },
+          {
+            "dna": "DNA-V003-DENSE01",
+            "t": 5.5,
+            "cue": "hai nắm tay gần má, cười"
+          }
+        ],
+        "V037": [
+          {
+            "dna": "DNA-V037-DENSE01",
+            "t": 0.0,
+            "cue": "thân nghiêng, tay mở, môi tròn"
+          },
+          {
+            "dna": "DNA-V037-DENSE01",
+            "t": 0.5,
+            "cue": "khung gần, một tay đưa ra trước, cười nhẹ"
+          },
+          {
+            "dna": "DNA-V037-DENSE01",
+            "t": 1.0,
+            "cue": "tay gần hông, cười, mắt khép một bên"
+          },
+          {
+            "dna": "DNA-V037-DENSE01",
+            "t": 3.0,
+            "cue": "chính diện, hai tay thấp, cười nhẹ"
+          },
+          {
+            "dna": "DNA-V037-DENSE01",
+            "t": 4.5,
+            "cue": "hai tay gần má, miệng mở"
+          }
+        ],
+        "V052": [
+          {
+            "dna": "DNA-V052-DENSE01",
+            "t": 1.0,
+            "cue": "hai tay thấp, cười nhẹ"
+          },
+          {
+            "dna": "DNA-V052-DENSE01",
+            "t": 3.5,
+            "cue": "một tay ngang trước ngực và một tay dựng gần mặt, mắt khép"
+          },
+          {
+            "dna": "DNA-V052-DENSE01",
+            "t": 4.5,
+            "cue": "hai tay vẫn tạo khung quanh mặt, cười"
+          },
+          {
+            "dna": "DNA-V052-DENSE01",
+            "t": 5.5,
+            "cue": "hai lòng bàn tay chắp cạnh ngực, mắt khép"
+          }
+        ],
+        "V076": [
+          {
+            "dna": "DNA-V076-DENSE01",
+            "t": 0.0,
+            "cue": "tay thấp, đầu hướng lệch, môi tròn"
+          },
+          {
+            "dna": "DNA-V076-DENSE01",
+            "t": 1.0,
+            "cue": "tay bắt đầu nâng gần eo, cười nhẹ"
+          },
+          {
+            "dna": "DNA-V076-DENSE01",
+            "t": 2.0,
+            "cue": "giữ chắp tay, nhìn xuống"
+          },
+          {
+            "dna": "DNA-V076-DENSE01",
+            "t": 4.5,
+            "cue": "tay chéo thấp hơn, nhìn xuống"
+          }
+        ],
+        "V092": [
+          {
+            "dna": "DNA-V092-DENSE01",
+            "t": 0.5,
+            "cue": "một nắm tay hướng trước, tay kia mở gần eo, cười"
+          },
+          {
+            "dna": "DNA-V092-DENSE01",
+            "t": 1.0,
+            "cue": "giữ tay trước ngực/eo, cười"
+          },
+          {
+            "dna": "DNA-V092-DENSE01",
+            "t": 3.0,
+            "cue": "hai bàn tay mở trước ngực, môi tròn"
+          },
+          {
+            "dna": "DNA-V092-DENSE01",
+            "t": 3.5,
+            "cue": "hai tay tạo cử chỉ ngón, nhìn máy"
+          },
+          {
+            "dna": "DNA-V092-DENSE01",
+            "t": 4.0,
+            "cue": "hai tay chỉ ngón ở ngang ngực, miệng mở"
+          },
+          {
+            "dna": "DNA-V092-DENSE01",
+            "t": 5.0,
+            "cue": "tay hạ lệch về eo, cười nhẹ"
+          },
+          {
+            "dna": "DNA-V092-DENSE01",
+            "t": 5.5,
+            "cue": "hai tay gần eo, cười"
+          }
+        ],
+        "V104": [
+          {
+            "dna": "DNA-V104-DENSE01",
+            "t": 0.5,
+            "cue": "hai tay hông, mắt khép, môi tròn"
+          },
+          {
+            "dna": "DNA-V104-DENSE01",
+            "t": 1.0,
+            "cue": "hai tay hông, nhìn máy"
+          },
+          {
+            "dna": "DNA-V104-DENSE01",
+            "t": 3.0,
+            "cue": "đổi cử chỉ ngón tay, nhìn máy"
+          },
+          {
+            "dna": "DNA-V104-DENSE01",
+            "t": 3.5,
+            "cue": "hai tay mở ra, miệng mở"
+          },
+          {
+            "dna": "DNA-V104-DENSE01",
+            "t": 4.0,
+            "cue": "hai tay tạo tim trước ngực, cười"
+          },
+          {
+            "dna": "DNA-V104-DENSE01",
+            "t": 5.0,
+            "cue": "hai tay tách, miệng mở"
+          }
+        ],
+        "V107": [
+          {
+            "dna": "DNA-V107-DENSE01",
+            "t": 0.5,
+            "cue": "ngón tay gần môi, môi tròn"
+          },
+          {
+            "dna": "DNA-V107-DENSE01",
+            "t": 1.0,
+            "cue": "hai tay dựng gần má, nhìn máy"
+          },
+          {
+            "dna": "DNA-V107-DENSE01",
+            "t": 1.5,
+            "cue": "một lòng bàn tay mở cạnh mặt, một tay ngang ngực, cười"
+          },
+          {
+            "dna": "DNA-V107-DENSE01",
+            "t": 2.5,
+            "cue": "hai ngón trỏ giơ cạnh má, cười"
+          },
+          {
+            "dna": "DNA-V107-DENSE01",
+            "t": 3.0,
+            "cue": "một lòng bàn tay ngang, một bàn tay dựng, mắt khép"
+          },
+          {
+            "dna": "DNA-V107-DENSE01",
+            "t": 3.5,
+            "cue": "một lòng bàn tay ngang đỡ tay dựng, cười"
+          },
+          {
+            "dna": "DNA-V107-DENSE01",
+            "t": 4.0,
+            "cue": "hai tay chỉ về má, miệng mở"
+          },
+          {
+            "dna": "DNA-V107-DENSE01",
+            "t": 5.0,
+            "cue": "hai tay tạo hình tròn gần ngực, mắt khép"
+          }
+        ],
+        "V112": [
+          {
+            "dna": "DNA-V112-DENSE01",
+            "t": 0.5,
+            "cue": "ngón tay gần môi, môi tròn"
+          },
+          {
+            "dna": "DNA-V112-DENSE01",
+            "t": 1.0,
+            "cue": "hai tay dựng gần má, nhìn máy"
+          },
+          {
+            "dna": "DNA-V112-DENSE01",
+            "t": 1.5,
+            "cue": "một lòng bàn tay mở cạnh mặt, một tay ngang ngực, cười"
+          },
+          {
+            "dna": "DNA-V112-DENSE01",
+            "t": 2.5,
+            "cue": "hai ngón trỏ giơ cạnh má, cười"
+          },
+          {
+            "dna": "DNA-V112-DENSE01",
+            "t": 3.0,
+            "cue": "một lòng bàn tay ngang, một bàn tay dựng, mắt khép"
+          },
+          {
+            "dna": "DNA-V112-DENSE01",
+            "t": 3.5,
+            "cue": "một lòng bàn tay ngang đỡ tay dựng, cười"
+          },
+          {
+            "dna": "DNA-V112-DENSE01",
+            "t": 4.0,
+            "cue": "hai tay chỉ về má, miệng mở"
+          },
+          {
+            "dna": "DNA-V112-DENSE01",
+            "t": 5.0,
+            "cue": "hai tay tạo hình tròn gần ngực, mắt khép"
+          }
+        ],
+        "V122": [
+          {
+            "dna": "DNA-V122-DENSE01",
+            "t": 3.0,
+            "cue": "giữ ngón cạnh đầu, mắt nhìn xuống"
+          },
+          {
+            "dna": "DNA-V122-DENSE01",
+            "t": 3.5,
+            "cue": "một tay cạnh đầu, miệng mở"
+          },
+          {
+            "dna": "DNA-V122-DENSE01",
+            "t": 5.5,
+            "cue": "hai lòng bàn tay mở ra bên, cười nhẹ"
+          }
+        ],
+        "V126": [
+          {
+            "dna": "DNA-V126-DENSE01",
+            "t": 8.5,
+            "cue": "hai tay ở eo/hông, cười"
+          },
+          {
+            "dna": "DNA-V126-DENSE01",
+            "t": 9.0,
+            "cue": "tay mở gần eo, đầu lệch, miệng mở"
+          },
+          {
+            "dna": "DNA-V126-DENSE01",
+            "t": 11.5,
+            "cue": "một tay mở, tay kia ngang trên, nhìn máy"
+          }
+        ],
+        "V124": [
+          {
+            "dna": "DNA-V124-DENSE01",
+            "t": 0.0,
+            "cue": "tay thấp, thân nghiêng nhẹ, miệng mở"
+          },
+          {
+            "dna": "DNA-V124-DENSE01",
+            "t": 2.5,
+            "cue": "hai tay chéo trước thân, cười"
+          },
+          {
+            "dna": "DNA-V124-DENSE01",
+            "t": 3.5,
+            "cue": "tay chéo, mắt khép/cười"
+          },
+          {
+            "dna": "DNA-V124-DENSE01",
+            "t": 4.5,
+            "cue": "hai tay mở cạnh hông, miệng mở"
+          },
+          {
+            "dna": "DNA-V124-DENSE01",
+            "t": 5.5,
+            "cue": "hai tay tạo khung ngón bất đối xứng, cười"
+          }
+        ],
+        "V128": [
+          {
+            "dna": "DNA-V128-DENSE01",
+            "t": 3.0,
+            "cue": "hai tay hông, nhìn máy"
+          },
+          {
+            "dna": "DNA-V128-DENSE01",
+            "t": 6.5,
+            "cue": "tay mở thấp trước thân, nhìn máy"
+          },
+          {
+            "dna": "DNA-V128-DENSE01",
+            "t": 8.5,
+            "cue": "hai lòng bàn tay mở trước ngực, mắt khép"
+          }
+        ],
+        "V131": [
+          {
+            "dna": "DNA-V131-DENSE01",
+            "t": 1.5,
+            "cue": "hai tay nắm nhẹ hai bên vải, cười"
+          },
+          {
+            "dna": "DNA-V131-DENSE01",
+            "t": 2.5,
+            "cue": "chính diện, hai tay thấp, cười"
+          },
+          {
+            "dna": "DNA-V131-DENSE02",
+            "t": 4.0,
+            "cue": "một tay ngang ngực, nhìn máy"
+          }
+        ],
+        "V137": [
+          {
+            "dna": "DNA-V137-DENSE01",
+            "t": 1.266667,
+            "cue": "tay thả thấp, nhìn trước"
+          },
+          {
+            "dna": "DNA-V137-DENSE01",
+            "t": 1.5,
+            "cue": "nâng hai tay, miệng mở"
+          },
+          {
+            "dna": "DNA-V137-DENSE01",
+            "t": 3.266667,
+            "cue": "một tay gần má, cười"
+          },
+          {
+            "dna": "DNA-V137-DENSE01",
+            "t": 4.0,
+            "cue": "hai tay trước ngực, cười"
+          }
+        ],
+        "V149": [
+          {
+            "dna": "DNA-V149-DENSE01",
+            "t": 3.266667,
+            "cue": "hai nắm tay cao, nhìn xuống"
+          },
+          {
+            "dna": "DNA-V149-DENSE01",
+            "t": 5.5,
+            "cue": "hai tay ngang ngực, nhìn xuống"
+          }
+        ],
+        "V158": [
+          {
+            "dna": "DNA-V158-DENSE01",
+            "t": 4.5,
+            "cue": "hai tay thấp, miệng mở"
+          },
+          {
+            "dna": "DNA-V158-DENSE01",
+            "t": 5.5,
+            "cue": "hai cẳng tay ngang, miệng mở"
+          },
+          {
+            "dna": "DNA-V158-DENSE01",
+            "t": 5.766667,
+            "cue": "hai cẳng tay ngang, cười"
+          }
+        ],
+        "V171": [
+          {
+            "dna": "DNA-V171-DENSE01",
+            "t": 5.0,
+            "cue": "nắm tay cạnh má, mắt nhắm"
+          },
+          {
+            "dna": "DNA-V171-DENSE01",
+            "t": 5.266667,
+            "cue": "nắm tay cạnh má, miệng mở"
+          },
+          {
+            "dna": "DNA-V171-DENSE01",
+            "t": 5.5,
+            "cue": "nắm tay cạnh má, nhìn trước"
+          },
+          {
+            "dna": "DNA-V171-DENSE01",
+            "t": 6.0,
+            "cue": "tay cạnh má, miệng mở"
+          },
+          {
+            "dna": "DNA-V171-DENSE01",
+            "t": 6.266667,
+            "cue": "ngón trỏ tiến sát ống kính, cười"
+          },
+          {
+            "dna": "DNA-V171-DENSE01",
+            "t": 6.766667,
+            "cue": "thu tay về vai, cười"
+          },
+          {
+            "dna": "DNA-V171-DENSE01",
+            "t": 7.0,
+            "cue": "hai tay gần tóc và thân, cười"
+          },
+          {
+            "dna": "DNA-V171-DENSE01",
+            "t": 7.5,
+            "cue": "tay trước thân, miệng mở"
+          }
+        ],
+        "V172": [
+          {
+            "dna": "DNA-V172-DENSE01",
+            "t": 5.266667,
+            "cue": "đổi vị trí cổ tay, nhìn xuống"
+          }
+        ],
+        "V316": [
+          {
+            "dna": "DNA-V316-DENSE01",
+            "t": 9.0,
+            "cue": "hai người tay trước thân, người đen nhìn camera"
+          }
+        ],
+        "V321": [
+          {
+            "dna": "DNA-V321-DENSE01",
+            "t": 5.0,
+            "cue": "hai tay gần vai, miệng cười nhẹ"
+          },
+          {
+            "dna": "DNA-V321-DENSE01",
+            "t": 5.266667,
+            "cue": "hai tay ngang vai, mắt nhìn xuống, miệng mở"
+          },
+          {
+            "dna": "DNA-V321-DENSE01",
+            "t": 5.5,
+            "cue": "hai tay ngang vai, mắt khép, miệng mở"
+          },
+          {
+            "dna": "DNA-V321-DENSE01",
+            "t": 5.766667,
+            "cue": "tay ngang vai, mắt mở, miệng mở"
+          },
+          {
+            "dna": "DNA-V321-DENSE01",
+            "t": 6.0,
+            "cue": "hai tay hạ và mở, nhìn trước"
+          },
+          {
+            "dna": "DNA-V321-DENSE01",
+            "t": 6.266667,
+            "cue": "tay nâng lại, cười nhẹ"
+          },
+          {
+            "dna": "DNA-V321-DENSE01",
+            "t": 6.5,
+            "cue": "hai ngón trỏ hướng má, cười"
+          },
+          {
+            "dna": "DNA-V321-DENSE01",
+            "t": 6.766667,
+            "cue": "hai ngón trỏ dựng cạnh má, nhắm một mắt"
+          },
+          {
+            "dna": "DNA-V321-DENSE01",
+            "t": 7.0,
+            "cue": "hai ngón trỏ hướng má, cười"
+          },
+          {
+            "dna": "DNA-V321-DENSE01",
+            "t": 7.266667,
+            "cue": "hai ngón trỏ dựng cạnh má, cười"
+          },
+          {
+            "dna": "DNA-V321-DENSE01",
+            "t": 7.5,
+            "cue": "hai ngón trỏ hướng vùng miệng, cười"
+          },
+          {
+            "dna": "DNA-V321-DENSE01",
+            "t": 7.766667,
+            "cue": "hai ngón trỏ cạnh má, miệng mở"
+          },
+          {
+            "dna": "DNA-V321-DENSE01",
+            "t": 8.0,
+            "cue": "hai ngón trỏ hướng má, chu môi"
+          }
+        ],
+        "V340": [
+          {
+            "dna": "DNA-V340-DENSE01",
+            "t": 4.0,
+            "cue": "hai tim ngón, cười"
+          },
+          {
+            "dna": "DNA-V340-DENSE01",
+            "t": 4.766667,
+            "cue": "tay đổi cao thấp, môi chúm"
+          },
+          {
+            "dna": "DNA-V340-DENSE01",
+            "t": 5.0,
+            "cue": "hai tim ngón, cười nhẹ"
+          }
+        ]
+      },
+      "face_regex": "\\bcười\\b|môi tròn|chu môi|môi chúm|miệng mở|mắt khép|mắt nhắm|nhắm mắt|nhắm một mắt|nháy mắt|nhìn máy|nhìn camera|nhìn trước|nhìn xuống",
+      "hand_regex": "\\btay\\b|\\bngón\\b"
+    }
+  },
+  "quantitative": {
+    "flow_median_of_video_medians_0_1": 0.17111,
+    "flow_median_of_video_medians_1_3": 0.18893,
+    "flow_median_of_video_medians_3_end": 0.20283,
+    "early_gt_later": 44,
+    "early_le_later": 79,
+    "no_detected_cut_candidate_0_3": 122,
+    "face_eligible": 103,
+    "face_center_x_quartiles": [
+      0.4653,
+      0.494,
+      0.5119
+    ],
+    "face_center_y_quartiles": [
+      0.2511,
+      0.2801,
+      0.3237
+    ],
+    "face_height_quartiles": [
+      0.125,
+      0.1518,
+      0.1853
+    ],
+    "affine_eligible": 113,
+    "affine_translation_norm_quartiles": [
+      0.0009,
+      0.002,
+      0.0042
+    ],
+    "affine_translation_under_0_005_count": 92,
+    "audio_periodicity_candidate_ge_0_5": 100,
+    "per_source": {
+      "V003": {
+        "early": 0.33771,
+        "late": 0.2184,
+        "rest": 0.21654,
+        "face_x": 0.44643000000000005,
+        "face_y": 0.23883749999999998,
+        "face_height": 0.19866,
+        "face_n": 6,
+        "affine_n": 11,
+        "affine_shift": 0.0025076070500415428,
+        "rot": 0.1224,
+        "luma": 112.746,
+        "cut0_3": 0,
+        "duration": 14.366667
+      },
+      "V007": {
+        "early": 0.09202,
+        "late": 0.043,
+        "rest": 0.12515500000000002,
+        "face_x": 0.46825000000000006,
+        "face_y": 0.321425,
+        "face_height": 0.17857,
+        "face_n": 5,
+        "affine_n": 21,
+        "affine_shift": 0.0030464291311946027,
+        "rot": 0.1224,
+        "luma": 153.069,
+        "cut0_3": 0,
+        "duration": 14.209002
+      },
+      "V009": {
+        "early": 0.1721,
+        "late": 0.21346,
+        "rest": 0.15368500000000002,
+        "face_x": 0.4623075,
+        "face_y": 0.31808000000000003,
+        "face_height": 0.13616,
+        "face_n": 4,
+        "affine_n": 14,
+        "affine_shift": 0.0013495333905323326,
+        "rot": 0.040650000000000006,
+        "luma": 162.541,
+        "cut0_3": 0,
+        "duration": 15.045011
+      },
+      "V012": {
+        "early": 0.11415,
+        "late": 0.17414,
+        "rest": 0.144115,
+        "face_x": 0.47619500000000003,
+        "face_y": 0.35714,
+        "face_height": 0.16964,
+        "face_n": 5,
+        "affine_n": 15,
+        "affine_shift": 0.003146542366468472,
+        "rot": 0.0873,
+        "luma": 139.38,
+        "cut0_3": 0,
+        "duration": 15.0
+      },
+      "V014": {
+        "early": 0.13377,
+        "late": 0.20702,
+        "rest": 0.16036499999999998,
+        "face_x": 0.4960325,
+        "face_y": 0.27790000000000004,
+        "face_height": 0.15848,
+        "face_n": 6,
+        "affine_n": 20,
+        "affine_shift": 0.0005926351887494527,
+        "rot": 0.0131,
+        "luma": 155.858,
+        "cut0_3": 0,
+        "duration": 15.0
+      },
+      "V015": {
+        "early": 0.15898,
+        "late": 0.2056,
+        "rest": 0.18404,
+        "face_x": 0.49801500000000004,
+        "face_y": 0.42634,
+        "face_height": 0.22767500000000002,
+        "face_n": 6,
+        "affine_n": 20,
+        "affine_shift": 0.00134384858738216,
+        "rot": 0.04475,
+        "luma": 120.325,
+        "cut0_3": 0,
+        "duration": 15.0
+      },
+      "V018": {
+        "early": 0.06701,
+        "late": 0.14522,
+        "rest": 0.11739,
+        "face_x": 0.440475,
+        "face_y": 0.31027,
+        "face_height": 0.12054,
+        "face_n": 1,
+        "affine_n": 22,
+        "affine_shift": 0.00015621836048301872,
+        "rot": 0.011,
+        "luma": 160.245,
+        "cut0_3": 0,
+        "duration": 36.333333
+      },
+      "V028": {
+        "early": 0.10133,
+        "late": 0.03833,
+        "rest": 0.08054,
+        "face_x": 0.50992,
+        "face_y": 0.39620999999999995,
+        "face_height": 0.16294999999999998,
+        "face_n": 2,
+        "affine_n": 22,
+        "affine_shift": 0.00010030433394837295,
+        "rot": 0.00785,
+        "luma": 108.717,
+        "cut0_3": 0,
+        "duration": 13.000998
+      },
+      "V029": {
+        "early": 0.14275,
+        "late": 0.05786,
+        "rest": 0.01795,
+        "face_x": null,
+        "face_y": null,
+        "face_height": null,
+        "face_n": 0,
+        "affine_n": 22,
+        "affine_shift": 0.0030957747088779753,
+        "rot": 0.09395,
+        "luma": 128.748,
+        "cut0_3": 0,
+        "duration": 14.866667
+      },
+      "V035": {
+        "early": 0.24341,
+        "late": 0.09566,
+        "rest": 0.136415,
+        "face_x": 0.36507500000000004,
+        "face_y": 0.26339,
+        "face_height": 0.1875,
+        "face_n": 3,
+        "affine_n": 22,
+        "affine_shift": 0.00020631225005398815,
+        "rot": 0.0191,
+        "luma": 109.968,
+        "cut0_3": 0,
+        "duration": 18.166667
+      },
+      "V037": {
+        "early": 0.23076,
+        "late": 0.24988,
+        "rest": 0.24574,
+        "face_x": 0.51587,
+        "face_y": 0.2410675,
+        "face_height": 0.183035,
+        "face_n": 6,
+        "affine_n": 22,
+        "affine_shift": 0.00039123207133390773,
+        "rot": 0.02095,
+        "luma": 126.946,
+        "cut0_3": 0,
+        "duration": 14.933333
+      },
+      "V041": {
+        "early": 0.19495,
+        "late": 0.21849,
+        "rest": 0.30181,
+        "face_x": 0.42658250000000003,
+        "face_y": 0.2466525,
+        "face_height": 0.18304,
+        "face_n": 6,
+        "affine_n": 12,
+        "affine_shift": 0.00070588052566161,
+        "rot": 0.03845,
+        "luma": 92.205,
+        "cut0_3": 0,
+        "duration": 9.542993
+      },
+      "V043": {
+        "early": 0.19323,
+        "late": 0.25054,
+        "rest": 0.208405,
+        "face_x": 0.44643,
+        "face_y": 0.28013,
+        "face_height": 0.16071,
+        "face_n": 6,
+        "affine_n": 20,
+        "affine_shift": 0.0006741868378446507,
+        "rot": 0.0173,
+        "luma": 132.238,
+        "cut0_3": 0,
+        "duration": 9.7
+      },
+      "V044": {
+        "early": 0.12951,
+        "late": 0.17816,
+        "rest": 0.108005,
+        "face_x": 0.464285,
+        "face_y": 0.34152,
+        "face_height": 0.125,
+        "face_n": 3,
+        "affine_n": 21,
+        "affine_shift": 0.0005330170990690769,
+        "rot": 0.0102,
+        "luma": 151.109,
+        "cut0_3": 0,
+        "duration": 9.912993
+      },
+      "V047": {
+        "early": 0.28043,
+        "late": 0.21191,
+        "rest": 0.1954,
+        "face_x": 0.45238,
+        "face_y": 0.29464,
+        "face_height": 0.10714,
+        "face_n": 1,
+        "affine_n": 22,
+        "affine_shift": 0.008624339250773912,
+        "rot": 0.0361,
+        "luma": 170.279,
+        "cut0_3": 0,
+        "duration": 12.233333
+      },
+      "V048": {
+        "early": 0.25306,
+        "late": 0.15911,
+        "rest": 0.142735,
+        "face_x": null,
+        "face_y": null,
+        "face_height": null,
+        "face_n": 0,
+        "affine_n": 22,
+        "affine_shift": 0.003953092789242525,
+        "rot": 0.00915,
+        "luma": 170.829,
+        "cut0_3": 0,
+        "duration": 15.033333
+      },
+      "V052": {
+        "early": 0.24867,
+        "late": 0.21722,
+        "rest": 0.23676,
+        "face_x": 0.499995,
+        "face_y": 0.30134,
+        "face_height": 0.15625,
+        "face_n": 5,
+        "affine_n": 6,
+        "affine_shift": 0.001991094121959449,
+        "rot": 0.01165,
+        "luma": 112.153,
+        "cut0_3": 0,
+        "duration": 15.0
+      },
+      "V053": {
+        "early": 0.10711,
+        "late": 0.1751,
+        "rest": 0.16732999999999998,
+        "face_x": 0.4781725,
+        "face_y": 0.30357,
+        "face_height": 0.125,
+        "face_n": 4,
+        "affine_n": 17,
+        "affine_shift": 0.0016207812482669603,
+        "rot": 0.021,
+        "luma": 163.66,
+        "cut0_3": 0,
+        "duration": 9.912993
+      },
+      "V055": {
+        "early": 0.12451,
+        "late": 0.17316,
+        "rest": 0.15196500000000002,
+        "face_x": 0.521825,
+        "face_y": 0.3113825,
+        "face_height": 0.10268,
+        "face_n": 6,
+        "affine_n": 12,
+        "affine_shift": 7.220653551780513e-05,
+        "rot": 0.0028,
+        "luma": 118.577,
+        "cut0_3": 0,
+        "duration": 15.0
+      },
+      "V059": {
+        "early": 0.1199,
+        "late": 0.24662,
+        "rest": 0.24676,
+        "face_x": 0.4246,
+        "face_y": 0.27902,
+        "face_height": 0.18973,
+        "face_n": 6,
+        "affine_n": 9,
+        "affine_shift": 0.00469147203363801,
+        "rot": 0.0315,
+        "luma": 164.314,
+        "cut0_3": 0,
+        "duration": 15.647007
+      },
+      "V063": {
+        "early": 0.21575,
+        "late": 0.3699,
+        "rest": 0.28862,
+        "face_x": 0.46230250000000006,
+        "face_y": 0.2220975,
+        "face_height": 0.1875,
+        "face_n": 6,
+        "affine_n": 11,
+        "affine_shift": 0.011456216304904877,
+        "rot": 0.161,
+        "luma": 111.371,
+        "cut0_3": 0,
+        "duration": 19.920998
+      },
+      "V064": {
+        "early": 0.03821,
+        "late": 0.10375,
+        "rest": 0.10586,
+        "face_x": null,
+        "face_y": null,
+        "face_height": null,
+        "face_n": 0,
+        "affine_n": 21,
+        "affine_shift": 0.00017861318428255172,
+        "rot": 0.0058,
+        "luma": 145.186,
+        "cut0_3": 0,
+        "duration": 12.966667
+      },
+      "V065": {
+        "early": 0.21564,
+        "late": 0.23993,
+        "rest": 0.201785,
+        "face_x": 0.507935,
+        "face_y": 0.32589,
+        "face_height": 0.16964,
+        "face_n": 5,
+        "affine_n": 17,
+        "affine_shift": 0.0015766397262975045,
+        "rot": 0.0183,
+        "luma": 104.773,
+        "cut0_3": 0,
+        "duration": 18.179002
+      },
+      "V066": {
+        "early": 0.23497,
+        "late": 0.16187,
+        "rest": 0.16138,
+        "face_x": 0.45833500000000005,
+        "face_y": 0.34709999999999996,
+        "face_height": 0.13616,
+        "face_n": 6,
+        "affine_n": 19,
+        "affine_shift": 0.0004364947864011733,
+        "rot": 0.0147,
+        "luma": 143.343,
+        "cut0_3": 0,
+        "duration": 12.5
+      },
+      "V068": {
+        "early": 0.1133,
+        "late": 0.16436,
+        "rest": 0.11172499999999999,
+        "face_x": 0.4503975,
+        "face_y": 0.33929,
+        "face_height": 0.13839,
+        "face_n": 6,
+        "affine_n": 22,
+        "affine_shift": 0.0012190100034098232,
+        "rot": 0.01755,
+        "luma": 162.113,
+        "cut0_3": 0,
+        "duration": 9.926009
+      },
+      "V069": {
+        "early": 0.1392,
+        "late": 0.18476,
+        "rest": 0.24958,
+        "face_x": 0.47619500000000003,
+        "face_y": 0.287945,
+        "face_height": 0.11607,
+        "face_n": 6,
+        "affine_n": 9,
+        "affine_shift": 0.0021363652522295063,
+        "rot": 0.0341,
+        "luma": 124.183,
+        "cut0_3": 0,
+        "duration": 9.912993
+      },
+      "V072": {
+        "early": 0.56167,
+        "late": 0.27297,
+        "rest": 0.4287,
+        "face_x": null,
+        "face_y": null,
+        "face_height": null,
+        "face_n": 0,
+        "affine_n": 13,
+        "affine_shift": 0.004023679515292182,
+        "rot": 0.0603,
+        "luma": 140.002,
+        "cut0_3": 0,
+        "duration": 13.302993
+      },
+      "V075": {
+        "early": 0.14019500000000001,
+        "late": 0.19448500000000002,
+        "rest": 0.21403,
+        "face_x": 0.4980175,
+        "face_y": 0.14397500000000002,
+        "face_height": 0.11161,
+        "face_n": 6,
+        "affine_n": 24,
+        "affine_shift": 0.0018015496370202846,
+        "rot": 0.034199999999999994,
+        "luma": 106.001,
+        "cut0_3": 0,
+        "duration": 20.208333
+      },
+      "V076": {
+        "early": 0.18594,
+        "late": 0.1809,
+        "rest": 0.17306,
+        "face_x": 0.4523825,
+        "face_y": 0.28459999999999996,
+        "face_height": 0.151785,
+        "face_n": 6,
+        "affine_n": 1,
+        "affine_shift": 0.007911656452403985,
+        "rot": 0.3179,
+        "luma": 150.326,
+        "cut0_3": 0,
+        "duration": 9.912993
+      },
+      "V077": {
+        "early": 0.1258,
+        "late": 0.16445,
+        "rest": 0.30633,
+        "face_x": 0.4623025,
+        "face_y": 0.25223,
+        "face_height": 0.12276999999999999,
+        "face_n": 6,
+        "affine_n": 17,
+        "affine_shift": 4.392711857371499e-05,
+        "rot": 0.0037,
+        "luma": 151.32,
+        "cut0_3": 0,
+        "duration": 15.066667
+      },
+      "V078": {
+        "early": 0.20366,
+        "late": 0.23951,
+        "rest": 0.300375,
+        "face_x": 0.45967500000000006,
+        "face_y": 0.29464,
+        "face_height": 0.125,
+        "face_n": 3,
+        "affine_n": 2,
+        "affine_shift": 0.0019750780276454184,
+        "rot": 0.06509999999999999,
+        "luma": 138.256,
+        "cut0_3": 0,
+        "duration": 9.912993
+      },
+      "V079": {
+        "early": 0.35523,
+        "late": 0.18782,
+        "rest": 0.27959,
+        "face_x": 0.523815,
+        "face_y": 0.26562,
+        "face_height": 0.14286,
+        "face_n": 5,
+        "affine_n": 15,
+        "affine_shift": 0.0007816680323784199,
+        "rot": 0.041,
+        "luma": 140.343,
+        "cut0_3": 0,
+        "duration": 10.066667
+      },
+      "V081": {
+        "early": 0.24603,
+        "late": 0.22849,
+        "rest": 0.21026,
+        "face_x": 0.4841325,
+        "face_y": 0.3348175,
+        "face_height": 0.109375,
+        "face_n": 6,
+        "affine_n": 0,
+        "affine_shift": null,
+        "rot": null,
+        "luma": 138.453,
+        "cut0_3": 0,
+        "duration": 19.9
+      },
+      "V089": {
+        "early": 0.1093,
+        "late": 0.16654,
+        "rest": 0.19122,
+        "face_x": 0.5039675,
+        "face_y": 0.25781,
+        "face_height": 0.13616,
+        "face_n": 6,
+        "affine_n": 22,
+        "affine_shift": 0.00014112039846684684,
+        "rot": 0.0146,
+        "luma": 150.414,
+        "cut0_3": 0,
+        "duration": 15.0
+      },
+      "V092": {
+        "early": 0.211,
+        "late": 0.22744,
+        "rest": 0.19368000000000002,
+        "face_x": 0.46429000000000004,
+        "face_y": 0.200895,
+        "face_height": 0.18527,
+        "face_n": 6,
+        "affine_n": 12,
+        "affine_shift": 0.008581304463017381,
+        "rot": 0.2139,
+        "luma": 160.996,
+        "cut0_3": 0,
+        "duration": 9.912993
+      },
+      "V093": {
+        "early": 0.11122,
+        "late": 0.22378,
+        "rest": 0.18462,
+        "face_x": 0.5337275,
+        "face_y": 0.277905,
+        "face_height": 0.212055,
+        "face_n": 6,
+        "affine_n": 5,
+        "affine_shift": 0.010983896076348898,
+        "rot": 0.4818,
+        "luma": 173.577,
+        "cut0_3": 0,
+        "duration": 19.920998
+      },
+      "V095": {
+        "early": 0.19331,
+        "late": 0.27881,
+        "rest": 0.243255,
+        "face_x": 0.5138900000000001,
+        "face_y": 0.26674,
+        "face_height": 0.180805,
+        "face_n": 6,
+        "affine_n": 6,
+        "affine_shift": 0.011999640407047027,
+        "rot": 0.26655,
+        "luma": 179.98,
+        "cut0_3": 0,
+        "duration": 9.9
+      },
+      "V096": {
+        "early": 0.17986,
+        "late": 0.21569,
+        "rest": 0.205865,
+        "face_x": 0.4662675,
+        "face_y": 0.2912925,
+        "face_height": 0.118305,
+        "face_n": 2,
+        "affine_n": 7,
+        "affine_shift": 0.0025183674428581873,
+        "rot": 0.1737,
+        "luma": 93.432,
+        "cut0_3": 0,
+        "duration": 19.247891
+      },
+      "V102": {
+        "early": 0.04707,
+        "late": 0.13885,
+        "rest": 0.14541,
+        "face_x": 0.42857,
+        "face_y": 0.299105,
+        "face_height": 0.15625,
+        "face_n": 3,
+        "affine_n": 14,
+        "affine_shift": 0.006055448116454695,
+        "rot": 0.17265,
+        "luma": 135.482,
+        "cut0_3": 0,
+        "duration": 33.3
+      },
+      "V104": {
+        "early": 0.1701,
+        "late": 0.17362,
+        "rest": 0.259945,
+        "face_x": 0.450395,
+        "face_y": 0.245535,
+        "face_height": 0.16741,
+        "face_n": 6,
+        "affine_n": 14,
+        "affine_shift": 0.002366092464311638,
+        "rot": 0.0293,
+        "luma": 98.384,
+        "cut0_3": 0,
+        "duration": 14.975011
+      },
+      "V105": {
+        "early": 0.20659,
+        "late": 0.18861,
+        "rest": 0.15015,
+        "face_x": 0.37103250000000004,
+        "face_y": 0.2600425,
+        "face_height": 0.171875,
+        "face_n": 2,
+        "affine_n": 5,
+        "affine_shift": 0.0019487742436428864,
+        "rot": 0.0837,
+        "luma": 102.633,
+        "cut0_3": 0,
+        "duration": 24.982993
+      },
+      "V106": {
+        "early": 0.29587,
+        "late": 0.34047,
+        "rest": 0.29663,
+        "face_x": 0.46825000000000006,
+        "face_y": 0.23213999999999999,
+        "face_height": 0.15179,
+        "face_n": 5,
+        "affine_n": 6,
+        "affine_shift": 0.0008457746547520864,
+        "rot": 0.01355,
+        "luma": 114.649,
+        "cut0_3": 0,
+        "duration": 14.975011
+      },
+      "V107": {
+        "early": 0.1036,
+        "late": 0.25007,
+        "rest": 0.18151,
+        "face_x": 0.478175,
+        "face_y": 0.26004499999999997,
+        "face_height": 0.200895,
+        "face_n": 6,
+        "affine_n": 6,
+        "affine_shift": 0.005664499621743143,
+        "rot": 0.287,
+        "luma": 91.975,
+        "cut0_3": 0,
+        "duration": 19.920998
+      },
+      "V108": {
+        "early": 0.09002,
+        "late": 0.17257,
+        "rest": 0.15167,
+        "face_x": 0.3650825,
+        "face_y": 0.10714,
+        "face_height": 0.17411,
+        "face_n": 2,
+        "affine_n": 12,
+        "affine_shift": 0.0039369601866770165,
+        "rot": 0.10880000000000001,
+        "luma": 123.596,
+        "cut0_3": 0,
+        "duration": 9.912993
+      },
+      "V109": {
+        "early": 0.07912,
+        "late": 0.17187,
+        "rest": 0.23375,
+        "face_x": 0.44048000000000004,
+        "face_y": 0.236605,
+        "face_height": 0.14732,
+        "face_n": 5,
+        "affine_n": 7,
+        "affine_shift": 0.002882521989653213,
+        "rot": 0.0451,
+        "luma": 98.279,
+        "cut0_3": 0,
+        "duration": 19.920998
+      },
+      "V110": {
+        "early": 0.15132,
+        "late": 0.26981,
+        "rest": 0.25853,
+        "face_x": 0.4563475,
+        "face_y": 0.243305,
+        "face_height": 0.1875,
+        "face_n": 6,
+        "affine_n": 5,
+        "affine_shift": 0.0017722779203591746,
+        "rot": 0.0502,
+        "luma": 108.59,
+        "cut0_3": 0,
+        "duration": 19.920998
+      },
+      "V111": {
+        "early": 0.2289,
+        "late": 0.15315,
+        "rest": 0.22862,
+        "face_x": 0.47619500000000003,
+        "face_y": 0.2433,
+        "face_height": 0.16518,
+        "face_n": 5,
+        "affine_n": 10,
+        "affine_shift": 0.0017115718151755352,
+        "rot": 0.016149999999999998,
+        "luma": 83.194,
+        "cut0_3": 0,
+        "duration": 19.920998
+      },
+      "V112": {
+        "early": 0.11318,
+        "late": 0.23317,
+        "rest": 0.16097,
+        "face_x": 0.5496025,
+        "face_y": 0.30245500000000003,
+        "face_height": 0.203125,
+        "face_n": 6,
+        "affine_n": 8,
+        "affine_shift": 0.02016659058811454,
+        "rot": 0.5757,
+        "luma": 124.83,
+        "cut0_3": 0,
+        "duration": 19.920998
+      },
+      "V113": {
+        "early": 0.23642,
+        "late": 0.18105,
+        "rest": 0.20283,
+        "face_x": 0.4444425000000001,
+        "face_y": 0.2645075,
+        "face_height": 0.203125,
+        "face_n": 6,
+        "affine_n": 10,
+        "affine_shift": 0.003149822797076025,
+        "rot": 0.0914,
+        "luma": 114.02,
+        "cut0_3": 0,
+        "duration": 24.982993
+      },
+      "V114": {
+        "early": 0.11858,
+        "late": 0.18063,
+        "rest": 0.286315,
+        "face_x": 0.48413,
+        "face_y": 0.19866,
+        "face_height": 0.12946,
+        "face_n": 5,
+        "affine_n": 10,
+        "affine_shift": 0.0027512204137299613,
+        "rot": 0.055099999999999996,
+        "luma": 105.53,
+        "cut0_3": 0,
+        "duration": 14.966667
+      },
+      "V115": {
+        "early": 0.15907,
+        "late": 0.17932,
+        "rest": 0.26654,
+        "face_x": 0.4960325,
+        "face_y": 0.239955,
+        "face_height": 0.18527,
+        "face_n": 6,
+        "affine_n": 14,
+        "affine_shift": 0.0014578817054558334,
+        "rot": 0.08785000000000001,
+        "luma": 104.312,
+        "cut0_3": 0,
+        "duration": 19.920998
+      },
+      "V116": {
+        "early": 0.22552,
+        "late": 0.1959,
+        "rest": 0.26897,
+        "face_x": 0.507935,
+        "face_y": 0.1774525,
+        "face_height": 0.185265,
+        "face_n": 6,
+        "affine_n": 8,
+        "affine_shift": 0.0042590501927380064,
+        "rot": 0.0433,
+        "luma": 124.416,
+        "cut0_3": 0,
+        "duration": 17.250975
+      },
+      "V117": {
+        "early": 0.29754,
+        "late": 0.26863,
+        "rest": 0.28683499999999995,
+        "face_x": 0.484125,
+        "face_y": 0.238835,
+        "face_height": 0.16964,
+        "face_n": 5,
+        "affine_n": 9,
+        "affine_shift": 0.006352298856186537,
+        "rot": 0.0195,
+        "luma": 105.793,
+        "cut0_3": 0,
+        "duration": 14.742993
+      },
+      "V118": {
+        "early": 0.30228,
+        "late": 0.20461,
+        "rest": 0.1943,
+        "face_x": 0.5000025,
+        "face_y": 0.27902,
+        "face_height": 0.17411,
+        "face_n": 4,
+        "affine_n": 0,
+        "affine_shift": null,
+        "rot": null,
+        "luma": 111.842,
+        "cut0_3": 0,
+        "duration": 17.250975
+      },
+      "V119": {
+        "early": 0.18757,
+        "late": 0.17993,
+        "rest": 0.19757,
+        "face_x": 0.5,
+        "face_y": 0.274555,
+        "face_height": 0.17411,
+        "face_n": 6,
+        "affine_n": 1,
+        "affine_shift": 0.0017634522673241303,
+        "rot": 0.0082,
+        "luma": 109.162,
+        "cut0_3": 0,
+        "duration": 19.920998
+      },
+      "V120": {
+        "early": 0.19951,
+        "late": 0.32734,
+        "rest": 0.28303,
+        "face_x": 0.5039675,
+        "face_y": 0.22210000000000002,
+        "face_height": 0.16741,
+        "face_n": 6,
+        "affine_n": 11,
+        "affine_shift": 0.002297927701668668,
+        "rot": 0.0181,
+        "luma": 114.535,
+        "cut0_3": 0,
+        "duration": 19.7
+      },
+      "V121": {
+        "early": 0.15529,
+        "late": 0.28829,
+        "rest": 0.24770999999999999,
+        "face_x": 0.43651000000000006,
+        "face_y": 0.22098,
+        "face_height": 0.151785,
+        "face_n": 6,
+        "affine_n": 15,
+        "affine_shift": 0.0009055662150851629,
+        "rot": 0.0399,
+        "luma": 91.93,
+        "cut0_3": 0,
+        "duration": 9.9
+      },
+      "V122": {
+        "early": 0.21825,
+        "late": 0.20284,
+        "rest": 0.24574000000000001,
+        "face_x": 0.4722225,
+        "face_y": 0.26004499999999997,
+        "face_height": 0.14509,
+        "face_n": 6,
+        "affine_n": 20,
+        "affine_shift": 0.00033377360620285494,
+        "rot": 0.019299999999999998,
+        "luma": 95.691,
+        "cut0_3": 0,
+        "duration": 9.912993
+      },
+      "V123": {
+        "early": 0.23294,
+        "late": 0.16012,
+        "rest": 0.17036,
+        "face_x": 0.47024000000000005,
+        "face_y": 0.33036,
+        "face_height": 0.18527,
+        "face_n": 6,
+        "affine_n": 20,
+        "affine_shift": 0.00042637999112700637,
+        "rot": 0.004399999999999999,
+        "luma": 150.46,
+        "cut0_3": 0,
+        "duration": 12.746009
+      },
+      "V124": {
+        "early": 0.1865,
+        "late": 0.21276,
+        "rest": 0.27981,
+        "face_x": 0.4899175,
+        "face_y": 0.31584999999999996,
+        "face_height": 0.12276999999999999,
+        "face_n": 6,
+        "affine_n": 20,
+        "affine_shift": 0.00018683293859128044,
+        "rot": 0.010849999999999999,
+        "luma": 136.837,
+        "cut0_3": 0,
+        "duration": 12.233333
+      },
+      "V125": {
+        "early": 0.19957,
+        "late": 0.20151,
+        "rest": 0.185215,
+        "face_x": 0.49008,
+        "face_y": 0.3381725,
+        "face_height": 0.13393,
+        "face_n": 6,
+        "affine_n": 18,
+        "affine_shift": 3.490030790881398e-05,
+        "rot": 0.0017,
+        "luma": 154.38,
+        "cut0_3": 0,
+        "duration": 9.75093
+      },
+      "V126": {
+        "early": 0.0559,
+        "late": 0.16992,
+        "rest": 0.229555,
+        "face_x": 0.5079325,
+        "face_y": 0.40066999999999997,
+        "face_height": 0.214285,
+        "face_n": 6,
+        "affine_n": 12,
+        "affine_shift": 0.0016894781896784063,
+        "rot": 0.03925,
+        "luma": 135.69,
+        "cut0_3": 0,
+        "duration": 15.069002
+      },
+      "V127": {
+        "early": 0.11283,
+        "late": 0.12625,
+        "rest": 0.13627,
+        "face_x": 0.538305,
+        "face_y": 0.38058000000000003,
+        "face_height": 0.11384,
+        "face_n": 6,
+        "affine_n": 22,
+        "affine_shift": 0.00648909727717392,
+        "rot": 0.0077,
+        "luma": 148.281,
+        "cut0_3": 0,
+        "duration": 9.766667
+      },
+      "V128": {
+        "early": 0.03946,
+        "late": 0.11517,
+        "rest": 0.217115,
+        "face_x": 0.4424625,
+        "face_y": 0.35826,
+        "face_height": 0.12276999999999999,
+        "face_n": 4,
+        "affine_n": 22,
+        "affine_shift": 0.0011200448123230731,
+        "rot": 0.0104,
+        "luma": 154.21,
+        "cut0_3": 0,
+        "duration": 18.738005
+      },
+      "V129": {
+        "early": 0.12853,
+        "late": 0.17049,
+        "rest": 0.111645,
+        "face_x": 0.508065,
+        "face_y": 0.379465,
+        "face_height": 0.11607,
+        "face_n": 6,
+        "affine_n": 15,
+        "affine_shift": 0.0012940061434358852,
+        "rot": 0.2177,
+        "luma": 135.554,
+        "cut0_3": 0,
+        "duration": 10.54
+      },
+      "V130": {
+        "early": 0.0714,
+        "late": 0.10509,
+        "rest": 0.10689499999999999,
+        "face_x": 0.5403225,
+        "face_y": 0.40625,
+        "face_height": 0.10714,
+        "face_n": 6,
+        "affine_n": 22,
+        "affine_shift": 0.0015147531892949445,
+        "rot": 0.005549999999999999,
+        "luma": 153.101,
+        "cut0_3": 0,
+        "duration": 12.408005
+      },
+      "V131": {
+        "early": 0.32163,
+        "late": 0.19271,
+        "rest": 0.26845,
+        "face_x": 0.49206500000000003,
+        "face_y": 0.21428999999999998,
+        "face_height": 0.16518,
+        "face_n": 5,
+        "affine_n": 9,
+        "affine_shift": 0.01864896911590396,
+        "rot": 0.3935,
+        "luma": 142.287,
+        "cut0_3": 0,
+        "duration": 9.914921
+      },
+      "V133": {
+        "early": 0.2094,
+        "late": 0.18622,
+        "rest": 0.28913,
+        "face_x": 0.49008000000000007,
+        "face_y": 0.2209825,
+        "face_height": 0.15179,
+        "face_n": 6,
+        "affine_n": 22,
+        "affine_shift": 0.0013637436216376786,
+        "rot": 0.045700000000000005,
+        "luma": 135.092,
+        "cut0_3": 0,
+        "duration": 15.0
+      },
+      "V135": {
+        "early": 0.11116,
+        "late": 0.18557,
+        "rest": 0.26418,
+        "face_x": 0.5079400000000001,
+        "face_y": 0.325895,
+        "face_height": 0.15179,
+        "face_n": 1,
+        "affine_n": 10,
+        "affine_shift": 0.0075420452015636155,
+        "rot": 0.09365,
+        "luma": 106.339,
+        "cut0_3": 0,
+        "duration": 20.0
+      },
+      "V137": {
+        "early": 0.27592,
+        "late": 0.21388,
+        "rest": 0.25768,
+        "face_x": 0.46627250000000003,
+        "face_y": 0.267855,
+        "face_height": 0.14732,
+        "face_n": 6,
+        "affine_n": 2,
+        "affine_shift": 0.0035921383059326784,
+        "rot": 0.11665,
+        "luma": 121.21,
+        "cut0_3": 0,
+        "duration": 9.914921
+      },
+      "V138": {
+        "early": 0.22965,
+        "late": 0.29233,
+        "rest": 0.29735,
+        "face_x": 0.5158750000000001,
+        "face_y": 0.2723175,
+        "face_height": 0.14732499999999998,
+        "face_n": 6,
+        "affine_n": 3,
+        "affine_shift": 0.000971973422145862,
+        "rot": 0.0141,
+        "luma": 130.786,
+        "cut0_3": 0,
+        "duration": 19.9
+      },
+      "V139": {
+        "early": 0.16641,
+        "late": 0.17948,
+        "rest": 0.240365,
+        "face_x": 0.5079375,
+        "face_y": 0.21094,
+        "face_height": 0.17857,
+        "face_n": 6,
+        "affine_n": 21,
+        "affine_shift": 0.001642928424245631,
+        "rot": 0.0205,
+        "luma": 127.954,
+        "cut0_3": 0,
+        "duration": 14.976871
+      },
+      "V140": {
+        "early": 0.14454,
+        "late": 0.16926,
+        "rest": 0.166275,
+        "face_x": 0.5257925,
+        "face_y": 0.2968725,
+        "face_height": 0.12723,
+        "face_n": 4,
+        "affine_n": 4,
+        "affine_shift": 0.00389082876976426,
+        "rot": 0.0963,
+        "luma": 143.527,
+        "cut0_3": 0,
+        "duration": 10.006009
+      },
+      "V141": {
+        "early": 0.10421,
+        "late": 0.05366,
+        "rest": 0.13036,
+        "face_x": 0.472225,
+        "face_y": 0.47768,
+        "face_height": 0.26339,
+        "face_n": 5,
+        "affine_n": 14,
+        "affine_shift": 0.0036873105710686182,
+        "rot": 0.0905,
+        "luma": 124.098,
+        "cut0_3": 0,
+        "duration": 11.91
+      },
+      "V142": {
+        "early": 0.08298,
+        "late": 0.18404,
+        "rest": 0.27446,
+        "face_x": 0.48611250000000006,
+        "face_y": 0.252235,
+        "face_height": 0.171875,
+        "face_n": 6,
+        "affine_n": 7,
+        "affine_shift": 0.002947673016962638,
+        "rot": 0.0104,
+        "luma": 122.595,
+        "cut0_3": 0,
+        "duration": 9.912993
+      },
+      "V143": {
+        "early": 0.28511,
+        "late": 0.20885,
+        "rest": 0.2116,
+        "face_x": 0.4662675,
+        "face_y": 0.2477675,
+        "face_height": 0.129465,
+        "face_n": 4,
+        "affine_n": 22,
+        "affine_shift": 0.012810685156115857,
+        "rot": 0.09365000000000001,
+        "luma": 165.706,
+        "cut0_3": 0,
+        "duration": 16.509002
+      },
+      "V144": {
+        "early": 0.1102,
+        "late": 0.17523,
+        "rest": 0.13776,
+        "face_x": 0.4880975,
+        "face_y": 0.30022000000000004,
+        "face_height": 0.12276999999999999,
+        "face_n": 6,
+        "affine_n": 22,
+        "affine_shift": 0.007884269680220851,
+        "rot": 0.13269999999999998,
+        "luma": 167.245,
+        "cut0_3": 0,
+        "duration": 18.166667
+      },
+      "V146": {
+        "early": 0.17915,
+        "late": 0.21422,
+        "rest": 0.12833,
+        "face_x": 0.54762,
+        "face_y": 0.21875,
+        "face_height": 0.125,
+        "face_n": 5,
+        "affine_n": 3,
+        "affine_shift": 0.007061651215238575,
+        "rot": 0.9533,
+        "luma": 182.618,
+        "cut0_3": 0,
+        "duration": 9.833333
+      },
+      "V147": {
+        "early": 0.2702,
+        "late": 0.27251,
+        "rest": 0.23377,
+        "face_x": 0.45833,
+        "face_y": 0.21875,
+        "face_height": 0.15625,
+        "face_n": 6,
+        "affine_n": 7,
+        "affine_shift": 0.00423422219613259,
+        "rot": 0.0504,
+        "luma": 179.534,
+        "cut0_3": 0,
+        "duration": 9.066667
+      },
+      "V148": {
+        "early": 0.26838,
+        "late": 0.17823,
+        "rest": 0.17879499999999998,
+        "face_x": 0.499995,
+        "face_y": 0.29018,
+        "face_height": 0.125,
+        "face_n": 5,
+        "affine_n": 18,
+        "affine_shift": 0.005019093935167275,
+        "rot": 0.0694,
+        "luma": 165.258,
+        "cut0_3": 0,
+        "duration": 9.9
+      },
+      "V149": {
+        "early": 0.12003,
+        "late": 0.19136,
+        "rest": 0.25139,
+        "face_x": 0.545635,
+        "face_y": 0.26785749999999997,
+        "face_height": 0.171875,
+        "face_n": 6,
+        "affine_n": 8,
+        "affine_shift": 0.004852365774752103,
+        "rot": 0.3216,
+        "luma": 167.048,
+        "cut0_3": 0,
+        "duration": 9.833333
+      },
+      "V150": {
+        "early": 0.06391,
+        "late": 0.19339,
+        "rest": 0.2059,
+        "face_x": 0.4583375,
+        "face_y": 0.2566975,
+        "face_height": 0.140625,
+        "face_n": 6,
+        "affine_n": 20,
+        "affine_shift": 0.0008394527858405248,
+        "rot": 0.024800000000000003,
+        "luma": 160.38,
+        "cut0_3": 0,
+        "duration": 19.733333
+      },
+      "V151": {
+        "early": 0.26166,
+        "late": 0.19153,
+        "rest": 0.20093,
+        "face_x": 0.511905,
+        "face_y": 0.35491249999999996,
+        "face_height": 0.23884,
+        "face_n": 6,
+        "affine_n": 18,
+        "affine_shift": 0.0017375356534838641,
+        "rot": 0.0507,
+        "luma": 116.354,
+        "cut0_3": 0,
+        "duration": 13.976961
+      },
+      "V158": {
+        "early": 0.16305,
+        "late": 0.21743,
+        "rest": 0.20187,
+        "face_x": 0.5119100000000001,
+        "face_y": 0.25223,
+        "face_height": 0.12946,
+        "face_n": 5,
+        "affine_n": 3,
+        "affine_shift": 0.026430203344262607,
+        "rot": 0.5496,
+        "luma": 143.069,
+        "cut0_3": 0,
+        "duration": 14.833333
+      },
+      "V160": {
+        "early": 0.19949,
+        "late": 0.20041,
+        "rest": 0.246225,
+        "face_x": 0.511905,
+        "face_y": 0.333705,
+        "face_height": 0.294645,
+        "face_n": 4,
+        "affine_n": 14,
+        "affine_shift": 0.015228894538293614,
+        "rot": 0.47505,
+        "luma": 119.508,
+        "cut0_3": 0,
+        "duration": 15.068005
+      },
+      "V161": {
+        "early": 0.09571,
+        "late": 0.13927,
+        "rest": 0.159625,
+        "face_x": 0.5634925,
+        "face_y": 0.38058000000000003,
+        "face_height": 0.11161,
+        "face_n": 6,
+        "affine_n": 16,
+        "affine_shift": 0.002396828008539728,
+        "rot": 0.05025,
+        "luma": 124.049,
+        "cut0_3": 0,
+        "duration": 15.045011
+      },
+      "V162": {
+        "early": 0.33251,
+        "late": 0.12498,
+        "rest": 0.13247,
+        "face_x": 0.49702749999999996,
+        "face_y": 0.2689725,
+        "face_height": 0.25,
+        "face_n": 6,
+        "affine_n": 17,
+        "affine_shift": 0.013421634568737907,
+        "rot": 0.5339,
+        "luma": 147.773,
+        "cut0_3": 0,
+        "duration": 15.0
+      },
+      "V164": {
+        "early": 0.11272499999999999,
+        "late": 0.15997,
+        "rest": 0.05263,
+        "face_x": 0.5535700000000001,
+        "face_y": 0.30691999999999997,
+        "face_height": 0.26339,
+        "face_n": 4,
+        "affine_n": 10,
+        "affine_shift": 0.004305182697990252,
+        "rot": 0.08055000000000001,
+        "luma": 141.089,
+        "cut0_3": 3,
+        "duration": 19.34
+      },
+      "V165": {
+        "early": 0.06077,
+        "late": 0.13272,
+        "rest": 0.242785,
+        "face_x": 0.5262074999999999,
+        "face_y": 0.34040499999999996,
+        "face_height": 0.118305,
+        "face_n": 6,
+        "affine_n": 18,
+        "affine_shift": 0.0031208636943535735,
+        "rot": 0.0426,
+        "luma": 143.861,
+        "cut0_3": 0,
+        "duration": 18.853991
+      },
+      "V168": {
+        "early": 0.14887,
+        "late": 0.18023,
+        "rest": 0.19415500000000002,
+        "face_x": 0.53175,
+        "face_y": 0.33035749999999997,
+        "face_height": 0.20982,
+        "face_n": 6,
+        "affine_n": 9,
+        "affine_shift": 0.0009507609553304544,
+        "rot": 0.0859,
+        "luma": 167.834,
+        "cut0_3": 0,
+        "duration": 15.0
+      },
+      "V169": {
+        "early": 0.22465,
+        "late": 0.18477,
+        "rest": 0.24164,
+        "face_x": 0.500005,
+        "face_y": 0.31472750000000005,
+        "face_height": 0.11607,
+        "face_n": 6,
+        "affine_n": 22,
+        "affine_shift": 0.002552041423349818,
+        "rot": 0.038099999999999995,
+        "luma": 125.391,
+        "cut0_3": 0,
+        "duration": 9.912993
+      },
+      "V170": {
+        "early": 0.13572,
+        "late": 0.2203,
+        "rest": 0.284265,
+        "face_x": 0.49395,
+        "face_y": 0.2500025,
+        "face_height": 0.15625,
+        "face_n": 6,
+        "affine_n": 3,
+        "affine_shift": 0.0025531997824053054,
+        "rot": 0.1246,
+        "luma": 130.436,
+        "cut0_3": 0,
+        "duration": 9.912993
+      },
+      "V171": {
+        "early": 0.20056,
+        "late": 0.24925,
+        "rest": 0.16735,
+        "face_x": 0.6329374999999999,
+        "face_y": 0.231025,
+        "face_height": 0.28571,
+        "face_n": 6,
+        "affine_n": 17,
+        "affine_shift": 0.004432154334005342,
+        "rot": 0.2258,
+        "luma": 157.918,
+        "cut0_3": 0,
+        "duration": 14.881995
+      },
+      "V172": {
+        "early": 0.16699,
+        "late": 0.27455,
+        "rest": 0.19045499999999999,
+        "face_x": 0.5201625,
+        "face_y": 0.280135,
+        "face_height": 0.13839,
+        "face_n": 6,
+        "affine_n": 0,
+        "affine_shift": null,
+        "rot": null,
+        "luma": 129.742,
+        "cut0_3": 0,
+        "duration": 9.912993
+      },
+      "V173": {
+        "early": 0.03846,
+        "late": 0.11109,
+        "rest": 0.23202,
+        "face_x": 0.52381,
+        "face_y": 0.263395,
+        "face_height": 0.14286,
+        "face_n": 5,
+        "affine_n": 15,
+        "affine_shift": 0.003747684110310954,
+        "rot": 0.224,
+        "luma": 175.709,
+        "cut0_3": 0,
+        "duration": 19.920998
+      },
+      "V174": {
+        "early": 0.23488,
+        "late": 0.2286,
+        "rest": 0.239355,
+        "face_x": 0.51984,
+        "face_y": 0.26339,
+        "face_height": 0.34375,
+        "face_n": 5,
+        "affine_n": 21,
+        "affine_shift": 0.0009434573698336345,
+        "rot": 0.0601,
+        "luma": 133.338,
+        "cut0_3": 0,
+        "duration": 15.045011
+      },
+      "V175": {
+        "early": 0.20912,
+        "late": 0.28989,
+        "rest": 0.25673,
+        "face_x": 0.48016250000000005,
+        "face_y": 0.35491,
+        "face_height": 0.189735,
+        "face_n": 6,
+        "affine_n": 2,
+        "affine_shift": 0.029316730573394484,
+        "rot": 1.03265,
+        "luma": 121.401,
+        "cut0_3": 0,
+        "duration": 19.920998
+      },
+      "V311": {
+        "early": 0.19829,
+        "late": 0.13427,
+        "rest": 0.11363999999999999,
+        "face_x": 0.519835,
+        "face_y": 0.287945,
+        "face_height": 0.11161,
+        "face_n": 1,
+        "affine_n": 22,
+        "affine_shift": 0.0027411766000067245,
+        "rot": 0.04695,
+        "luma": 145.681,
+        "cut0_3": 0,
+        "duration": 10.006009
+      },
+      "V312": {
+        "early": 0.31285,
+        "late": 0.22558,
+        "rest": 0.22897,
+        "face_x": 0.71429,
+        "face_y": 0.32589,
+        "face_height": 0.10714,
+        "face_n": 1,
+        "affine_n": 21,
+        "affine_shift": 0.0009887514198369735,
+        "rot": 0.1451,
+        "luma": 147.48,
+        "cut0_3": 0,
+        "duration": 15.0
+      },
+      "V315": {
+        "early": 0.2518,
+        "late": 0.28227,
+        "rest": 0.19459,
+        "face_x": 0.46825500000000003,
+        "face_y": 0.305805,
+        "face_height": 0.11607,
+        "face_n": 5,
+        "affine_n": 2,
+        "affine_shift": 0.07313913354048263,
+        "rot": 2.2085,
+        "luma": 91.532,
+        "cut0_3": 0,
+        "duration": 14.6039
+      },
+      "V316": {
+        "early": 0.1404,
+        "late": 0.28281,
+        "rest": 0.19462,
+        "face_x": 0.45635000000000003,
+        "face_y": 0.36384,
+        "face_height": 0.11607,
+        "face_n": 5,
+        "affine_n": 15,
+        "affine_shift": 0.007277385692850471,
+        "rot": 0.1019,
+        "luma": 127.49,
+        "cut0_3": 0,
+        "duration": 12.966667
+      },
+      "V318": {
+        "early": 0.23339,
+        "late": 0.29694,
+        "rest": 0.222785,
+        "face_x": 0.5221775,
+        "face_y": 0.2845975,
+        "face_height": 0.142855,
+        "face_n": 6,
+        "affine_n": 12,
+        "affine_shift": 0.0009466722495963716,
+        "rot": 0.03825,
+        "luma": 124.389,
+        "cut0_3": 0,
+        "duration": 15.068005
+      },
+      "V319": {
+        "early": 0.19175,
+        "late": 0.14178,
+        "rest": 0.16973500000000002,
+        "face_x": 0.61111,
+        "face_y": 0.5357149999999999,
+        "face_height": 0.09821,
+        "face_n": 1,
+        "affine_n": 11,
+        "affine_shift": 0.00438029783957039,
+        "rot": 0.0887,
+        "luma": 167.107,
+        "cut0_3": 0,
+        "duration": 21.151927
+      },
+      "V320": {
+        "early": 0.13104,
+        "late": 0.12638,
+        "rest": 0.227485,
+        "face_x": 0.4960325,
+        "face_y": 0.33259249999999996,
+        "face_height": 0.11607,
+        "face_n": 6,
+        "affine_n": 22,
+        "affine_shift": 0.00011102663681035287,
+        "rot": 0.0036,
+        "luma": 149.805,
+        "cut0_3": 0,
+        "duration": 9.9
+      },
+      "V321": {
+        "early": 0.10079,
+        "late": 0.28723,
+        "rest": 0.21825,
+        "face_x": 0.511905,
+        "face_y": 0.328125,
+        "face_height": 0.11607,
+        "face_n": 3,
+        "affine_n": 1,
+        "affine_shift": 0.007420044550851518,
+        "rot": 0.254,
+        "luma": 124.263,
+        "cut0_3": 0,
+        "duration": 19.920998
+      },
+      "V323": {
+        "early": 0.03619,
+        "late": 0.03685,
+        "rest": 0.17569,
+        "face_x": 0.478175,
+        "face_y": 0.2723225,
+        "face_height": 0.12723,
+        "face_n": 6,
+        "affine_n": 22,
+        "affine_shift": 0.000447796735795684,
+        "rot": 0.009600000000000001,
+        "luma": 118.913,
+        "cut0_3": 0,
+        "duration": 16.766667
+      },
+      "V324": {
+        "early": 0.21696,
+        "late": 0.22483,
+        "rest": 0.213145,
+        "face_x": 0.5039675000000001,
+        "face_y": 0.2500025,
+        "face_height": 0.15402,
+        "face_n": 6,
+        "affine_n": 3,
+        "affine_shift": 0.001377907464899655,
+        "rot": 0.0752,
+        "luma": 100.095,
+        "cut0_3": 0,
+        "duration": 9.703991
+      },
+      "V325": {
+        "early": 0.17718,
+        "late": 0.20443,
+        "rest": 0.239065,
+        "face_x": 0.559525,
+        "face_y": 0.337055,
+        "face_height": 0.11161,
+        "face_n": 1,
+        "affine_n": 14,
+        "affine_shift": 0.004243872453661245,
+        "rot": 0.0407,
+        "luma": 139.991,
+        "cut0_3": 0,
+        "duration": 14.766667
+      },
+      "V326": {
+        "early": 0.19856,
+        "late": 0.23457,
+        "rest": 0.17124499999999998,
+        "face_x": 0.5000025,
+        "face_y": 0.30134,
+        "face_height": 0.12946,
+        "face_n": 6,
+        "affine_n": 22,
+        "affine_shift": 0.0037676782026860693,
+        "rot": 0.01765,
+        "luma": 138.461,
+        "cut0_3": 0,
+        "duration": 14.966667
+      },
+      "V327": {
+        "early": 0.2233,
+        "late": 0.09392,
+        "rest": 0.20581,
+        "face_x": 0.47619500000000003,
+        "face_y": 0.299105,
+        "face_height": 0.11607,
+        "face_n": 1,
+        "affine_n": 22,
+        "affine_shift": 0.0005334134387360169,
+        "rot": 0.025099999999999997,
+        "luma": 163.58,
+        "cut0_3": 0,
+        "duration": 15.0
+      },
+      "V329": {
+        "early": 0.11127,
+        "late": 0.11582,
+        "rest": 0.145055,
+        "face_x": null,
+        "face_y": null,
+        "face_height": null,
+        "face_n": 0,
+        "affine_n": 22,
+        "affine_shift": 0.0012513792845934408,
+        "rot": 0.06484999999999999,
+        "luma": 134.273,
+        "cut0_3": 0,
+        "duration": 23.009002
+      },
+      "V330": {
+        "early": 0.11258,
+        "late": 0.10705,
+        "rest": 0.13628,
+        "face_x": 0.5342724999999999,
+        "face_y": 0.30803250000000004,
+        "face_height": 0.120535,
+        "face_n": 6,
+        "affine_n": 22,
+        "affine_shift": 0.000495655480154614,
+        "rot": 0.01845,
+        "luma": 124.087,
+        "cut0_3": 0,
+        "duration": 15.1
+      },
+      "V331": {
+        "early": 0.29052,
+        "late": 0.18893,
+        "rest": 0.23489,
+        "face_x": 0.30952,
+        "face_y": 0.316965,
+        "face_height": 0.09821,
+        "face_n": 1,
+        "affine_n": 22,
+        "affine_shift": 0.0027036486371106398,
+        "rot": 0.028450000000000003,
+        "luma": 122.599,
+        "cut0_3": 0,
+        "duration": 10.007007
+      },
+      "V332": {
+        "early": 0.12483,
+        "late": 0.11866,
+        "rest": 0.12062,
+        "face_x": 0.5297625,
+        "face_y": 0.2812475,
+        "face_height": 0.191965,
+        "face_n": 6,
+        "affine_n": 18,
+        "affine_shift": 0.0006888593650007709,
+        "rot": 0.01875,
+        "luma": 150.058,
+        "cut0_3": 0,
+        "duration": 9.912993
+      },
+      "V335": {
+        "early": 0.20404,
+        "late": 0.14263,
+        "rest": 0.21019,
+        "face_x": 0.5297625,
+        "face_y": 0.31584500000000004,
+        "face_height": 0.125,
+        "face_n": 6,
+        "affine_n": 22,
+        "affine_shift": 0.00827068191020658,
+        "rot": 0.07505,
+        "luma": 123.588,
+        "cut0_3": 0,
+        "duration": 14.966667
+      },
+      "V336": {
+        "early": 0.16228,
+        "late": 0.23341,
+        "rest": 0.29036,
+        "face_x": 0.5282225,
+        "face_y": 0.311385,
+        "face_height": 0.131695,
+        "face_n": 4,
+        "affine_n": 21,
+        "affine_shift": 0.0007272467230237152,
+        "rot": 0.0184,
+        "luma": 108.492,
+        "cut0_3": 0,
+        "duration": 15.113991
+      },
+      "V337": {
+        "early": 0.08855,
+        "late": 0.13204,
+        "rest": 0.148755,
+        "face_x": 0.2619,
+        "face_y": 0.49106500000000003,
+        "face_height": 0.09821,
+        "face_n": 1,
+        "affine_n": 22,
+        "affine_shift": 0.001282389907320772,
+        "rot": 0.04165,
+        "luma": 123.316,
+        "cut0_3": 0,
+        "duration": 23.310998
+      },
+      "V340": {
+        "early": 0.16892,
+        "late": 0.22304,
+        "rest": 0.169535,
+        "face_x": null,
+        "face_y": null,
+        "face_height": null,
+        "face_n": 0,
+        "affine_n": 22,
+        "affine_shift": 0.0037820732811244895,
+        "rot": 0.03475,
+        "luma": 145.133,
+        "cut0_3": 0,
+        "duration": 14.510998
+      },
+      "V341": {
+        "early": 0.1044,
+        "late": 0.19359,
+        "rest": 0.21706,
+        "face_x": 0.45436750000000004,
+        "face_y": 0.32589250000000003,
+        "face_height": 0.118305,
+        "face_n": 6,
+        "affine_n": 8,
+        "affine_shift": 0.0017188473490378094,
+        "rot": 0.035,
+        "luma": 94.181,
+        "cut0_3": 0,
+        "duration": 15.113991
+      },
+      "V342": {
+        "early": 0.17111,
+        "late": 0.12798,
+        "rest": 0.14572000000000002,
+        "face_x": 0.5,
+        "face_y": 0.274555,
+        "face_height": 0.19643,
+        "face_n": 6,
+        "affine_n": 21,
+        "affine_shift": 0.0008106569698694839,
+        "rot": 0.0197,
+        "luma": 128.9,
+        "cut0_3": 0,
+        "duration": 9.912993
+      },
+      "V343": {
+        "early": 0.275065,
+        "late": 0.285615,
+        "rest": 0.23856,
+        "face_x": 0.5,
+        "face_y": 0.29241,
+        "face_height": 0.14732,
+        "face_n": 7,
+        "affine_n": 12,
+        "affine_shift": 0.0003599557548566966,
+        "rot": 0.0126,
+        "luma": 135.775,
+        "cut0_3": 0,
+        "duration": 20.385011
+      },
+      "V344": {
+        "early": 0.14792,
+        "late": 0.14727,
+        "rest": 0.134695,
+        "face_x": 0.49207,
+        "face_y": 0.37054,
+        "face_height": 0.125,
+        "face_n": 5,
+        "affine_n": 22,
+        "affine_shift": 0.0010592815757745203,
+        "rot": 0.029150000000000002,
+        "luma": 132.798,
+        "cut0_3": 0,
+        "duration": 14.966667
+      },
+      "V345": {
+        "early": 0.24443,
+        "late": 0.22867,
+        "rest": 0.1788,
+        "face_x": 0.4285725,
+        "face_y": 0.3058075,
+        "face_height": 0.263395,
+        "face_n": 4,
+        "affine_n": 14,
+        "affine_shift": 0.0032538240004879784,
+        "rot": 0.166,
+        "luma": 131.505,
+        "cut0_3": 0,
+        "duration": 21.833333
+      }
+    }
+  },
+  "similarity_examples": [
+    {
+      "ids": [
+        "V107",
+        "V112"
+      ],
+      "kind": "identical recorded 12 pose cues at 0-5.5s; possible shared choreography/audio; not independent evidence",
+      "relation_record": {
+        "a": "V107",
+        "b": "V112",
+        "relation": "POSSIBLE_SHARED_CHOREOGRAPHY_AND_AUDIO",
+        "screening": {
+          "pair": [
+            "V107",
+            "V112"
+          ],
+          "audio_corr_first_10s_max_abs_lag_0_5s": 0.96575,
+          "lag_s": 0.084125,
+          "phash_same_index_mean": 28.075,
+          "status": "SOURCE_RELATION_UNVERIFIED"
+        },
+        "confirmed_independent": false,
+        "confirmed_duplicate": false,
+        "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Four 4s windows agree; paired pose samples; footage unverified."
+      },
+      "poses": [
+        {
+          "source_s": 0.0,
+          "relative_s": 0.0,
+          "observed_pose_and_coordination": "Hai tay tạo hình ngón gần miệng, đầu lệch",
+          "status": "OBSERVED"
+        },
+        {
+          "source_s": 0.5,
+          "relative_s": 0.5,
+          "observed_pose_and_coordination": "Ngón tay gần môi, môi tròn",
+          "status": "OBSERVED"
+        },
+        {
+          "source_s": 1.0,
+          "relative_s": 1.0,
+          "observed_pose_and_coordination": "Hai tay dựng gần má, nhìn máy",
+          "status": "OBSERVED"
+        },
+        {
+          "source_s": 1.5,
+          "relative_s": 1.5,
+          "observed_pose_and_coordination": "Một lòng bàn tay mở cạnh mặt, một tay ngang ngực, cười",
+          "status": "OBSERVED"
+        },
+        {
+          "source_s": 2.0,
+          "relative_s": 2.0,
+          "observed_pose_and_coordination": "Đổi bên lòng bàn tay mở, tay ngang dưới",
+          "status": "OBSERVED"
+        },
+        {
+          "source_s": 2.5,
+          "relative_s": 2.5,
+          "observed_pose_and_coordination": "Hai ngón trỏ giơ cạnh má, cười",
+          "status": "OBSERVED"
+        },
+        {
+          "source_s": 3.0,
+          "relative_s": 3.0,
+          "observed_pose_and_coordination": "Một lòng bàn tay ngang, một bàn tay dựng, mắt khép",
+          "status": "OBSERVED"
+        },
+        {
+          "source_s": 3.5,
+          "relative_s": 3.5,
+          "observed_pose_and_coordination": "Một lòng bàn tay ngang đỡ tay dựng, cười",
+          "status": "OBSERVED"
+        },
+        {
+          "source_s": 4.0,
+          "relative_s": 4.0,
+          "observed_pose_and_coordination": "Hai tay chỉ về má, miệng mở",
+          "status": "OBSERVED"
+        },
+        {
+          "source_s": 4.5,
+          "relative_s": 4.5,
+          "observed_pose_and_coordination": "Giữ chỉ má, nhìn máy",
+          "status": "OBSERVED"
+        },
+        {
+          "source_s": 5.0,
+          "relative_s": 5.0,
+          "observed_pose_and_coordination": "Hai tay tạo hình tròn gần ngực, mắt khép",
+          "status": "OBSERVED"
+        },
+        {
+          "source_s": 5.5,
+          "relative_s": 5.5,
+          "observed_pose_and_coordination": "Hai bàn tay mở gần mặt, một tay dựng",
+          "status": "OBSERVED"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "V312",
+        "V331"
+      ],
+      "kind": "similar hip/chin, smile, forehead, crossed wrists and open hands; first audio <=8s correlation proxy",
+      "relation_record": {
+        "a": "V312",
+        "b": "V331",
+        "relation": "SOURCE_RELATION_UNVERIFIED",
+        "confirmed_independent": false,
+        "confirmed_duplicate": false,
+        "screening": {
+          "waveform_r_proxy": 0.9956908738338671,
+          "lag_samples_8khz": 0,
+          "method": "first <=8s mono 8kHz centered waveform correlation ±0.5s, global norm; no speed or pitch search"
+        }
+      }
+    },
+    {
+      "ids": [
+        "V137",
+        "V321",
+        "V340"
+      ],
+      "kind": "different sequences sharing hand-face communication; not exact motion matches"
+    },
+    {
+      "ids": [
+        "V076",
+        "V093",
+        "V104",
+        "V340",
+        "V341"
+      ],
+      "kind": "heart gestures adapted to different outfits, not same choreography"
+    }
+  ],
+  "production_hypotheses": [
+    {
+      "id": "H-R005-01",
+      "description": "Test facial intention and hand communication already present in opening, against neutral expression with same timing/pose/product.",
+      "state": "HYPOTHESIS"
+    },
+    {
+      "id": "H-R005-02",
+      "description": "Test face center near source typical range for similar upper-body framing, retain UI clearance and product; do not impose on full body.",
+      "state": "HYPOTHESIS"
+    },
+    {
+      "id": "H-R005-03",
+      "description": "Test stable opening composition and gesture-scale variation; do not force maximal motion intensity.",
+      "state": "HYPOTHESIS"
+    }
+  ],
+  "limitations": [
+    "No verified post-level views matched to source IDs, no low-view comparison, no retention/CTR/conversion or causal estimate.",
+    "Regex counts are evidence mentions, not true prevalence or duration; pose annotations may share templates and source footage.",
+    "Face detection not landmarks or gaze; image affine not physical camera; candidate tempo not beat sync.",
+    "No new render; not a validated viral formula."
+  ],
+  "source_files": [
+    {
+      "name": "MOTION_DNA.json",
+      "sha256": "2e207a7db75ddf9d968c91c4fd4a7695f1c620e8b6eb1bda104a5c6c2f6e51d6"
+    },
+    {
+      "name": "FASHION_KNOWLEDGE_V7_3_BATCH014.zip",
+      "sha256": "6d0e246dab0b4048d04afc9c71c593477ad2a1044ebe23498e7bff9831ebc5ee"
+    },
+    {
+      "name": "QUANTITATIVE_DNA_R004/MANIFEST.json",
+      "sha256": "d46f0fcafdfb15597a78a92e7e02bf842ce0f456a70348a3d624e27e116faae5"
+    }
+  ]
+}

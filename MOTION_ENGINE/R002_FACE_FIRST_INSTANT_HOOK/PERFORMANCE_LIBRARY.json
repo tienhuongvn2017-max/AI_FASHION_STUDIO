@@ -1,0 +1,832 @@
+{
+  "version": "R002.1-R002A.1",
+  "base": "MOTION_ENGINE/V1.6.0_B014",
+  "definitions": {
+    "OBSERVED": "visible sampled state",
+    "ANALYZED": "rule based on observation, not causal",
+    "INFERRED": "design hypothesis",
+    "NOT_RUN": "no actual test"
+  },
+  "records": [
+    {
+      "record_id": "PE-R002-01",
+      "category": "EYE_CONTACT_DNA",
+      "status": "ANALYZED_AND_PROMPT_DESIGNED",
+      "source_evidence": [
+        {
+          "video_id": "V118",
+          "sample_times_s": [
+            0,
+            0.25,
+            0.5,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "observation": "0–1s gaze toward side, smile, arm reaches outward; 2–3s gaze returns toward front, mouth open then smile.",
+          "evidence_file": "RP_FACE_FIRST_R002A.json"
+        },
+        {
+          "video_id": "V093",
+          "sample_times_s": [
+            0,
+            0.25,
+            0.5,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "observation": "0–0.5s pursed lips and fingers near face, gaze changes; 1–3s palms reorient, gaze alternates between hand and front.",
+          "evidence_file": "RP_FACE_FIRST_R002A.json"
+        },
+        {
+          "video_id": "V203",
+          "sample_times_s": [
+            0,
+            0.25,
+            0.5,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "observation": "0s front-facing, subtle smile; 0.25s one eye narrowed; 1–3s hand moves from near chin toward lens.",
+          "evidence_file": "RP_FACE_FIRST_R002A.json"
+        }
+      ],
+      "production_rule": "Alternate brief gaze toward lens and purposeful shifts; no fixed stare.",
+      "render_status": "NOT_RUN",
+      "performance_status": "NOT_RUN"
+    },
+    {
+      "record_id": "PE-R002-02",
+      "category": "EYE_EXPRESSION_DNA",
+      "status": "ANALYZED_AND_PROMPT_DESIGNED",
+      "source_evidence": [
+        {
+          "video_id": "V171",
+          "sample_times_s": [
+            0,
+            0.25,
+            0.5,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "observation": "0–1s: closed eyes, hands beside cheeks, changing mouth shape; 2–3s opens eyes and changes hand height; 7s broad smile.",
+          "evidence_file": "RP_FACE_FIRST_R002A.json"
+        },
+        {
+          "video_id": "V168",
+          "sample_times_s": [
+            0,
+            0.25,
+            0.5,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "observation": "0–0.5s mouth open and alternating hand height; 1s one eye narrowed with two fists raised; 2s smile; 3s hands change with eyes lowered.",
+          "evidence_file": "RP_FACE_FIRST_R002A.json"
+        },
+        {
+          "video_id": "V306",
+          "sample_times_s": [
+            0,
+            0.25,
+            0.5,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "observation": "0–0.5s mirror phone view, slight smile and small pose changes; 1–3s eyelids close/reopen, free hand rises.",
+          "evidence_file": "RP_FACE_FIRST_R002A.json"
+        }
+      ],
+      "production_rule": "Visible eyelid changes; do not infer emotional state from closure alone.",
+      "render_status": "NOT_RUN",
+      "performance_status": "NOT_RUN"
+    },
+    {
+      "record_id": "PE-R002-03",
+      "category": "FACIAL_ENERGY_DNA",
+      "status": "ANALYZED_AND_PROMPT_DESIGNED",
+      "source_evidence": [
+        {
+          "video_id": "V171",
+          "sample_times_s": [
+            0,
+            0.25,
+            0.5,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "observation": "0–1s: closed eyes, hands beside cheeks, changing mouth shape; 2–3s opens eyes and changes hand height; 7s broad smile.",
+          "evidence_file": "RP_FACE_FIRST_R002A.json"
+        },
+        {
+          "video_id": "V142",
+          "sample_times_s": [
+            0,
+            0.25,
+            0.5,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "observation": "0–0.5s hands together low, slight smile; 1s broader smile; 2s eyes closed, arm across upper torso; 3s head and mouth shift.",
+          "evidence_file": "RP_FACE_FIRST_R002A.json"
+        },
+        {
+          "video_id": "V148",
+          "sample_times_s": [
+            0,
+            0.25,
+            0.5,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "observation": "0s broad smile, arms open low; 0.5–3s changes mouth shape, torso direction and arm gestures.",
+          "evidence_file": "RP_FACE_FIRST_R002A.json"
+        }
+      ],
+      "production_rule": "Use changing mouth and eye states, not constant intensity.",
+      "render_status": "NOT_RUN",
+      "performance_status": "NOT_RUN"
+    },
+    {
+      "record_id": "PE-R002-04",
+      "category": "SMILE_DYNAMICS_DNA",
+      "status": "ANALYZED_AND_PROMPT_DESIGNED",
+      "source_evidence": [
+        {
+          "video_id": "V221",
+          "sample_times_s": [
+            0,
+            0.25,
+            0.5,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "observation": "0–0.25s slight smile and arms low; 1–3s hands shift, eyes close and smile broadens.",
+          "evidence_file": "RP_FACE_FIRST_R002A.json"
+        },
+        {
+          "video_id": "V142",
+          "sample_times_s": [
+            0,
+            0.25,
+            0.5,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "observation": "0–0.5s hands together low, slight smile; 1s broader smile; 2s eyes closed, arm across upper torso; 3s head and mouth shift.",
+          "evidence_file": "RP_FACE_FIRST_R002A.json"
+        },
+        {
+          "video_id": "V171",
+          "sample_times_s": [
+            0,
+            0.25,
+            0.5,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "observation": "0–1s: closed eyes, hands beside cheeks, changing mouth shape; 2–3s opens eyes and changes hand height; 7s broad smile.",
+          "evidence_file": "RP_FACE_FIRST_R002A.json"
+        }
+      ],
+      "production_rule": "Vary smile naturally; do not require wide smile throughout.",
+      "render_status": "NOT_RUN",
+      "performance_status": "NOT_RUN"
+    },
+    {
+      "record_id": "PE-R002-05",
+      "category": "CHARISMA_DNA",
+      "status": "ANALYZED_AND_PROMPT_DESIGNED",
+      "source_evidence": [
+        {
+          "video_id": "V118",
+          "sample_times_s": [
+            0,
+            0.25,
+            0.5,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "observation": "0–1s gaze toward side, smile, arm reaches outward; 2–3s gaze returns toward front, mouth open then smile.",
+          "evidence_file": "RP_FACE_FIRST_R002A.json"
+        },
+        {
+          "video_id": "V203",
+          "sample_times_s": [
+            0,
+            0.25,
+            0.5,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "observation": "0s front-facing, subtle smile; 0.25s one eye narrowed; 1–3s hand moves from near chin toward lens.",
+          "evidence_file": "RP_FACE_FIRST_R002A.json"
+        },
+        {
+          "video_id": "V187",
+          "sample_times_s": [
+            0,
+            0.25,
+            0.5,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "observation": "0–0.5s hands low, head tilted, subtle smile and closed eyes at 0.25s; 1–2s hand rises.",
+          "evidence_file": "RP_FACE_FIRST_R002A.json"
+        }
+      ],
+      "production_rule": "Design viewer-directed communication; charisma is unmeasured.",
+      "render_status": "NOT_RUN",
+      "performance_status": "NOT_RUN"
+    },
+    {
+      "record_id": "PE-R002-06",
+      "category": "PLAYFULNESS_DNA",
+      "status": "ANALYZED_AND_PROMPT_DESIGNED",
+      "source_evidence": [
+        {
+          "video_id": "V168",
+          "sample_times_s": [
+            0,
+            0.25,
+            0.5,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "observation": "0–0.5s mouth open and alternating hand height; 1s one eye narrowed with two fists raised; 2s smile; 3s hands change with eyes lowered.",
+          "evidence_file": "RP_FACE_FIRST_R002A.json"
+        },
+        {
+          "video_id": "V203",
+          "sample_times_s": [
+            0,
+            0.25,
+            0.5,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "observation": "0s front-facing, subtle smile; 0.25s one eye narrowed; 1–3s hand moves from near chin toward lens.",
+          "evidence_file": "RP_FACE_FIRST_R002A.json"
+        },
+        {
+          "video_id": "V093",
+          "sample_times_s": [
+            0,
+            0.25,
+            0.5,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "observation": "0–0.5s pursed lips and fingers near face, gaze changes; 1–3s palms reorient, gaze alternates between hand and front.",
+          "evidence_file": "RP_FACE_FIRST_R002A.json"
+        }
+      ],
+      "production_rule": "Use compatible facial/hand accent; playful intent is interpretation.",
+      "render_status": "NOT_RUN",
+      "performance_status": "NOT_RUN"
+    },
+    {
+      "record_id": "PE-R002-07",
+      "category": "HEAD_MOTION_DNA",
+      "status": "ANALYZED_AND_PROMPT_DESIGNED",
+      "source_evidence": [
+        {
+          "video_id": "V187",
+          "sample_times_s": [
+            0,
+            0.25,
+            0.5,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "observation": "0–0.5s hands low, head tilted, subtle smile and closed eyes at 0.25s; 1–2s hand rises.",
+          "evidence_file": "RP_FACE_FIRST_R002A.json"
+        },
+        {
+          "video_id": "V119",
+          "sample_times_s": [
+            0,
+            0.25,
+            0.5,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "observation": "0s one hand behind head, mouth slightly open; 1–3s head, gaze and mouth shape change with hands.",
+          "evidence_file": "RP_FACE_FIRST_R002A.json"
+        },
+        {
+          "video_id": "V140",
+          "sample_times_s": [
+            0,
+            0.25,
+            0.5,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "observation": "0s head inclined and mouth open; 0.25–1s index finger and open palm toward front; 2–3s palms then hand near forehead.",
+          "evidence_file": "RP_FACE_FIRST_R002A.json"
+        }
+      ],
+      "production_rule": "Small head tilt paired with gaze or gesture.",
+      "render_status": "NOT_RUN",
+      "performance_status": "NOT_RUN"
+    },
+    {
+      "record_id": "PE-R002-08",
+      "category": "SHOULDER_ENERGY_DNA",
+      "status": "INFERRED_OR_BLOCKED_TOOL",
+      "source_evidence": [],
+      "production_rule": "Design subtle shoulder accent only if compatible; no shoulder tracking.",
+      "render_status": "NOT_RUN",
+      "performance_status": "NOT_RUN"
+    },
+    {
+      "record_id": "PE-R002-09",
+      "category": "HAND_GESTURE_DNA",
+      "status": "ANALYZED_AND_PROMPT_DESIGNED",
+      "source_evidence": [
+        {
+          "video_id": "V269",
+          "sample_times_s": [
+            0,
+            0.25,
+            0.5,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "observation": "0s hands close near face, smile; 0.5s palms open; 1–3s hands alternate near shoulders and mouth.",
+          "evidence_file": "RP_FACE_FIRST_R002A.json"
+        },
+        {
+          "video_id": "V201",
+          "sample_times_s": [
+            0,
+            0.25,
+            0.5,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "observation": "0s one hand raised, other low; 0.25–1s hand approaches lens and reopens; facial states vary.",
+          "evidence_file": "RP_FACE_FIRST_R002A.json"
+        },
+        {
+          "video_id": "V137",
+          "sample_times_s": [
+            0,
+            0.25,
+            0.5,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "observation": "0–0.25s smile and arms slightly open; 1s lips change; 2s hands at mouth; 3s palm lifted.",
+          "evidence_file": "RP_FACE_FIRST_R002A.json"
+        }
+      ],
+      "production_rule": "Coordinate hand opening and changing height with facial cues.",
+      "render_status": "NOT_RUN",
+      "performance_status": "NOT_RUN"
+    },
+    {
+      "record_id": "PE-R002-10",
+      "category": "BODY_GROOVE_DNA",
+      "status": "ANALYZED_AND_PROMPT_DESIGNED",
+      "source_evidence": [
+        {
+          "video_id": "V148",
+          "sample_times_s": [
+            0,
+            0.25,
+            0.5,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "observation": "0s broad smile, arms open low; 0.5–3s changes mouth shape, torso direction and arm gestures.",
+          "evidence_file": "RP_FACE_FIRST_R002A.json"
+        },
+        {
+          "video_id": "V187",
+          "sample_times_s": [
+            0,
+            0.25,
+            0.5,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "observation": "0–0.5s hands low, head tilted, subtle smile and closed eyes at 0.25s; 1–2s hand rises.",
+          "evidence_file": "RP_FACE_FIRST_R002A.json"
+        }
+      ],
+      "production_rule": "Adapt torso changes with support; hip/foot trajectories unmeasured.",
+      "render_status": "NOT_RUN",
+      "performance_status": "NOT_RUN"
+    },
+    {
+      "record_id": "PE-R002-11",
+      "category": "RHYTHM_EXPRESSION_DNA",
+      "status": "INFERRED_OR_BLOCKED_TOOL",
+      "source_evidence": [],
+      "production_rule": "Map accents to verified audio cues; beat-expression alignment unverified.",
+      "render_status": "NOT_RUN",
+      "performance_status": "NOT_RUN"
+    },
+    {
+      "record_id": "PE-R002-12",
+      "category": "EMOTIONAL_CONTINUITY_DNA",
+      "status": "ANALYZED_AND_PROMPT_DESIGNED",
+      "source_evidence": [
+        {
+          "video_id": "V171",
+          "sample_times_s": [
+            0,
+            0.25,
+            0.5,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "observation": "0–1s: closed eyes, hands beside cheeks, changing mouth shape; 2–3s opens eyes and changes hand height; 7s broad smile.",
+          "evidence_file": "RP_FACE_FIRST_R002A.json"
+        },
+        {
+          "video_id": "V142",
+          "sample_times_s": [
+            0,
+            0.25,
+            0.5,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "observation": "0–0.5s hands together low, slight smile; 1s broader smile; 2s eyes closed, arm across upper torso; 3s head and mouth shift.",
+          "evidence_file": "RP_FACE_FIRST_R002A.json"
+        },
+        {
+          "video_id": "V118",
+          "sample_times_s": [
+            0,
+            0.25,
+            0.5,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "observation": "0–1s gaze toward side, smile, arm reaches outward; 2–3s gaze returns toward front, mouth open then smile.",
+          "evidence_file": "RP_FACE_FIRST_R002A.json"
+        }
+      ],
+      "production_rule": "Design coherent expression shifts, not random emotional resets.",
+      "render_status": "NOT_RUN",
+      "performance_status": "NOT_RUN"
+    },
+    {
+      "record_id": "PE-R002-13",
+      "category": "CAMERA_INTERACTION_DNA",
+      "status": "ANALYZED_AND_PROMPT_DESIGNED",
+      "source_evidence": [
+        {
+          "video_id": "V201",
+          "sample_times_s": [
+            0,
+            0.25,
+            0.5,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "observation": "0s one hand raised, other low; 0.25–1s hand approaches lens and reopens; facial states vary.",
+          "evidence_file": "RP_FACE_FIRST_R002A.json"
+        },
+        {
+          "video_id": "V203",
+          "sample_times_s": [
+            0,
+            0.25,
+            0.5,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "observation": "0s front-facing, subtle smile; 0.25s one eye narrowed; 1–3s hand moves from near chin toward lens.",
+          "evidence_file": "RP_FACE_FIRST_R002A.json"
+        },
+        {
+          "video_id": "V306",
+          "sample_times_s": [
+            0,
+            0.25,
+            0.5,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "observation": "0–0.5s mirror phone view, slight smile and small pose changes; 1–3s eyelids close/reopen, free hand rises.",
+          "evidence_file": "RP_FACE_FIRST_R002A.json"
+        }
+      ],
+      "production_rule": "Approach lens only if anatomy/product remain clear; mirror gaze may differ.",
+      "render_status": "NOT_RUN",
+      "performance_status": "NOT_RUN"
+    },
+    {
+      "record_id": "PE-R002-14",
+      "category": "FIRST_FRAME_ENERGY_DNA",
+      "status": "ANALYZED_AND_PROMPT_DESIGNED",
+      "source_evidence": [
+        {
+          "video_id": "V173",
+          "sample_times_s": [
+            0,
+            0.25,
+            0.5,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "observation": "0s both arms already overhead; facial expression restrained, changes during later arm motion.",
+          "evidence_file": "RP_FACE_FIRST_R002A.json"
+        },
+        {
+          "video_id": "V272",
+          "sample_times_s": [
+            0,
+            0.25,
+            0.5,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "observation": "0s clasped raised hands, at 0.25s eyelids closed; 0.5–2s palms open and reorient; 3s index finger raised.",
+          "evidence_file": "RP_FACE_FIRST_R002A.json"
+        },
+        {
+          "video_id": "V269",
+          "sample_times_s": [
+            0,
+            0.25,
+            0.5,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "observation": "0s hands close near face, smile; 0.5s palms open; 1–3s hands alternate near shoulders and mouth.",
+          "evidence_file": "RP_FACE_FIRST_R002A.json"
+        }
+      ],
+      "production_rule": "Begin with a readable pose or existing expressive state.",
+      "render_status": "NOT_RUN",
+      "performance_status": "NOT_RUN"
+    },
+    {
+      "record_id": "PE-R002-15",
+      "category": "INSTANT_MOTION_DNA",
+      "status": "ANALYZED_AND_PROMPT_DESIGNED",
+      "source_evidence": [
+        {
+          "video_id": "V173",
+          "sample_times_s": [
+            0,
+            0.25,
+            0.5,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "observation": "0s both arms already overhead; facial expression restrained, changes during later arm motion.",
+          "evidence_file": "RP_FACE_FIRST_R002A.json"
+        },
+        {
+          "video_id": "V272",
+          "sample_times_s": [
+            0,
+            0.25,
+            0.5,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "observation": "0s clasped raised hands, at 0.25s eyelids closed; 0.5–2s palms open and reorient; 3s index finger raised.",
+          "evidence_file": "RP_FACE_FIRST_R002A.json"
+        },
+        {
+          "video_id": "V201",
+          "sample_times_s": [
+            0,
+            0.25,
+            0.5,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "observation": "0s one hand raised, other low; 0.25–1s hand approaches lens and reopens; facial states vary.",
+          "evidence_file": "RP_FACE_FIRST_R002A.json"
+        }
+      ],
+      "production_rule": "Continue from existing pose; frame samples not exact movement onset.",
+      "render_status": "NOT_RUN",
+      "performance_status": "NOT_RUN"
+    },
+    {
+      "record_id": "PE-R002-16",
+      "category": "PERFORMANCE_MAGNETISM_DNA",
+      "status": "INFERRED_OR_BLOCKED_TOOL",
+      "source_evidence": [],
+      "production_rule": "Design hypothesis; retention causality unverified.",
+      "render_status": "NOT_RUN",
+      "performance_status": "NOT_RUN"
+    },
+    {
+      "record_id": "PE-R002-17",
+      "category": "MICRO_EXPRESSION_DNA",
+      "status": "INFERRED_OR_BLOCKED_TOOL",
+      "source_evidence": [],
+      "production_rule": "No FACS/rapid micro-expression measurement; use ordinary visible expression changes.",
+      "render_status": "NOT_RUN",
+      "performance_status": "NOT_RUN"
+    },
+    {
+      "record_id": "PE-R002-18",
+      "category": "ENERGY_VARIATION_DNA",
+      "status": "ANALYZED_AND_PROMPT_DESIGNED",
+      "source_evidence": [
+        {
+          "video_id": "V171",
+          "sample_times_s": [
+            0,
+            0.25,
+            0.5,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "observation": "0–1s: closed eyes, hands beside cheeks, changing mouth shape; 2–3s opens eyes and changes hand height; 7s broad smile.",
+          "evidence_file": "RP_FACE_FIRST_R002A.json"
+        },
+        {
+          "video_id": "V168",
+          "sample_times_s": [
+            0,
+            0.25,
+            0.5,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "observation": "0–0.5s mouth open and alternating hand height; 1s one eye narrowed with two fists raised; 2s smile; 3s hands change with eyes lowered.",
+          "evidence_file": "RP_FACE_FIRST_R002A.json"
+        },
+        {
+          "video_id": "V142",
+          "sample_times_s": [
+            0,
+            0.25,
+            0.5,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "observation": "0–0.5s hands together low, slight smile; 1s broader smile; 2s eyes closed, arm across upper torso; 3s head and mouth shift.",
+          "evidence_file": "RP_FACE_FIRST_R002A.json"
+        }
+      ],
+      "production_rule": "Keep facial, gaze, motion, audio and product visibility separate; no composite energy score.",
+      "render_status": "NOT_RUN",
+      "performance_status": "NOT_RUN"
+    }
+  ],
+  "module_paths": {
+    "PERFORMANCE_ENERGY_LIBRARY": "PERFORMANCE_LIBRARY.json",
+    "FACIAL_EXPRESSION_LIBRARY": "records FACIAL_ENERGY_DNA, SMILE_DYNAMICS_DNA, EYE_EXPRESSION_DNA",
+    "EYE_CONTACT_LIBRARY": "records EYE_CONTACT_DNA",
+    "CHARISMA_LIBRARY": "records CHARISMA_DNA, PERFORMANCE_MAGNETISM_DNA",
+    "CAMERA_INTERACTION_LIBRARY": "records CAMERA_INTERACTION_DNA",
+    "MICRO_CHOREOGRAPHY_LIBRARY": "records HEAD_MOTION_DNA, HAND_GESTURE_DNA, BODY_GROOVE_DNA, SHOULDER_ENERGY_DNA",
+    "DANCE_READY_IMAGE_LIBRARY": "design templates in PERFORMANCE_COMPILER.txt, no rendered assets",
+    "INSTANT_HOOK_LIBRARY": "FIRST_FRAME_ENERGY_DNA, INSTANT_MOTION_DNA",
+    "PERFORMANCE_FAILURE_LIBRARY": "failure hypotheses and test protocol in PERFORMANCE_COMPILER.txt",
+    "FIRST_TWO_SECONDS_QUALITY_GATE": "AI_READ_FIRST.txt section 2H"
+  },
+  "quality_gate": [
+    "performance already underway or intentionally expressive stillness",
+    "no unnecessary preparation",
+    "purposeful gaze if visible",
+    "natural facial variation if visible",
+    "continuous coordinated action",
+    "product fidelity and visibility",
+    "no anatomy/accessory artifacts",
+    "audio cue appropriate if available",
+    "continuity intact"
+  ],
+  "test_ids": [
+    "T22",
+    "T23",
+    "T24"
+  ],
+  "validation": "NOT_RUN"
+}

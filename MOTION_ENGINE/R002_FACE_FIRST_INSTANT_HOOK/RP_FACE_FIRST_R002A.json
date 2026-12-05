@@ -1,0 +1,399 @@
+{
+  "patch_id": "RP-FACE-FIRST-R002A",
+  "date": "2026-12-05",
+  "parent": "PE-IH-R002 / B014 / Motion DNA V1.6",
+  "status": "SOURCE_OBSERVED_AND_PRODUCTION_DESIGNED_NOT_RENDER_VALIDATED",
+  "source_count": 20,
+  "existing_hash_matches": 20,
+  "new_source_count": 0,
+  "method": "OpenCV timestamp seeking at 0,.25,.5,1,2,3,5,7s; visual review of 160 contact-sheet images; timestamps requested, not frame-accurate verification. No eye tracking, FACS, audio listening or beat alignment.",
+  "source_records": [
+    {
+      "upload_order": 1,
+      "filename": "owHy8iKCiEbIw8YiwGf3yCrAIV7G1BqXAQ4IA4.mp4",
+      "sha256": "c0761973f0788f1ba9b228eb3cbc6a8e3cc25ad0f36f5071022cc5da446ff6ea",
+      "video_id": "V171",
+      "sample_times_s": [
+        0,
+        0.25,
+        0.5,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "evidence": "group1.jpg",
+      "visual_observation": "0–1s: closed eyes, hands beside cheeks, changing mouth shape; 2–3s opens eyes and changes hand height; 7s broad smile."
+    },
+    {
+      "upload_order": 2,
+      "filename": "oUXfeAGfQfrG2LGXq4Mx6AwRAgO9FLtRHjWvIx.mp4",
+      "sha256": "83c0d1b63a1085c5af4fc4f6f4cf884be8989a64c520e9d7377a0b2111fc2506",
+      "video_id": "V168",
+      "sample_times_s": [
+        0,
+        0.25,
+        0.5,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "evidence": "group1.jpg",
+      "visual_observation": "0–0.5s mouth open and alternating hand height; 1s one eye narrowed with two fists raised; 2s smile; 3s hands change with eyes lowered."
+    },
+    {
+      "upload_order": 3,
+      "filename": "oEAQBiTZQYkJBKDCIfJAJJC6wuirAPdEd1NgIT.mp4",
+      "sha256": "59ef2d667496b8f292124b92042e2ab55e480f82ab7f296d32a8e9043221943e",
+      "video_id": "V093",
+      "sample_times_s": [
+        0,
+        0.25,
+        0.5,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "evidence": "group1.jpg",
+      "visual_observation": "0–0.5s pursed lips and fingers near face, gaze changes; 1–3s palms reorient, gaze alternates between hand and front."
+    },
+    {
+      "upload_order": 4,
+      "filename": "ooVfQUGLQLANIzCjKgIofWIEDTLLejGGVoj7Av.mp4",
+      "sha256": "c1ac141d6c96543a731629a6ad683bd416440333c4c2943c88f20bd7738c8f07",
+      "video_id": "V173",
+      "sample_times_s": [
+        0,
+        0.25,
+        0.5,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "evidence": "group1.jpg",
+      "visual_observation": "0s both arms already overhead; facial expression restrained, changes during later arm motion."
+    },
+    {
+      "upload_order": 5,
+      "filename": "ogBFEtaBiw2qOdAGBZTQ2cAIbwpP3uidVYEYt.mp4",
+      "sha256": "4d2556e43ec593d44e9e755072256109dc311ab036cb561d22edf8be9a9c517a",
+      "video_id": "V272",
+      "sample_times_s": [
+        0,
+        0.25,
+        0.5,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "evidence": "group1.jpg",
+      "visual_observation": "0s clasped raised hands, at 0.25s eyelids closed; 0.5–2s palms open and reorient; 3s index finger raised."
+    },
+    {
+      "upload_order": 6,
+      "filename": "oIcEsfGQNgIRD3BEQp8EAjBUYB0FInkfqGE4p7.mp4",
+      "sha256": "731936577836463ad8260f191c2500faf2498dd10ed7f23d7533d3757673874d",
+      "video_id": "V221",
+      "sample_times_s": [
+        0,
+        0.25,
+        0.5,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "evidence": "group2.jpg",
+      "visual_observation": "0–0.25s slight smile and arms low; 1–3s hands shift, eyes close and smile broadens."
+    },
+    {
+      "upload_order": 7,
+      "filename": "owPk8D2QgCF9DMffIA3XB4Wq3Aj0FA8eEIYCgQ.mp4",
+      "sha256": "54c098ff3901fe2adf75f5dddc3534c990e698aecad6b2805c237427d98b10b5",
+      "video_id": "V306",
+      "sample_times_s": [
+        0,
+        0.25,
+        0.5,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "evidence": "group2.jpg",
+      "visual_observation": "0–0.5s mirror phone view, slight smile and small pose changes; 1–3s eyelids close/reopen, free hand rises."
+    },
+    {
+      "upload_order": 8,
+      "filename": "o4AAXXWdfF4fMPyEW8NFzjJfAAQfG85R3rvkgU.mp4",
+      "sha256": "2a1adcd2b90553554cb9fc7d1de267f2e95872f6be1bfc2acdd789dcfceebfa6",
+      "video_id": "V187",
+      "sample_times_s": [
+        0,
+        0.25,
+        0.5,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "evidence": "group2.jpg",
+      "visual_observation": "0–0.5s hands low, head tilted, subtle smile and closed eyes at 0.25s; 1–2s hand rises."
+    },
+    {
+      "upload_order": 9,
+      "filename": "osSDBAtqPqQlkiE1FIifAAwv28uHgHIaIDBwCV.mp4",
+      "sha256": "989cdc8753ae39e5af4b491c2e72dd1ffa7470858d128bd977a76636574d3d56",
+      "video_id": "V120",
+      "sample_times_s": [
+        0,
+        0.25,
+        0.5,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "evidence": "group2.jpg",
+      "visual_observation": "0s one hand across torso, other raised; 1s mouth opens; 2–3s crossed arms with changing eye and mouth states."
+    },
+    {
+      "upload_order": 10,
+      "filename": "oII2bvQA4EALiItaeyjBfMe29CGWDCDIigGVvZ.mp4",
+      "sha256": "392b854bc5831af7e7aa701500a91cc51c3324903fb443f80657ff3415c98bfd",
+      "video_id": "V118",
+      "sample_times_s": [
+        0,
+        0.25,
+        0.5,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "evidence": "group2.jpg",
+      "visual_observation": "0–1s gaze toward side, smile, arm reaches outward; 2–3s gaze returns toward front, mouth open then smile."
+    },
+    {
+      "upload_order": 11,
+      "filename": "oYfiiGCABQBECKg6e4DVcqExoIC8szRssFQEaV.mp4",
+      "sha256": "2ac08fbc220bdefb76b2cc1be2c2eb88975bcc45a13251e4f9de4f102bde484b",
+      "video_id": "V119",
+      "sample_times_s": [
+        0,
+        0.25,
+        0.5,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "evidence": "group3.jpg",
+      "visual_observation": "0s one hand behind head, mouth slightly open; 1–3s head, gaze and mouth shape change with hands."
+    },
+    {
+      "upload_order": 12,
+      "filename": "ogARACa1qiKQBIHEbpWfAibSqBdFFzI84xxXzw.mp4",
+      "sha256": "d440e68a0ebc768b4dc7b0e664019e4daa5c27e98cfa08fdaff871cf3db4206c",
+      "video_id": "V269",
+      "sample_times_s": [
+        0,
+        0.25,
+        0.5,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "evidence": "group3.jpg",
+      "visual_observation": "0s hands close near face, smile; 0.5s palms open; 1–3s hands alternate near shoulders and mouth."
+    },
+    {
+      "upload_order": 13,
+      "filename": "o8raUQvIDYrFxBIagEfvAZgA1FpnFqBEeqkRoW.mp4",
+      "sha256": "694903cb2b9505d15242312fa68a2da95a1ab29d079e611548161d1d38bb603e",
+      "video_id": "V201",
+      "sample_times_s": [
+        0,
+        0.25,
+        0.5,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "evidence": "group3.jpg",
+      "visual_observation": "0s one hand raised, other low; 0.25–1s hand approaches lens and reopens; facial states vary."
+    },
+    {
+      "upload_order": 14,
+      "filename": "oA8153lgZWegQAQeluJXqITMCsFEDIjNWe4AgD.mp4",
+      "sha256": "62f2a3cbd26a5a866de75238145564a5d50c8472f05db41a111e29b5e4da352f",
+      "video_id": "V203",
+      "sample_times_s": [
+        0,
+        0.25,
+        0.5,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "evidence": "group3.jpg",
+      "visual_observation": "0s front-facing, subtle smile; 0.25s one eye narrowed; 1–3s hand moves from near chin toward lens."
+    },
+    {
+      "upload_order": 15,
+      "filename": "oE95RVsNqQcCEfBpWBuFImgEITDgS9AyDgfQCu.mp4",
+      "sha256": "71fac9cf7b46dbc7e9d662f307610d2e3c12e727e3cfc6e282c056681b947374",
+      "video_id": "V148",
+      "sample_times_s": [
+        0,
+        0.25,
+        0.5,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "evidence": "group3.jpg",
+      "visual_observation": "0s broad smile, arms open low; 0.5–3s changes mouth shape, torso direction and arm gestures."
+    },
+    {
+      "upload_order": 16,
+      "filename": "oAdQAXugItrfDZV4GLPREOIz4GIleEALrfCyug.mp4",
+      "sha256": "0d5871c7ba42c84e44e410bf1b8e18a1c92f18d2962697ec857945a1370099b5",
+      "video_id": "V146",
+      "sample_times_s": [
+        0,
+        0.25,
+        0.5,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "evidence": "group4.jpg",
+      "visual_observation": "0–0.5s subtle mouth and eye changes, one hand raised near torso; 2–3s hands near head."
+    },
+    {
+      "upload_order": 17,
+      "filename": "oMflEmDHYVFRIAEIhULFeE0DCLBSfEr9Q1gAQD.mp4",
+      "sha256": "fe602557a609221874fe342438de3bd8c086645d14ecfff049603ce85a2103b6",
+      "video_id": "V147",
+      "sample_times_s": [
+        0,
+        0.25,
+        0.5,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "evidence": "group4.jpg",
+      "visual_observation": "0s hands low with subtle smile; 0.5–1s raised finger gesture near face; 2–3s hands change."
+    },
+    {
+      "upload_order": 18,
+      "filename": "okhEIfjKQgHRDUCIghiEAIBUOByFQWqTqBodaf.mp4",
+      "sha256": "d4cfc303b3d7dcd75e5eeebe409409bed4d87401dd614c316908db2c35999740",
+      "video_id": "V142",
+      "sample_times_s": [
+        0,
+        0.25,
+        0.5,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "evidence": "group4.jpg",
+      "visual_observation": "0–0.5s hands together low, slight smile; 1s broader smile; 2s eyes closed, arm across upper torso; 3s head and mouth shift."
+    },
+    {
+      "upload_order": 19,
+      "filename": "oA99BQfBQI16VmqCIkVpDe602BWAgiiniQBvEg.mp4",
+      "sha256": "6084239797f32d1300016018839bd040c194185e4f59143abcbcba372c15f09e",
+      "video_id": "V137",
+      "sample_times_s": [
+        0,
+        0.25,
+        0.5,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "evidence": "group4.jpg",
+      "visual_observation": "0–0.25s smile and arms slightly open; 1s lips change; 2s hands at mouth; 3s palm lifted."
+    },
+    {
+      "upload_order": 20,
+      "filename": "o4bqnA4K50Q8diE1vcifgAwqPMCJlgIjIBB5CO.mp4",
+      "sha256": "a1d7cf3c11b0460cad2cbaad012e64ddcece5e78e705a4b73d5a1d90b436f936",
+      "video_id": "V140",
+      "sample_times_s": [
+        0,
+        0.25,
+        0.5,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "evidence": "group4.jpg",
+      "visual_observation": "0s head inclined and mouth open; 0.25–1s index finger and open palm toward front; 2–3s palms then hand near forehead."
+    }
+  ],
+  "rule": "For face-visible fashion dance, design communicative intent, eye/facial state and emotional changes before choosing supporting gesture and body motion. This is a design priority, not a claim that the face must move before the body in time. Product fidelity and task-appropriate framing remain hard constraints.",
+  "production": {
+    "image": "Use expressive performance-ready reference with natural asymmetric pose, clear product and intentional gaze; keep neutral identity sheet separate.",
+    "timeline": {
+      "0s": "intent already visible in face/pose",
+      "0–0.5s": "continue gaze/expression or gesture naturally",
+      "0.5–1s": "one readable emotional accent with supporting action",
+      "1–2s": "vary expression and maintain purposeful movement",
+      "2–3s": "transition to next intent without reset"
+    },
+    "prompt_en": "Already engaged in a lively, natural performance in the first frame. Her eyes and changing facial expressions communicate with the viewer; small coordinated head, shoulder and hand gestures reinforce that intent while the body maintains a natural groove. Alternate brief eye contact with purposeful gaze shifts. Preserve the verified garment and character identity; avoid a fixed grin, exaggerated facial movements, blank stare, delayed preparation, or forced lip-sync.",
+    "exceptions": [
+      "Product-only, waist-down and other face-absent shots: use product or body-motion hook.",
+      "Mirror shots: gaze toward phone or reflection may be appropriate.",
+      "Elegant or restrained roles: subtle intent can replace broad smiles."
+    ]
+  },
+  "validation": {
+    "design": "Compare same instant motion, character, outfit, framing, audio and duration with neutral vs expressive face direction; separate test for gradual vs instant start. Track failures and retention 1/2/3s where available, repeated matched trials.",
+    "status": "NOT_RUN",
+    "retention": "No causal evidence; 7 videos with 0:02 loss user-reported."
+  },
+  "blockers": [
+    "No facial landmark/gaze tracking or continuous motion analysis in this review.",
+    "No original 7 renders or retention curves inspected.",
+    "No verified audio alignment."
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "version": "R004.1",
+  "tasks": [
+    {
+      "id": "R004-P01",
+      "problem": "2D/3D pose and foot contact per frame",
+      "status": "BLOCKED_TOOL",
+      "required": "working pretrained landmark model and validation on occlusion/full-body",
+      "next": "run benchmark before corpus expansion"
+    },
+    {
+      "id": "R004-P02",
+      "problem": "hand and facial landmark, gaze, expression timing",
+      "status": "BLOCKED_TOOL",
+      "required": "validated landmark detector on relevant crop; annotations",
+      "next": "compare detections with human labels"
+    },
+    {
+      "id": "R004-P03",
+      "problem": "hair/fabric instance segmentation and lag",
+      "status": "BLOCKED_TOOL",
+      "required": "segment/tracking models and manual verification",
+      "next": "test per layer and contact"
+    },
+    {
+      "id": "R004-P04",
+      "problem": "camera motion vs subject motion",
+      "status": "PARTIAL",
+      "required": "static-background masks and camera calibration for physical quantities",
+      "next": "verify peripheral proxy and reject moving backgrounds"
+    },
+    {
+      "id": "R004-P05",
+      "problem": "tempo octave ambiguity, beat/downbeat and sync",
+      "status": "PARTIAL",
+      "required": "verified beat annotation and motion events",
+      "next": "evaluate against licensed audio and annotated cues"
+    },
+    {
+      "id": "R004-P06",
+      "problem": "tool specific reproduction and retention",
+      "status": "BLOCKED_DATA",
+      "required": "actual render with exact refs/tool/prompt and analytics",
+      "next": "controlled test; do not infer performance"
+    }
+  ]
+}

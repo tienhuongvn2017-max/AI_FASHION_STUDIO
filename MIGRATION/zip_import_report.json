@@ -1,0 +1,1975 @@
+[
+  {
+    "archive": "CHARACTERS1.zip",
+    "member": "MODEL_001/CHARACTER_SHEET-1.png",
+    "path": "CHARACTERS/MODEL_001/CHARACTER_SHEET-1.png",
+    "bytes": 2150096,
+    "sha256": "2bc26ba3f68dae82d6e8c79482f679503147f75893b2abe7dca4e0152f90d55b",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS1.zip",
+    "member": "MODEL_001/CHARACTER_SHEET-2.png",
+    "path": "CHARACTERS/MODEL_001/CHARACTER_SHEET-2.png",
+    "bytes": 2110937,
+    "sha256": "fc8bc53c8bf3059b58542bcc868ebf621dd99e8f2556848a719eff34e7f31fdb",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS1.zip",
+    "member": "MODEL_001/CHARACTER_SHEET-3.png",
+    "path": "CHARACTERS/MODEL_001/CHARACTER_SHEET-3.png",
+    "bytes": 1952243,
+    "sha256": "4ec3c1e8dd7b3e3c820eafd9d07d68943d441c15590da50f6c58297182d01179",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS1.zip",
+    "member": "MODEL_001/CHARACTER_SHEET-4.png",
+    "path": "CHARACTERS/MODEL_001/CHARACTER_SHEET-4.png",
+    "bytes": 1906517,
+    "sha256": "ed98965c5e2a85560bf9251a1b28f7d6d8f47659e832316210ff3bc38aab7d9c",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS1.zip",
+    "member": "MODEL_001/CHARACTER_SHEET-5.png",
+    "path": "CHARACTERS/MODEL_001/CHARACTER_SHEET-5.png",
+    "bytes": 2053588,
+    "sha256": "b40b43b5ba08863b4aa4f1bab90fa98a1997be2e28d07e72cf2837756819c422",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS1.zip",
+    "member": "MODEL_001/ORIGINAL.png",
+    "path": "CHARACTERS/MODEL_001/ORIGINAL.png",
+    "bytes": 2112448,
+    "sha256": "226f8ac5a39e627eb66008f96da689e19cd76e4df27035a7643fd43049d6101b",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS1.zip",
+    "member": "MODEL_002/CHARACTER_SHEET.png",
+    "path": "CHARACTERS/MODEL_002/CHARACTER_SHEET.png",
+    "bytes": 2267812,
+    "sha256": "09f744dc331f3d7fb6d59e5b7de95dfd76c6be03aff0f5ee70323d8261afd58b",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS1.zip",
+    "member": "MODEL_002/ORIGINAL.jpg",
+    "path": "CHARACTERS/MODEL_002/ORIGINAL.jpg",
+    "bytes": 108712,
+    "sha256": "32adc7b3a9022aa6b030d28aadf5689d2076abe99476cd12cc678aa9c637b287",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS1.zip",
+    "member": "MODEL_003/CHARACTER_SHEET.png",
+    "path": "CHARACTERS/MODEL_003/CHARACTER_SHEET.png",
+    "bytes": 2309046,
+    "sha256": "fae985c5ee5e59cc50e9a4bea64dae0c670fcc7e65b263e8c9b39f2aaeada645",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS1.zip",
+    "member": "MODEL_003/ORIGINAL.png",
+    "path": "CHARACTERS/MODEL_003/ORIGINAL.png",
+    "bytes": 2111855,
+    "sha256": "edb0b5dff9caf813e15fd33a26e759a66853b42b690a9a3f3faa640d6b8b9b49",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS1.zip",
+    "member": "MODEL_004/CHARACTER_SHEET.png",
+    "path": "CHARACTERS/MODEL_004/CHARACTER_SHEET.png",
+    "bytes": 2348656,
+    "sha256": "716b78080a734425b3995e09f1ee7265eaf2b96badc56fa16bf33c5c2a41fc4b",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS1.zip",
+    "member": "MODEL_004/ORIGINAL.jpg",
+    "path": "CHARACTERS/MODEL_004/ORIGINAL.jpg",
+    "bytes": 62953,
+    "sha256": "1836f800091aa32473cf9adfa856452e6193f0b3fa443513b235bc23136e901f",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS1.zip",
+    "member": "MODEL_005/CHARACTER_SHEET.png",
+    "path": "CHARACTERS/MODEL_005/CHARACTER_SHEET.png",
+    "bytes": 1965190,
+    "sha256": "7d1803c2deb025bc0136082595b7150ac73987b3c148913fe6297bf6a844d118",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_035/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_035/CHARACTER_PROFILE.json",
+    "bytes": 2572,
+    "sha256": "21e6d15e3965290f35c1a9174f190378ee76585718cd7b855cbf632fd958b1e4",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_035/CONCEPT_FACE.png",
+    "path": "CHARACTERS/MODEL_035/CONCEPT_FACE.png",
+    "bytes": 19690,
+    "sha256": "5d2321917c933b35cafe683d5bb5864bc474279d99225a043418330dc04428af",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_017/CASTING_FACE_CROP(1).png",
+    "path": "CHARACTERS/MODEL_017/CASTING_FACE_CROP(1).png",
+    "bytes": 160570,
+    "sha256": "fa8ad6f0e22e42ce2c948ebe52cfe38dc6c65290d67dadbf81e125b715bcb57c",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_017/CASTING_FACE_CROP.png",
+    "path": "CHARACTERS/MODEL_017/CASTING_FACE_CROP.png",
+    "bytes": 160570,
+    "sha256": "fa8ad6f0e22e42ce2c948ebe52cfe38dc6c65290d67dadbf81e125b715bcb57c",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_017/CHARACTER_PROFILE(1).json",
+    "path": "CHARACTERS/MODEL_017/CHARACTER_PROFILE(1).json",
+    "bytes": 2497,
+    "sha256": "14317a6c41527c1376efc84886ccbf3dc11399a6ecb1d0012ba92aec92c14f9f",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_017/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_017/CHARACTER_PROFILE.json",
+    "bytes": 2497,
+    "sha256": "14317a6c41527c1376efc84886ccbf3dc11399a6ecb1d0012ba92aec92c14f9f",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_017/SHEET_GENERATION_PROMPT.txt",
+    "path": "CHARACTERS/MODEL_017/SHEET_GENERATION_PROMPT.txt",
+    "bytes": 739,
+    "sha256": "590ffe41207c791361fba97e2e13303b1794305e11a70d544a97397eb6146ac6",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_018/CASTING_FACE_CROP(1).png",
+    "path": "CHARACTERS/MODEL_018/CASTING_FACE_CROP(1).png",
+    "bytes": 149333,
+    "sha256": "1eb62e42a8626fd2ff094a814a04ffa955d043f49124888c3dd63dc29cc37742",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_018/CASTING_FACE_CROP.png",
+    "path": "CHARACTERS/MODEL_018/CASTING_FACE_CROP.png",
+    "bytes": 149333,
+    "sha256": "1eb62e42a8626fd2ff094a814a04ffa955d043f49124888c3dd63dc29cc37742",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_018/CHARACTER_PROFILE(1).json",
+    "path": "CHARACTERS/MODEL_018/CHARACTER_PROFILE(1).json",
+    "bytes": 2469,
+    "sha256": "2ffa87954a280e26a924ecae56e40a0c964bb2001c01342e8bab7bd92d7d2e2d",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_018/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_018/CHARACTER_PROFILE.json",
+    "bytes": 2469,
+    "sha256": "2ffa87954a280e26a924ecae56e40a0c964bb2001c01342e8bab7bd92d7d2e2d",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_018/SHEET_GENERATION_PROMPT.txt",
+    "path": "CHARACTERS/MODEL_018/SHEET_GENERATION_PROMPT.txt",
+    "bytes": 725,
+    "sha256": "30149fd78f81477a7b2e5b1991e60ee03097491ba7aaf757bb5f9df6e9d5e24b",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_019/CASTING_FACE_CROP(1).png",
+    "path": "CHARACTERS/MODEL_019/CASTING_FACE_CROP(1).png",
+    "bytes": 148974,
+    "sha256": "234256eec1821a2687b93e04cc204d89734877dd2762140bf70c2e8397ede240",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_019/CASTING_FACE_CROP.png",
+    "path": "CHARACTERS/MODEL_019/CASTING_FACE_CROP.png",
+    "bytes": 148974,
+    "sha256": "234256eec1821a2687b93e04cc204d89734877dd2762140bf70c2e8397ede240",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_019/CHARACTER_PROFILE(1).json",
+    "path": "CHARACTERS/MODEL_019/CHARACTER_PROFILE(1).json",
+    "bytes": 2465,
+    "sha256": "18117a3f73d34011438be757a518d1bf704c802ae04345a2ba4928c07c1c471c",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_019/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_019/CHARACTER_PROFILE.json",
+    "bytes": 2465,
+    "sha256": "18117a3f73d34011438be757a518d1bf704c802ae04345a2ba4928c07c1c471c",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_019/SHEET_GENERATION_PROMPT.txt",
+    "path": "CHARACTERS/MODEL_019/SHEET_GENERATION_PROMPT.txt",
+    "bytes": 729,
+    "sha256": "2ce1a824f45e57039f7d688e5a21119e281d1c0afd4706c788117120688309a9",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_020/CASTING_FACE_CROP(1).png",
+    "path": "CHARACTERS/MODEL_020/CASTING_FACE_CROP(1).png",
+    "bytes": 140533,
+    "sha256": "adab66581ac5f3036adc6917a48f13caf2dbdcc4a8cae9ccc9f7d6dd46ca6d00",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_020/CASTING_FACE_CROP.png",
+    "path": "CHARACTERS/MODEL_020/CASTING_FACE_CROP.png",
+    "bytes": 140533,
+    "sha256": "adab66581ac5f3036adc6917a48f13caf2dbdcc4a8cae9ccc9f7d6dd46ca6d00",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_020/CHARACTER_PROFILE(1).json",
+    "path": "CHARACTERS/MODEL_020/CHARACTER_PROFILE(1).json",
+    "bytes": 2490,
+    "sha256": "710ed3a0b9e9dc21acc767005d24ff877be2c04fd51c3e56fbf30b3600eae499",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_020/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_020/CHARACTER_PROFILE.json",
+    "bytes": 2490,
+    "sha256": "710ed3a0b9e9dc21acc767005d24ff877be2c04fd51c3e56fbf30b3600eae499",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_020/SHEET_GENERATION_PROMPT.txt",
+    "path": "CHARACTERS/MODEL_020/SHEET_GENERATION_PROMPT.txt",
+    "bytes": 735,
+    "sha256": "72e55b3340f63a7fc446dc33eb4900801951c45d59791e50ae18cf4e96474fd8",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_021/CASTING_FACE_CROP(1).png",
+    "path": "CHARACTERS/MODEL_021/CASTING_FACE_CROP(1).png",
+    "bytes": 140768,
+    "sha256": "14e41e311e9d53cbc80af6fbb7c125cba71da6703ab1af211e038ddad34d319c",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_021/CASTING_FACE_CROP.png",
+    "path": "CHARACTERS/MODEL_021/CASTING_FACE_CROP.png",
+    "bytes": 140768,
+    "sha256": "14e41e311e9d53cbc80af6fbb7c125cba71da6703ab1af211e038ddad34d319c",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_021/CHARACTER_PROFILE(1).json",
+    "path": "CHARACTERS/MODEL_021/CHARACTER_PROFILE(1).json",
+    "bytes": 2507,
+    "sha256": "3518472711792434f39389009249ccdb9f3aa071a18add832ae13d04fbc6b16a",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_021/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_021/CHARACTER_PROFILE.json",
+    "bytes": 2507,
+    "sha256": "3518472711792434f39389009249ccdb9f3aa071a18add832ae13d04fbc6b16a",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_021/SHEET_GENERATION_PROMPT.txt",
+    "path": "CHARACTERS/MODEL_021/SHEET_GENERATION_PROMPT.txt",
+    "bytes": 748,
+    "sha256": "ac2fee7346013b06f4e0cc450fd1703cf53114b0fcb7dd45d8ea29b5edf4683a",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_022/CASTING_FACE_CROP(1).png",
+    "path": "CHARACTERS/MODEL_022/CASTING_FACE_CROP(1).png",
+    "bytes": 140825,
+    "sha256": "fae0daa3cbfb67f50923a39ad637d12b7ff0d9759a0b02038540be6fb5df8592",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_022/CASTING_FACE_CROP.png",
+    "path": "CHARACTERS/MODEL_022/CASTING_FACE_CROP.png",
+    "bytes": 140825,
+    "sha256": "fae0daa3cbfb67f50923a39ad637d12b7ff0d9759a0b02038540be6fb5df8592",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_022/CHARACTER_PROFILE(1).json",
+    "path": "CHARACTERS/MODEL_022/CHARACTER_PROFILE(1).json",
+    "bytes": 2519,
+    "sha256": "8031ff14da66d2e2a1551f29d4f63262829703d1c93108e5b16911a09da30c43",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_022/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_022/CHARACTER_PROFILE.json",
+    "bytes": 2519,
+    "sha256": "8031ff14da66d2e2a1551f29d4f63262829703d1c93108e5b16911a09da30c43",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_022/SHEET_GENERATION_PROMPT.txt",
+    "path": "CHARACTERS/MODEL_022/SHEET_GENERATION_PROMPT.txt",
+    "bytes": 749,
+    "sha256": "7cb816079c332042bf1872cf085fa5b76514e47c8459e00c75b3f235f6cf1a75",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_023/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_023/CHARACTER_PROFILE.json",
+    "bytes": 2600,
+    "sha256": "aa093461c25e23751073336180da3d03878c698b9ed84c9d0181b27081d438db",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_023/CONCEPT_FACE.png",
+    "path": "CHARACTERS/MODEL_023/CONCEPT_FACE.png",
+    "bytes": 22929,
+    "sha256": "749d7e63e7042008a8eb4a296559a62d9058434e19cef27947a3fddf5eee2dc0",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_024/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_024/CHARACTER_PROFILE.json",
+    "bytes": 2576,
+    "sha256": "13a9101c9ff83cb2b3327a3d902943c72ba0bedb37dc120146297fcd239bab1e",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_024/CONCEPT_FACE.png",
+    "path": "CHARACTERS/MODEL_024/CONCEPT_FACE.png",
+    "bytes": 24006,
+    "sha256": "de8924212849ec77c0a2350bf9dada198654c492bb1ab793385df4e92689007a",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_025/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_025/CHARACTER_PROFILE.json",
+    "bytes": 2577,
+    "sha256": "a7e814e97a1886db2b93aaab724d8612f9d8e7a3ace96acbfc7fe95e2dd7efa2",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_025/CONCEPT_FACE.png",
+    "path": "CHARACTERS/MODEL_025/CONCEPT_FACE.png",
+    "bytes": 20823,
+    "sha256": "d8ebad1dea8e042c38dbcfb01bf0664cec381ed487603f37e4c9018d7c37c01a",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_026/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_026/CHARACTER_PROFILE.json",
+    "bytes": 2595,
+    "sha256": "2aa85cc8fe6136e8947c5d0332369de06519fa894f467b9c334b3d5ae90589d6",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_026/CONCEPT_FACE.png",
+    "path": "CHARACTERS/MODEL_026/CONCEPT_FACE.png",
+    "bytes": 23173,
+    "sha256": "c81eb23ce233ffb1f15b6cef4d665a658034e880fb088a6ca2fda0378c766f01",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_027/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_027/CHARACTER_PROFILE.json",
+    "bytes": 2637,
+    "sha256": "2afe5a8530139afd09add29534d9f14b42dd2d97dd00284eda2d8493b6983f8e",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_027/CONCEPT_FACE.png",
+    "path": "CHARACTERS/MODEL_027/CONCEPT_FACE.png",
+    "bytes": 23261,
+    "sha256": "398030d583201539f18e2907b054b6bd93defb49fb5884d2570a6b614497732c",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_028/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_028/CHARACTER_PROFILE.json",
+    "bytes": 2601,
+    "sha256": "099a01ddb4df8a900229303cc0ac951cfa88ea0aecd0d520767dfb5cbf157856",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_028/CONCEPT_FACE.png",
+    "path": "CHARACTERS/MODEL_028/CONCEPT_FACE.png",
+    "bytes": 21027,
+    "sha256": "86b6b79137ec97109b1c09f3d033aa07ce3f4c306bfc9b422998bfd940811aa1",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_029/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_029/CHARACTER_PROFILE.json",
+    "bytes": 2615,
+    "sha256": "25a3a27703cc0afb9b00cfb40f0201eef438fb5494bd1e3d892246c8c53b8ca3",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_029/CONCEPT_FACE.png",
+    "path": "CHARACTERS/MODEL_029/CONCEPT_FACE.png",
+    "bytes": 23392,
+    "sha256": "1b956002fec13c8e598d3a9e91a5a3cb294e3ce3ca03df149d1d4415e17c7e89",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_030/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_030/CHARACTER_PROFILE.json",
+    "bytes": 2621,
+    "sha256": "c19843725ad364a05cf87e04c936cb3590f567a31283552c90c11d95f1d49166",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_030/CONCEPT_FACE.png",
+    "path": "CHARACTERS/MODEL_030/CONCEPT_FACE.png",
+    "bytes": 23482,
+    "sha256": "c5c3cb505fb7a08dac4b62e97f676f2e44650179ef948fb3a54067ea1f4ee6c4",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_031/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_031/CHARACTER_PROFILE.json",
+    "bytes": 2582,
+    "sha256": "ee1c9650102a4fceb1edaf2eb747a588e1ccd2fe0568753b0168bc46a3da3d39",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_031/CONCEPT_FACE.png",
+    "path": "CHARACTERS/MODEL_031/CONCEPT_FACE.png",
+    "bytes": 18074,
+    "sha256": "5c0707bf7c4bb218ae677eedf552f3cb554a58cea93808ebe18f33d6af056315",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_032/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_032/CHARACTER_PROFILE.json",
+    "bytes": 2610,
+    "sha256": "22a7a35ffcb538c799ca7441fd7d6aeef5b1830069ca2a122fc24586d5d65ff1",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_032/CONCEPT_FACE.png",
+    "path": "CHARACTERS/MODEL_032/CONCEPT_FACE.png",
+    "bytes": 18052,
+    "sha256": "be70075f3eb41d725ff361ffa05c87008964a844f4bf9a926d630e52f3ddc145",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_033/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_033/CHARACTER_PROFILE.json",
+    "bytes": 2607,
+    "sha256": "dee91a9d7c80cc17665711b0c59429bfd6e8d94d5fe539bacaf612347829053e",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_033/CONCEPT_FACE.png",
+    "path": "CHARACTERS/MODEL_033/CONCEPT_FACE.png",
+    "bytes": 16998,
+    "sha256": "21b2474100bcb92e4114fbf8fc62d0979fcc55f4fb4e68db95dd0b8088f128e3",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_034/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_034/CHARACTER_PROFILE.json",
+    "bytes": 2591,
+    "sha256": "3a664efaf1f8236a6c3c299fc6c60def49d215aae825aeffff83213609e867a6",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS2.zip",
+    "member": "MODEL_034/CONCEPT_FACE.png",
+    "path": "CHARACTERS/MODEL_034/CONCEPT_FACE.png",
+    "bytes": 19497,
+    "sha256": "23a7fda70af2bdcffefccf50903a64fb3a265eea968736ad526bef642fbd66d8",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_050/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_050/CHARACTER_PROFILE.json",
+    "bytes": 2602,
+    "sha256": "d6280d6a070b943d0fb6ec5f5084c16f00bbba564a11bcef74838489d8bc48ca",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_050/CONCEPT_FACE.png",
+    "path": "CHARACTERS/MODEL_050/CONCEPT_FACE.png",
+    "bytes": 15130,
+    "sha256": "86f231c4341116aaf2bcc264262501b8d55414a5d7cad836cb46910ee0de5548",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_051/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_051/CHARACTER_PROFILE.json",
+    "bytes": 1058,
+    "sha256": "3f6b6f1356d71d54d118618f32fcf5c0caaf32d565591fa216f8f4e1aacf74eb",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_051/CHARACTER_SHEET.png",
+    "path": "CHARACTERS/MODEL_051/CHARACTER_SHEET.png",
+    "bytes": 2110545,
+    "sha256": "703eeb40ee1ef113707eb8620ee0077d955887c69b603d485faa0e71da48c4cd",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_051/SOURCE_REFERENCE.jpeg",
+    "path": "CHARACTERS/MODEL_051/SOURCE_REFERENCE.jpeg",
+    "bytes": 584057,
+    "sha256": "7cdc4a19a787b580356e5586d88efb7ddafb013c14ca3945d9a9784be546b48e",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_052/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_052/CHARACTER_PROFILE.json",
+    "bytes": 1044,
+    "sha256": "68df2b3daea3dbb3dd84e22f7348aa11936b492e48ecddc235be05f992247649",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_052/CHARACTER_SHEET.png",
+    "path": "CHARACTERS/MODEL_052/CHARACTER_SHEET.png",
+    "bytes": 2035010,
+    "sha256": "03812848b1332e32b060c2b1f3bbd6abfe97e3af162591377800b9a84157a76a",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_052/SOURCE_REFERENCE.jpeg",
+    "path": "CHARACTERS/MODEL_052/SOURCE_REFERENCE.jpeg",
+    "bytes": 516358,
+    "sha256": "1e8f765867461322a4eb357c49e280467ed22eb6f2a41d88da80e3f84f2393f4",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_053/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_053/CHARACTER_PROFILE.json",
+    "bytes": 1081,
+    "sha256": "432bcbcd1a6d19c103303706d2362342dbd935a4343729f8deab4b41718094f2",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_053/CHARACTER_SHEET.png",
+    "path": "CHARACTERS/MODEL_053/CHARACTER_SHEET.png",
+    "bytes": 2134435,
+    "sha256": "64efa2e6728e8bd9380f9234709c16b15b03328b8193b652ab55da03bc5a9dbb",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_053/SOURCE_REFERENCE.jpeg",
+    "path": "CHARACTERS/MODEL_053/SOURCE_REFERENCE.jpeg",
+    "bytes": 684733,
+    "sha256": "3193a8e6a621bf20b66d32ab3bf87a3bfebff0a788a08181a88d68e6f13f3fa0",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_054/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_054/CHARACTER_PROFILE.json",
+    "bytes": 1059,
+    "sha256": "4f451172bbefe30b1859854398ab69e5a3a7482b3b6747bb9aea83650a71c9e9",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_054/CHARACTER_SHEET.png",
+    "path": "CHARACTERS/MODEL_054/CHARACTER_SHEET.png",
+    "bytes": 2280081,
+    "sha256": "632967392fa579d2ec012f4eda7a451df6d328e88fe114a6469c2af4909676d3",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_054/SOURCE_REFERENCE.jpeg",
+    "path": "CHARACTERS/MODEL_054/SOURCE_REFERENCE.jpeg",
+    "bytes": 528604,
+    "sha256": "2533b744502ead0bb7718bb9f0649f3cbbc799757cc4b8ad52572122617f0d3c",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_036/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_036/CHARACTER_PROFILE.json",
+    "bytes": 2614,
+    "sha256": "d8b1c904efc4e8fa8c308b22de92024532c1f9fbf98bac6ff97418d67d51e68c",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_036/CONCEPT_FACE.png",
+    "path": "CHARACTERS/MODEL_036/CONCEPT_FACE.png",
+    "bytes": 18347,
+    "sha256": "928657bb4129cbc5babf7563862c7f8598956577d927da9ce7fc011204a57747",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_037/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_037/CHARACTER_PROFILE.json",
+    "bytes": 2563,
+    "sha256": "d9e926246ec84e5b6d001555ed82ed226156a1f9caf4d19dcd1cfae663145524",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_037/CONCEPT_FACE.png",
+    "path": "CHARACTERS/MODEL_037/CONCEPT_FACE.png",
+    "bytes": 16684,
+    "sha256": "1f7e28b1de2dc10a8e03446b7eff09d3521296d6b76a76580c5f6a55c0408f88",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_038/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_038/CHARACTER_PROFILE.json",
+    "bytes": 2610,
+    "sha256": "563072215b42bed8c820e0753ac5f27e6c219c9a160b43e6cc2252e10ea8a27c",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_038/CONCEPT_FACE.png",
+    "path": "CHARACTERS/MODEL_038/CONCEPT_FACE.png",
+    "bytes": 20328,
+    "sha256": "a991742643f678bf8fc0c91c0dd6e4ab5b029272e576ddef035082a707b78eaf",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_039/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_039/CHARACTER_PROFILE.json",
+    "bytes": 2608,
+    "sha256": "93768f5f13948152d18a391c39690bc6d602c846f6d6d4164583d54fe0288d8b",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_039/CONCEPT_FACE.png",
+    "path": "CHARACTERS/MODEL_039/CONCEPT_FACE.png",
+    "bytes": 19745,
+    "sha256": "4682b30944fb5bcfc3a82ef6e8434772dee6f068f0535c545895068a6f701bcf",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_040/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_040/CHARACTER_PROFILE.json",
+    "bytes": 2622,
+    "sha256": "3702de4193d82a20ed5382156d1b93c9d56758212b0a21d45b77aa53257523df",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_040/CONCEPT_FACE.png",
+    "path": "CHARACTERS/MODEL_040/CONCEPT_FACE.png",
+    "bytes": 18290,
+    "sha256": "5da9e3702437d397da6fa0ba5b596b2f1fe2bcfef9a90abdcdf66724351c3eb5",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_041/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_041/CHARACTER_PROFILE.json",
+    "bytes": 2599,
+    "sha256": "40a02e1f045a7f13c14c150dd276c7d6693318f109eedd41495aed14bc80e006",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_041/CONCEPT_FACE.png",
+    "path": "CHARACTERS/MODEL_041/CONCEPT_FACE.png",
+    "bytes": 20446,
+    "sha256": "13f9fc653cd4da7adfaad1f7b849646b271bed85d12b540f3d3ee5f7c9b9bc7c",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_042/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_042/CHARACTER_PROFILE.json",
+    "bytes": 2569,
+    "sha256": "d23bf4ec16f59475395d8f9acacd7a290ab7db99c955bd11ab0590488e4ee1df",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_042/CONCEPT_FACE.png",
+    "path": "CHARACTERS/MODEL_042/CONCEPT_FACE.png",
+    "bytes": 18588,
+    "sha256": "968c8904bf051f93f761bf9caa95f4394fbe1bcbac39f43a267d78db73d1a05f",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_043/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_043/CHARACTER_PROFILE.json",
+    "bytes": 2579,
+    "sha256": "bb1ebe233f0e0e81115d63ea3221562772e7722ec8a2e96bf9aca2483d34bf55",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_043/CONCEPT_FACE.png",
+    "path": "CHARACTERS/MODEL_043/CONCEPT_FACE.png",
+    "bytes": 19430,
+    "sha256": "653ef6eced1531ab7816c6f735bcc89a4cd7c6b62b78f1d31a08706d0aa7f809",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_044/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_044/CHARACTER_PROFILE.json",
+    "bytes": 2599,
+    "sha256": "bf6b4e77f3635b19aa9ada7da53cc80c1c6f2b6ce7b133c4dfd8b0d5a4d2d5c3",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_044/CONCEPT_FACE.png",
+    "path": "CHARACTERS/MODEL_044/CONCEPT_FACE.png",
+    "bytes": 17574,
+    "sha256": "3a9105548f14ea3344366da557fc8a44bca1b0e38052a56cae04f849d48fe30a",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_045/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_045/CHARACTER_PROFILE.json",
+    "bytes": 2616,
+    "sha256": "9788cb7a98a063b73901d83285cd7b1bd2b45f913517e51698f71e4f94cd0a0f",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_045/CONCEPT_FACE.png",
+    "path": "CHARACTERS/MODEL_045/CONCEPT_FACE.png",
+    "bytes": 18640,
+    "sha256": "27130b2df0c6d8775bdcd82a0d81d4671fdca3741f548b1defd27f30201b2e5a",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_046/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_046/CHARACTER_PROFILE.json",
+    "bytes": 2585,
+    "sha256": "a81e8f0fac7b5af57728545319e30606d8f1d1e067b33fa396613cc1ce044689",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_046/CONCEPT_FACE.png",
+    "path": "CHARACTERS/MODEL_046/CONCEPT_FACE.png",
+    "bytes": 18122,
+    "sha256": "fb87d11cb0e4f22aa2658a2f62e80686433c1eed1c456835e7267b8a82d90df4",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_047/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_047/CHARACTER_PROFILE.json",
+    "bytes": 2589,
+    "sha256": "d4a6e824e8e0ab886e899d91649e31e9baa8b72d05443aa2189506ba9d8741be",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_047/CONCEPT_FACE.png",
+    "path": "CHARACTERS/MODEL_047/CONCEPT_FACE.png",
+    "bytes": 17123,
+    "sha256": "b79af62319fb2a317ee8a49f4c3f778da4368d1a1df9fe027bf7d4ea9a0040f8",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_048/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_048/CHARACTER_PROFILE.json",
+    "bytes": 2581,
+    "sha256": "745c9a73a2e3f676df797785f63f8df5f61d18910cccc3d209ede0c1ec6089ea",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_048/CONCEPT_FACE.png",
+    "path": "CHARACTERS/MODEL_048/CONCEPT_FACE.png",
+    "bytes": 18269,
+    "sha256": "ec6be086119d18a400aba5c2ee61cef7f68beb9143767d7339a055a996c212aa",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_049/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_049/CHARACTER_PROFILE.json",
+    "bytes": 2608,
+    "sha256": "27860f6ff91b79e8592fe561601851dfdedf308eebf83a7c1668235abea58443",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS3.zip",
+    "member": "MODEL_049/CONCEPT_FACE.png",
+    "path": "CHARACTERS/MODEL_049/CONCEPT_FACE.png",
+    "bytes": 16789,
+    "sha256": "b17958b0aa64e4225f77b3b05db3dbb4fd07bbf3b6538eedded3c00275b94123",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS4.zip",
+    "member": "CHARACTER_REGISTRY_V2_1.json",
+    "path": "CHARACTERS/CHARACTER_REGISTRY_V2_1.json",
+    "bytes": 9451,
+    "sha256": "46c7d5492cb451dadeb722d58f552cff74566c22ac98123db12359e3e075599f",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS4.zip",
+    "member": "CHARACTER_REGISTRY_V3_0.json",
+    "path": "CHARACTERS/CHARACTER_REGISTRY_V3_0.json",
+    "bytes": 31993,
+    "sha256": "125d0e37197b68fe58f87f10da7602d0eb286f8c99360746f7c01c5c83cfccb5",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS4.zip",
+    "member": "DRIVE_CASTING_UPLOAD_RECEIPT.json",
+    "path": "CHARACTERS/DRIVE_CASTING_UPLOAD_RECEIPT.json",
+    "bytes": 6090,
+    "sha256": "c6d8addc4fb240528cac1e3c66602a036d496b704f4cdd469b05336483c78fa8",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS4.zip",
+    "member": "DUO_GROUP_PRESETS.json",
+    "path": "CHARACTERS/DUO_GROUP_PRESETS.json",
+    "bytes": 1623,
+    "sha256": "71591a528c03bb4c24991aa5d01d2eff459d09eb32b32bf121baa5ffaa7f987b",
+    "status": "identical"
+  },
+  {
+    "archive": "CHARACTERS4.zip",
+    "member": "EXPERIMENT_BACKLOG.json",
+    "path": "CHARACTERS/EXPERIMENT_BACKLOG.json",
+    "bytes": 4283,
+    "sha256": "2e2fc9e339ddce2b2b6adb7fbbe51938e2e49148f702c0f4c0c7dcfdc8335b69",
+    "status": "identical"
+  },
+  {
+    "archive": "CHARACTERS4.zip",
+    "member": "EXPERIMENT_BACKLOG_V2_1.json",
+    "path": "CHARACTERS/EXPERIMENT_BACKLOG_V2_1.json",
+    "bytes": 3367,
+    "sha256": "f52f40aff33f44d77dbe912f7d07042949d1a711a0efde7d0c7fdba1386f3662",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS4.zip",
+    "member": "LEGACY_CHARACTER_AUDIT.json",
+    "path": "CHARACTERS/LEGACY_CHARACTER_AUDIT.json",
+    "bytes": 3290,
+    "sha256": "c3cad3e75b40192edb0ed0dd951d9290fa9671a326c1d48ae121fd99ae832f6b",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS4.zip",
+    "member": "MANIFEST.json",
+    "path": "CHARACTERS/MANIFEST.json",
+    "bytes": 19377,
+    "sha256": "b0cc4e865e72aefa9dbd3c17a99c363aeb87095e876b5b3ffb7a283132c25146",
+    "status": "identical"
+  },
+  {
+    "archive": "CHARACTERS4.zip",
+    "member": "MANIFEST_V2_0.json",
+    "path": "CHARACTERS/MANIFEST_V2_0.json",
+    "bytes": 2146,
+    "sha256": "b3d5b28890bf27d218c86b42147a552945c8eb93ff654e3061100050434a9738",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS4.zip",
+    "member": "MANIFEST_V2_1.json",
+    "path": "CHARACTERS/MANIFEST_V2_1.json",
+    "bytes": 4561,
+    "sha256": "24efab408767f80930075ce042530e4eeea3156cce55431952bfe77a7d4e1e74",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS4.zip",
+    "member": "MANIFEST_V3_0.json",
+    "path": "CHARACTERS/MANIFEST_V3_0.json",
+    "bytes": 17594,
+    "sha256": "b85e52b01e2d7b37e1303f7dbc606430d0565b5f13457570ad61a52b8c18b46d",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS4.zip",
+    "member": "MASTER_CHARACTER.txt",
+    "path": "CHARACTERS/MASTER_CHARACTER.txt",
+    "bytes": 4950,
+    "sha256": "a09e252212b71242d54303cec884f4c4a2e8672b091fd7a06cc2498b0ff72e60",
+    "status": "identical"
+  },
+  {
+    "archive": "CHARACTERS4.zip",
+    "member": "MASTER_CHARACTER_V2_1.txt",
+    "path": "CHARACTERS/MASTER_CHARACTER_V2_1.txt",
+    "bytes": 3278,
+    "sha256": "a93bb9c4b1e2d1631154e52b64b2b482d71bd99e5514c817ec26f832cfbf7d75",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS4.zip",
+    "member": "MASTER_CHARACTER_V3_0.txt",
+    "path": "CHARACTERS/MASTER_CHARACTER_V3_0.txt",
+    "bytes": 3808,
+    "sha256": "499e82d609eda39ae1ae59a335deb7c8075815b9fa3140102e4fc003784fe12f",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS4.zip",
+    "member": "NONVERBAL_COMMUNICATION.json",
+    "path": "CHARACTERS/NONVERBAL_COMMUNICATION.json",
+    "bytes": 12367,
+    "sha256": "9b58281ffd6f351f7d80bc837bd3f69a3472099eb9ece5b9ce5c545f44d423e6",
+    "status": "identical"
+  },
+  {
+    "archive": "CHARACTERS4.zip",
+    "member": "PRODUCT_CHARACTER_MATCHER.json",
+    "path": "CHARACTERS/PRODUCT_CHARACTER_MATCHER.json",
+    "bytes": 2361,
+    "sha256": "9e3cc104f721e65b96908327fb674ed2871cd68493add348bb611cf91ba68edc",
+    "status": "identical"
+  },
+  {
+    "archive": "CHARACTERS4.zip",
+    "member": "README.md",
+    "path": "CHARACTERS/README.md",
+    "bytes": 425,
+    "sha256": "63f4e535d16620be223aedf6c75ff7479dd3d0de4e29d8b53f8466e31eb59e50",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS4.zip",
+    "member": "ACCESSORY_INTELLIGENCE.json",
+    "path": "CHARACTERS/ACCESSORY_INTELLIGENCE.json",
+    "bytes": 1902,
+    "sha256": "ee5646f5d6a30ba42071ac9317af5bbe07ed9d578bd2c8cb23413e2d082a57c2",
+    "status": "identical"
+  },
+  {
+    "archive": "CHARACTERS4.zip",
+    "member": "CASTING_AND_TEST_PROTOCOL.json",
+    "path": "CHARACTERS/CASTING_AND_TEST_PROTOCOL.json",
+    "bytes": 3077,
+    "sha256": "ca8a48dd29295bd61c8979a3d3c867fe4074b72f17824ec2d780bc7caf958277",
+    "status": "identical"
+  },
+  {
+    "archive": "CHARACTERS4.zip",
+    "member": "CASTING_BOARD_B001.png",
+    "path": "CHARACTERS/CASTING_BOARD_B001.png",
+    "bytes": 1844230,
+    "sha256": "f46e0fbeccb9e3ed7b6f4252724a7c0a7d621bacdd55a0e1521c284e003e68b7",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS4.zip",
+    "member": "CASTING_BOARD_B002.png",
+    "path": "CHARACTERS/CASTING_BOARD_B002.png",
+    "bytes": 1936558,
+    "sha256": "fcc09c329e8e8b37d99d15f8e6367a5758547d7e0c70908db57cb9debcba0db2",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS4.zip",
+    "member": "CASTING_POOL_013_050.jpg",
+    "path": "CHARACTERS/CASTING_POOL_013_050.jpg",
+    "bytes": 273803,
+    "sha256": "8015ef1bd6ca925f4d2235bbcf75f4f866c91e409dd55b0a3956e6f639b618a4",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS4.zip",
+    "member": "CHARACTER_MOTION_BRIDGE_B014.json",
+    "path": "CHARACTERS/CHARACTER_MOTION_BRIDGE_B014.json",
+    "bytes": 5707,
+    "sha256": "55c13ff04ad568e2ca375345f574601dbf9e5144d0cebfaf0042c778ba4be0e5",
+    "status": "identical"
+  },
+  {
+    "archive": "CHARACTERS4.zip",
+    "member": "CHARACTER_REGISTRY.json",
+    "path": "CHARACTERS/CHARACTER_REGISTRY.json",
+    "bytes": 34936,
+    "sha256": "fafdfaf42ec409a0f7cc12333da91424cbee90f26d2d00a3de7e022421b780bb",
+    "status": "identical"
+  },
+  {
+    "archive": "CHARACTERS4.zip",
+    "member": "CHARACTER_REGISTRY_V2_0.json",
+    "path": "CHARACTERS/CHARACTER_REGISTRY_V2_0.json",
+    "bytes": 5582,
+    "sha256": "8af4f35ca9b51e7714f29d4dc1cffe11e550c68365d2a9f22b948780607f75d0",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS5.zip",
+    "member": "MODEL_009/CASTING_CARD.png",
+    "path": "CHARACTERS/MODEL_009/CASTING_CARD.png",
+    "bytes": 272510,
+    "sha256": "a5cdc58ed3304fb087b3d3ea1640c8477ac5742e167f51614d0e43f0410a20c1",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS5.zip",
+    "member": "MODEL_009/CASTING_FACE_CROP.png",
+    "path": "CHARACTERS/MODEL_009/CASTING_FACE_CROP.png",
+    "bytes": 106068,
+    "sha256": "2b50b35862ac8c1aa084a4a58f7e21a86c0656e04c7b9848ac4ad7af250082ae",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS5.zip",
+    "member": "MODEL_009/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_009/CHARACTER_PROFILE.json",
+    "bytes": 3760,
+    "sha256": "44c8f98f9bd3635a09b11cc5f25f627c78c5393b736e280a7de1b300bb135086",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS5.zip",
+    "member": "MODEL_009/SHEET_GENERATION_PROMPT.txt",
+    "path": "CHARACTERS/MODEL_009/SHEET_GENERATION_PROMPT.txt",
+    "bytes": 663,
+    "sha256": "3d2c02e680e68ee0c3272eda9a8675bef56bf7cd887bb1d14e9b39388fe533a5",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS5.zip",
+    "member": "MODEL_010/CASTING_CARD.png",
+    "path": "CHARACTERS/MODEL_010/CASTING_CARD.png",
+    "bytes": 274062,
+    "sha256": "195efbbebcdf41e05f38ab38dfeb3dc3e26772332c5f9305f7dd7860affb03d0",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS5.zip",
+    "member": "MODEL_010/CASTING_FACE_CROP.png",
+    "path": "CHARACTERS/MODEL_010/CASTING_FACE_CROP.png",
+    "bytes": 108800,
+    "sha256": "6f5214cef7aeed892ef56d7f2e060ade76f9d5491cb6cdb048cb5a823a299843",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS5.zip",
+    "member": "MODEL_010/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_010/CHARACTER_PROFILE.json",
+    "bytes": 2639,
+    "sha256": "b94b51960bb061134cb3f2bd77350b52253e43e940e8856f6e6a868bcb27d4de",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS5.zip",
+    "member": "MODEL_010/SHEET_GENERATION_PROMPT.txt",
+    "path": "CHARACTERS/MODEL_010/SHEET_GENERATION_PROMPT.txt",
+    "bytes": 729,
+    "sha256": "642f0aa98770000c4d99b005233f631d699df365be498c9db64e889f4f81a084",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS5.zip",
+    "member": "MODEL_011/CASTING_CARD.png",
+    "path": "CHARACTERS/MODEL_011/CASTING_CARD.png",
+    "bytes": 273387,
+    "sha256": "738e7848f649cb3b504c1d94c30d32160f8a67af3678278df6fa5d5c851a6ee3",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS5.zip",
+    "member": "MODEL_011/CASTING_FACE_CROP.png",
+    "path": "CHARACTERS/MODEL_011/CASTING_FACE_CROP.png",
+    "bytes": 107645,
+    "sha256": "b7e7c89496dfbe71adcf0ada1f8e13344af5a51615649bbc46bc8a92a8c938ac",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS5.zip",
+    "member": "MODEL_011/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_011/CHARACTER_PROFILE.json",
+    "bytes": 2626,
+    "sha256": "84af102e54aa9ae1ba8221f935a599bf9dedd711e0c3171b6fa7df6bed69ed31",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS5.zip",
+    "member": "MODEL_011/SHEET_GENERATION_PROMPT.txt",
+    "path": "CHARACTERS/MODEL_011/SHEET_GENERATION_PROMPT.txt",
+    "bytes": 735,
+    "sha256": "048fa1494e2b9f72040a14252eed2fa109dfe706919dcf4bdebc351beb1ca43a",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS5.zip",
+    "member": "MODEL_012/CASTING_CARD.png",
+    "path": "CHARACTERS/MODEL_012/CASTING_CARD.png",
+    "bytes": 258868,
+    "sha256": "2537c6c69564262e5539dd013733591e99906aa1ba6deced95d17d7e3791a713",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS5.zip",
+    "member": "MODEL_012/CASTING_FACE_CROP.png",
+    "path": "CHARACTERS/MODEL_012/CASTING_FACE_CROP.png",
+    "bytes": 101342,
+    "sha256": "ea26c59c4253ad277b2d0fe8c7ba24cdb9808ca0896da7ade7a92fd0cd85a110",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS5.zip",
+    "member": "MODEL_012/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_012/CHARACTER_PROFILE.json",
+    "bytes": 2656,
+    "sha256": "c2beb07cd4e7d11211e95379b3bafb3d503e491c806792ba3af3dc2ade685c70",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS5.zip",
+    "member": "MODEL_012/SHEET_GENERATION_PROMPT.txt",
+    "path": "CHARACTERS/MODEL_012/SHEET_GENERATION_PROMPT.txt",
+    "bytes": 734,
+    "sha256": "0b5e7259c9e6f3c42290c192ae133c5f60a1e473b720b145a506ef3a32f0b0c4",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS5.zip",
+    "member": "MODEL_013/CASTING_FACE_CROP.png",
+    "path": "CHARACTERS/MODEL_013/CASTING_FACE_CROP.png",
+    "bytes": 148508,
+    "sha256": "84e8700654cdab9e570d085a38937d91b8f165e6ecfe664999bf3a85ec4997dc",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS5.zip",
+    "member": "MODEL_013/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_013/CHARACTER_PROFILE.json",
+    "bytes": 2506,
+    "sha256": "364a72c564b2545c116a1e26e66335922d5aed7cfc6855d5349665804a06aa90",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS5.zip",
+    "member": "MODEL_014/CASTING_FACE_CROP.png",
+    "path": "CHARACTERS/MODEL_014/CASTING_FACE_CROP.png",
+    "bytes": 152643,
+    "sha256": "9dd35f185b5ec146e67fb02cfa02907240dcb1eb3954c6c6345c9fcf370d982c",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS5.zip",
+    "member": "MODEL_014/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_014/CHARACTER_PROFILE.json",
+    "bytes": 2502,
+    "sha256": "9609bc97d8ea1578ab5c69db0a306d8a42f7b3ca8f657010c8fd3af8f0889da8",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS5.zip",
+    "member": "MODEL_015/CASTING_FACE_CROP.png",
+    "path": "CHARACTERS/MODEL_015/CASTING_FACE_CROP.png",
+    "bytes": 140687,
+    "sha256": "9bb2478c84dcd0092b65a3fff4530167088aba965421261100204132ece2c0e7",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS5.zip",
+    "member": "MODEL_015/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_015/CHARACTER_PROFILE.json",
+    "bytes": 2499,
+    "sha256": "8838ecc226a5a40c59763c4c49bf8f852a7985e617fe3032889f0af953cd3742",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS5.zip",
+    "member": "MODEL_016/CASTING_FACE_CROP.png",
+    "path": "CHARACTERS/MODEL_016/CASTING_FACE_CROP.png",
+    "bytes": 136436,
+    "sha256": "6cdb9ef207814279883b995e6013e3a9178bfd82b25662be5aba9b7685250b74",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS5.zip",
+    "member": "MODEL_016/CHARACTER_PROFILE(1).json",
+    "path": "CHARACTERS/MODEL_016/CHARACTER_PROFILE(1).json",
+    "bytes": 2492,
+    "sha256": "545f11d341de1886c7a4d45d96043b61f11639ebd4a74836ab7ac03d8cc038aa",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS5.zip",
+    "member": "MODEL_016/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_016/CHARACTER_PROFILE.json",
+    "bytes": 2492,
+    "sha256": "545f11d341de1886c7a4d45d96043b61f11639ebd4a74836ab7ac03d8cc038aa",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS6.zip",
+    "member": "MODEL_008/CASTING_CARD.png",
+    "path": "CHARACTERS/MODEL_008/CASTING_CARD.png",
+    "bytes": 272623,
+    "sha256": "87618f7a26d58a7ccbfaebbf68f34aec60277600d660e2e032ebe59556c84499",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS6.zip",
+    "member": "MODEL_008/CASTING_FACE_CROP.png",
+    "path": "CHARACTERS/MODEL_008/CASTING_FACE_CROP.png",
+    "bytes": 107870,
+    "sha256": "fd793184e29a3252d832e43a7edc48651543b8b4f7437d39317dd7588e11e924",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS6.zip",
+    "member": "MODEL_008/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_008/CHARACTER_PROFILE.json",
+    "bytes": 4003,
+    "sha256": "65d866961b60d49ecd0405fe5171563aebf3dd11ff7b92fff70663df4ae122d0",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS6.zip",
+    "member": "MODEL_008/SHEET_GENERATION_PROMPT.txt",
+    "path": "CHARACTERS/MODEL_008/SHEET_GENERATION_PROMPT.txt",
+    "bytes": 728,
+    "sha256": "fc56a46378af78b4434aba2f0397b3e77ad5e5887b2897c9b341251556d950ce",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS6.zip",
+    "member": "MODEL_006/BODY_FRONT_REFERENCE.png",
+    "path": "CHARACTERS/MODEL_006/BODY_FRONT_REFERENCE.png",
+    "bytes": 161841,
+    "sha256": "7d69dae39d7eac0d1ef5c536f01c60b5b960d3a1a0952d7eb69ff5442406b3e3",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS6.zip",
+    "member": "MODEL_006/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_006/CHARACTER_PROFILE.json",
+    "bytes": 3868,
+    "sha256": "c9df7cc6bc5f7562c9a3c0c4363977c25a7c9db0ab438289e075d4db8ac01e3b",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS6.zip",
+    "member": "MODEL_006/CHARACTER_SHEET.png",
+    "path": "CHARACTERS/MODEL_006/CHARACTER_SHEET.png",
+    "bytes": 2030953,
+    "sha256": "de617bb5fb2003b478c5d218b066b71bcdec2f88967dca90a3116087985115ae",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS6.zip",
+    "member": "MODEL_006/FACE_NEUTRAL_REFERENCE.png",
+    "path": "CHARACTERS/MODEL_006/FACE_NEUTRAL_REFERENCE.png",
+    "bytes": 86724,
+    "sha256": "3669e0b87b56f563ae0e52a5fb76fd23e960df2e0524d2c8ad5bee0c7c06a248",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS6.zip",
+    "member": "MODEL_006/SHEET_GENERATION_PROMPT.txt",
+    "path": "CHARACTERS/MODEL_006/SHEET_GENERATION_PROMPT.txt",
+    "bytes": 677,
+    "sha256": "1b8a5aba195f9760b3ed126bbb1ec027c609756ba854651d77c673ec67245bd2",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS6.zip",
+    "member": "MODEL_007/CASTING_CARD.png",
+    "path": "CHARACTERS/MODEL_007/CASTING_CARD.png",
+    "bytes": 289938,
+    "sha256": "af19b27b28d3cfbf624e4e08c22e2d6c051638bd4b377e1be7713a6b45cb8e57",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS6.zip",
+    "member": "MODEL_007/CASTING_FACE_CROP.png",
+    "path": "CHARACTERS/MODEL_007/CASTING_FACE_CROP.png",
+    "bytes": 114400,
+    "sha256": "e47299712901575f37b4c56c1578cf088583f49d6465849579223dcda39a97b1",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS6.zip",
+    "member": "MODEL_007/CHARACTER_PROFILE.json",
+    "path": "CHARACTERS/MODEL_007/CHARACTER_PROFILE.json",
+    "bytes": 3956,
+    "sha256": "8a36bc6ba82133a76217c7e12b1e54046d4d082c50fa4fc6d6f7ade6a7b11370",
+    "status": "imported"
+  },
+  {
+    "archive": "CHARACTERS6.zip",
+    "member": "MODEL_007/SHEET_GENERATION_PROMPT.txt",
+    "path": "CHARACTERS/MODEL_007/SHEET_GENERATION_PROMPT.txt",
+    "bytes": 747,
+    "sha256": "4c9379d6810bcc22e9050a259dff51534a79aaefebbd8aa2688dd3c3fa422fe1",
+    "status": "imported"
+  },
+  {
+    "archive": "R002_FACE_FIRST_INSTANT_HOOK.zip",
+    "member": "R002_FACE_FIRST_INSTANT_HOOK/dance_proxy_comparison.json",
+    "path": "MOTION_ENGINE/R002_FACE_FIRST_INSTANT_HOOK/dance_proxy_comparison.json",
+    "bytes": 4144,
+    "sha256": "679ccd79843acc7046ab095714be7162752e10ab25ebaf5cb63cd302331b19fd",
+    "status": "imported"
+  },
+  {
+    "archive": "R002_FACE_FIRST_INSTANT_HOOK.zip",
+    "member": "R002_FACE_FIRST_INSTANT_HOOK/EVIDENCE_R002.zip",
+    "status": "nested_zip_retained_in_original"
+  },
+  {
+    "archive": "R002_FACE_FIRST_INSTANT_HOOK.zip",
+    "member": "R002_FACE_FIRST_INSTANT_HOOK/MANIFEST.json",
+    "path": "MOTION_ENGINE/R002_FACE_FIRST_INSTANT_HOOK/MANIFEST.json",
+    "bytes": 1371,
+    "sha256": "971905ce7842f92a39bf1285a82ddc54959f217a4f80f688018e8d603b683434",
+    "status": "imported"
+  },
+  {
+    "archive": "R002_FACE_FIRST_INSTANT_HOOK.zip",
+    "member": "R002_FACE_FIRST_INSTANT_HOOK/measurements.jsonl",
+    "path": "MOTION_ENGINE/R002_FACE_FIRST_INSTANT_HOOK/measurements.jsonl",
+    "bytes": 1366418,
+    "sha256": "be91ac5e2bb2951755c40ef5df45cd5739b1c3e7bf8b8190519bb9c0ef6524a3",
+    "status": "imported"
+  },
+  {
+    "archive": "R002_FACE_FIRST_INSTANT_HOOK.zip",
+    "member": "R002_FACE_FIRST_INSTANT_HOOK/old_PRODUCTION_TEST_REGISTRY.jsonl",
+    "path": "MOTION_ENGINE/R002_FACE_FIRST_INSTANT_HOOK/old_PRODUCTION_TEST_REGISTRY.jsonl",
+    "bytes": 31960,
+    "sha256": "577dfadb616e18ff402d5c66fad2232a6c704422c81d474a55393a8f0c06f4dd",
+    "status": "imported"
+  },
+  {
+    "archive": "R002_FACE_FIRST_INSTANT_HOOK.zip",
+    "member": "R002_FACE_FIRST_INSTANT_HOOK/old_TEST_PROMPTS_VI.md",
+    "path": "MOTION_ENGINE/R002_FACE_FIRST_INSTANT_HOOK/old_TEST_PROMPTS_VI.md",
+    "bytes": 9550,
+    "sha256": "ab9b3584491a99c514b9bc056087a8b73ddb10ee07b540b5db5a748506f8004d",
+    "status": "imported"
+  },
+  {
+    "archive": "R002_FACE_FIRST_INSTANT_HOOK.zip",
+    "member": "R002_FACE_FIRST_INSTANT_HOOK/old_TOOL_SPECIFIC_PROMPT_LIBRARY.jsonl",
+    "path": "MOTION_ENGINE/R002_FACE_FIRST_INSTANT_HOOK/old_TOOL_SPECIFIC_PROMPT_LIBRARY.jsonl",
+    "bytes": 62195,
+    "sha256": "51c5e552aa5b523b103f525e8f59bc07df2bccdfc9ff9f9d0ec8a9471b32e865",
+    "status": "imported"
+  },
+  {
+    "archive": "R002_FACE_FIRST_INSTANT_HOOK.zip",
+    "member": "R002_FACE_FIRST_INSTANT_HOOK/PERFORMANCE_COMPILER.txt",
+    "path": "MOTION_ENGINE/R002_FACE_FIRST_INSTANT_HOOK/PERFORMANCE_COMPILER.txt",
+    "bytes": 5148,
+    "sha256": "db6d2711ab648d52891613483fdab24f7a537974a11451c4c6a26b1959c03b28",
+    "status": "identical"
+  },
+  {
+    "archive": "R002_FACE_FIRST_INSTANT_HOOK.zip",
+    "member": "R002_FACE_FIRST_INSTANT_HOOK/PERFORMANCE_LIBRARY.json",
+    "path": "MOTION_ENGINE/R002_FACE_FIRST_INSTANT_HOOK/PERFORMANCE_LIBRARY.json",
+    "bytes": 24401,
+    "sha256": "f91ed5d2e31ff1caa6d561710bf57945f7c5beb5b582093df13e23123cde2bc4",
+    "status": "imported"
+  },
+  {
+    "archive": "R002_FACE_FIRST_INSTANT_HOOK.zip",
+    "member": "R002_FACE_FIRST_INSTANT_HOOK/README_EVIDENCE.txt",
+    "path": "MOTION_ENGINE/R002_FACE_FIRST_INSTANT_HOOK/README_EVIDENCE.txt",
+    "bytes": 1291,
+    "sha256": "210e3371de8949f57d20da5e2e4b86fee519bbd08e4a11c97ec111d1e5c5be42",
+    "status": "imported"
+  },
+  {
+    "archive": "R002_FACE_FIRST_INSTANT_HOOK.zip",
+    "member": "R002_FACE_FIRST_INSTANT_HOOK/RP_FACE_FIRST_R002A.json",
+    "path": "MOTION_ENGINE/R002_FACE_FIRST_INSTANT_HOOK/RP_FACE_FIRST_R002A.json",
+    "bytes": 12856,
+    "sha256": "3dfe6b8113c1b7f1a47d4b462ec0a36dee34d77fb574051bf394328fed20ecd3",
+    "status": "imported"
+  },
+  {
+    "archive": "R002_FACE_FIRST_INSTANT_HOOK.zip",
+    "member": "R002_FACE_FIRST_INSTANT_HOOK/scan_opening.py",
+    "path": "MOTION_ENGINE/R002_FACE_FIRST_INSTANT_HOOK/scan_opening.py",
+    "bytes": 3880,
+    "sha256": "a7a08e4fa328341ef3b7824a4f6f9042160b1bba91cfe2341d0b23c3b8526233",
+    "status": "imported"
+  },
+  {
+    "archive": "R002_FACE_FIRST_INSTANT_HOOK.zip",
+    "member": "R002_FACE_FIRST_INSTANT_HOOK/source_inventory.json",
+    "path": "MOTION_ENGINE/R002_FACE_FIRST_INSTANT_HOOK/source_inventory.json",
+    "bytes": 331576,
+    "sha256": "e0eda84e117322a563c20b0475595343da1fd9cda66cfaef3d4d47ca25971be3",
+    "status": "imported"
+  },
+  {
+    "archive": "R004_QUANTITATIVE_DNA.zip",
+    "member": "R004_QUANTITATIVE_DNA/AUDIT.json",
+    "path": "MOTION_ENGINE/R004_QUANTITATIVE_DNA/AUDIT.json",
+    "bytes": 489,
+    "sha256": "1e7bd52fd5d3fcaa5abfe61cfa4cae97f2cf5efb4b6fb35b87e8294d97d4615c",
+    "status": "imported"
+  },
+  {
+    "archive": "R004_QUANTITATIVE_DNA.zip",
+    "member": "R004_QUANTITATIVE_DNA/CHECKPOINT.json",
+    "path": "MOTION_ENGINE/R004_QUANTITATIVE_DNA/CHECKPOINT.json",
+    "bytes": 594,
+    "sha256": "97ad43926ffb35bb04e61ecec2bcf76c2fc6f51d144ddd8b01e620b772b49655",
+    "status": "imported"
+  },
+  {
+    "archive": "R004_QUANTITATIVE_DNA.zip",
+    "member": "R004_QUANTITATIVE_DNA/export_quantitative.py",
+    "path": "MOTION_ENGINE/R004_QUANTITATIVE_DNA/export_quantitative.py",
+    "bytes": 11780,
+    "sha256": "f3701925a963a355cfcfe5c608c8147bda3fc6c5558d81a928c886b6d3ad41d2",
+    "status": "imported"
+  },
+  {
+    "archive": "R004_QUANTITATIVE_DNA.zip",
+    "member": "R004_QUANTITATIVE_DNA/MANIFEST.json",
+    "path": "MOTION_ENGINE/R004_QUANTITATIVE_DNA/MANIFEST.json",
+    "bytes": 3702,
+    "sha256": "d46f0fcafdfb15597a78a92e7e02bf842ce0f456a70348a3d624e27e116faae5",
+    "status": "imported"
+  },
+  {
+    "archive": "R004_QUANTITATIVE_DNA.zip",
+    "member": "R004_QUANTITATIVE_DNA/QDNA_INDEX.txt",
+    "path": "MOTION_ENGINE/R004_QUANTITATIVE_DNA/QDNA_INDEX.txt",
+    "bytes": 63142,
+    "sha256": "6547ac8afa0dbae5fee7027520aafd2e9cb3127112de5aa3465d35a92e247095",
+    "status": "imported"
+  },
+  {
+    "archive": "R004_QUANTITATIVE_DNA.zip",
+    "member": "R004_QUANTITATIVE_DNA/QDNA_V001_V035.json",
+    "path": "MOTION_ENGINE/R004_QUANTITATIVE_DNA/QDNA_V001_V035.json",
+    "bytes": 1257214,
+    "sha256": "34953f05c4c01976da047a2906578a0e7ae37993f67d9f1bbbd83e7d109774a2",
+    "status": "imported"
+  },
+  {
+    "archive": "R004_QUANTITATIVE_DNA.zip",
+    "member": "R004_QUANTITATIVE_DNA/QDNA_V036_V070.json",
+    "path": "MOTION_ENGINE/R004_QUANTITATIVE_DNA/QDNA_V036_V070.json",
+    "bytes": 833789,
+    "sha256": "6c5df2ff399389490475caed0120170b264d61c385a2206d09e305f4a42fee97",
+    "status": "imported"
+  },
+  {
+    "archive": "R004_QUANTITATIVE_DNA.zip",
+    "member": "R004_QUANTITATIVE_DNA/QDNA_V071_V105.json",
+    "path": "MOTION_ENGINE/R004_QUANTITATIVE_DNA/QDNA_V071_V105.json",
+    "bytes": 864658,
+    "sha256": "b834e06c824279ed1fa19130cf14ed4c5028ebeb3dcb71f6da5799b51d32de80",
+    "status": "imported"
+  },
+  {
+    "archive": "R004_QUANTITATIVE_DNA.zip",
+    "member": "R004_QUANTITATIVE_DNA/QDNA_V106_V140.json",
+    "path": "MOTION_ENGINE/R004_QUANTITATIVE_DNA/QDNA_V106_V140.json",
+    "bytes": 1291432,
+    "sha256": "9fd220d6310e32bd7fd8f8d120d7cb62da79b047d12528cffa8284229d323623",
+    "status": "imported"
+  },
+  {
+    "archive": "R004_QUANTITATIVE_DNA.zip",
+    "member": "R004_QUANTITATIVE_DNA/QDNA_V141_V175.json",
+    "path": "MOTION_ENGINE/R004_QUANTITATIVE_DNA/QDNA_V141_V175.json",
+    "bytes": 1051630,
+    "sha256": "c8efbde956464011ec2e403a42228424fe00d64d73ba40bdb8106b04003a9275",
+    "status": "imported"
+  },
+  {
+    "archive": "R004_QUANTITATIVE_DNA.zip",
+    "member": "R004_QUANTITATIVE_DNA/QDNA_V176_V210.json",
+    "path": "MOTION_ENGINE/R004_QUANTITATIVE_DNA/QDNA_V176_V210.json",
+    "bytes": 672007,
+    "sha256": "063ea3196602de90c4e37480f795e82c45da1864eebe72ffbfb351a120ef81e0",
+    "status": "imported"
+  },
+  {
+    "archive": "R004_QUANTITATIVE_DNA.zip",
+    "member": "R004_QUANTITATIVE_DNA/QDNA_V211_V245.json",
+    "path": "MOTION_ENGINE/R004_QUANTITATIVE_DNA/QDNA_V211_V245.json",
+    "bytes": 717885,
+    "sha256": "9dfd8cf5396e442c9e74114922a729176db115450096299c765168025ddca6f6",
+    "status": "imported"
+  },
+  {
+    "archive": "R004_QUANTITATIVE_DNA.zip",
+    "member": "R004_QUANTITATIVE_DNA/QDNA_V246_V280.json",
+    "path": "MOTION_ENGINE/R004_QUANTITATIVE_DNA/QDNA_V246_V280.json",
+    "bytes": 723649,
+    "sha256": "188b832805506558e4db7819f72af34b825f80642b56b88a1e884a1d58a8df6c",
+    "status": "imported"
+  },
+  {
+    "archive": "R004_QUANTITATIVE_DNA.zip",
+    "member": "R004_QUANTITATIVE_DNA/QDNA_V281_V315.json",
+    "path": "MOTION_ENGINE/R004_QUANTITATIVE_DNA/QDNA_V281_V315.json",
+    "bytes": 729132,
+    "sha256": "ad24a90da7077130201dfa42eafe4a983c113e902033d3b37cb275c4df474bec",
+    "status": "imported"
+  },
+  {
+    "archive": "R004_QUANTITATIVE_DNA.zip",
+    "member": "R004_QUANTITATIVE_DNA/QDNA_V316_V345.json",
+    "path": "MOTION_ENGINE/R004_QUANTITATIVE_DNA/QDNA_V316_V345.json",
+    "bytes": 671553,
+    "sha256": "61daa8b02ce34e1326f09258e4131618988ae7dc62c3b0cbda88c725e3fee432",
+    "status": "imported"
+  },
+  {
+    "archive": "R004_QUANTITATIVE_DNA.zip",
+    "member": "R004_QUANTITATIVE_DNA/QUANTITATIVE_AUDIO_DNA.json",
+    "path": "MOTION_ENGINE/R004_QUANTITATIVE_DNA/QUANTITATIVE_AUDIO_DNA.json",
+    "bytes": 497757,
+    "sha256": "736d8e03ee7fe12b55bd3cb93f4c931699a322f91117503d4c6379de15c0822c",
+    "status": "imported"
+  },
+  {
+    "archive": "R004_QUANTITATIVE_DNA.zip",
+    "member": "R004_QUANTITATIVE_DNA/QUANTITATIVE_CAMERA_DNA.json",
+    "path": "MOTION_ENGINE/R004_QUANTITATIVE_DNA/QUANTITATIVE_CAMERA_DNA.json",
+    "bytes": 378833,
+    "sha256": "e2af28d5b4f5ed2fddb5aaed99634b824badce1c2c18aa20740b915c28abfc4a",
+    "status": "imported"
+  },
+  {
+    "archive": "R004_QUANTITATIVE_DNA.zip",
+    "member": "R004_QUANTITATIVE_DNA/QUANTITATIVE_COMPILER.txt",
+    "path": "MOTION_ENGINE/R004_QUANTITATIVE_DNA/QUANTITATIVE_COMPILER.txt",
+    "bytes": 5602,
+    "sha256": "d2881c1699ccfc75ba21012fef7619b731de68bb9fb947a2717eabc38f143a6f",
+    "status": "identical"
+  },
+  {
+    "archive": "R004_QUANTITATIVE_DNA.zip",
+    "member": "R004_QUANTITATIVE_DNA/QUANTITATIVE_EXPRESSION_DNA.json",
+    "path": "MOTION_ENGINE/R004_QUANTITATIVE_DNA/QUANTITATIVE_EXPRESSION_DNA.json",
+    "bytes": 524266,
+    "sha256": "3a9d0562ded895557dae68256ab73d318bcb7571b604e034819faa700ba5e8ee",
+    "status": "imported"
+  },
+  {
+    "archive": "R004_QUANTITATIVE_DNA.zip",
+    "member": "R004_QUANTITATIVE_DNA/QUANTITATIVE_MOTION_COMBINATIONS.json",
+    "path": "MOTION_ENGINE/R004_QUANTITATIVE_DNA/QUANTITATIVE_MOTION_COMBINATIONS.json",
+    "bytes": 124012,
+    "sha256": "c0c2919dc4e862f50fd4608054471d0757a7d21d39cb757ba61e91282c7779d0",
+    "status": "imported"
+  },
+  {
+    "archive": "R004_QUANTITATIVE_DNA.zip",
+    "member": "R004_QUANTITATIVE_DNA/QUANTITATIVE_MOTION_DNA.json",
+    "path": "MOTION_ENGINE/R004_QUANTITATIVE_DNA/QUANTITATIVE_MOTION_DNA.json",
+    "bytes": 8812823,
+    "sha256": "c8f9e9308cc74589e22cd6feea74c12c509e09e63464bab7e344b5e0b5bfbd64",
+    "status": "imported"
+  },
+  {
+    "archive": "R004_QUANTITATIVE_DNA.zip",
+    "member": "R004_QUANTITATIVE_DNA/QUANTITATIVE_REGISTRY.json",
+    "path": "MOTION_ENGINE/R004_QUANTITATIVE_DNA/QUANTITATIVE_REGISTRY.json",
+    "bytes": 206871,
+    "sha256": "76ffa1d19ab0021c5c000f0ea15df37f14200f4ea1f741724d6030cba5ebb474",
+    "status": "imported"
+  },
+  {
+    "archive": "R004_QUANTITATIVE_DNA.zip",
+    "member": "R004_QUANTITATIVE_DNA/query_qdna.py",
+    "path": "MOTION_ENGINE/R004_QUANTITATIVE_DNA/query_qdna.py",
+    "bytes": 999,
+    "sha256": "75d0c5c9facb383c7eae20dd01dad76ae574c7cca522d180860fb5f6d41ac6d1",
+    "status": "imported"
+  },
+  {
+    "archive": "R004_QUANTITATIVE_DNA.zip",
+    "member": "R004_QUANTITATIVE_DNA/README.txt",
+    "path": "MOTION_ENGINE/R004_QUANTITATIVE_DNA/README.txt",
+    "bytes": 896,
+    "sha256": "2ceb612c9303886310237f30b6bd7c7092fd89ab4a6dc6acd4f7f25aba921d11",
+    "status": "imported"
+  },
+  {
+    "archive": "R004_QUANTITATIVE_DNA.zip",
+    "member": "R004_QUANTITATIVE_DNA/RESEARCH_BACKLOG.json",
+    "path": "MOTION_ENGINE/R004_QUANTITATIVE_DNA/RESEARCH_BACKLOG.json",
+    "bytes": 1635,
+    "sha256": "d706a22c7d3bd19a0d5f7386c18b16f5ec974a685a967370854b5842db342b89",
+    "status": "imported"
+  },
+  {
+    "archive": "R004_QUANTITATIVE_DNA.zip",
+    "member": "R004_QUANTITATIVE_DNA/scan_quantitative.py",
+    "path": "MOTION_ENGINE/R004_QUANTITATIVE_DNA/scan_quantitative.py",
+    "bytes": 7412,
+    "sha256": "3cf02237b4062213af98d7a881d7ea458ad04528677df8050706464f29531de4",
+    "status": "imported"
+  },
+  {
+    "archive": "R004_QUANTITATIVE_DNA.zip",
+    "member": "R004_QUANTITATIVE_DNA/source_registry.json",
+    "path": "MOTION_ENGINE/R004_QUANTITATIVE_DNA/source_registry.json",
+    "bytes": 233562,
+    "sha256": "0dd8eac5efc3a99dbb1a8ad6bbd7c656d95d69d2388706800d62bfeb44e0683f",
+    "status": "imported"
+  },
+  {
+    "archive": "R004_QUANTITATIVE_DNA.zip",
+    "member": "R004_QUANTITATIVE_DNA/TOOL_CAPABILITY_REGISTRY.json",
+    "path": "MOTION_ENGINE/R004_QUANTITATIVE_DNA/TOOL_CAPABILITY_REGISTRY.json",
+    "bytes": 676,
+    "sha256": "c610bea5e71c08c76f0e21af648c71e40ce5484fc77e0c354c9fc992ff17b915",
+    "status": "imported"
+  },
+  {
+    "archive": "R004_QUANTITATIVE_DNA.zip",
+    "member": "R004_QUANTITATIVE_DNA/V321_QUANTITATIVE_PILOT.json",
+    "path": "MOTION_ENGINE/R004_QUANTITATIVE_DNA/V321_QUANTITATIVE_PILOT.json",
+    "bytes": 8960,
+    "sha256": "4170dc89c6c46b12768d47def6f386ec115425f5bf9a1318cb22c66cabfd2716",
+    "status": "imported"
+  },
+  {
+    "archive": "R005_COMMON_DNA.zip",
+    "member": "R005_COMMON_DNA/AUDIT.json",
+    "path": "MOTION_ENGINE/R005_COMMON_DNA/AUDIT.json",
+    "bytes": 477,
+    "sha256": "045cfe85921887919993cea50909bd60bd4a272c8343d1d4e6d1747bb8f99bdb",
+    "status": "imported"
+  },
+  {
+    "archive": "R005_COMMON_DNA.zip",
+    "member": "R005_COMMON_DNA/CHECKPOINT.json",
+    "path": "MOTION_ENGINE/R005_COMMON_DNA/CHECKPOINT.json",
+    "bytes": 443,
+    "sha256": "3157b05c8f9bc6a1246a1905f657da1844ee779043fdab2fca58e496b243f6ed",
+    "status": "imported"
+  },
+  {
+    "archive": "R005_COMMON_DNA.zip",
+    "member": "R005_COMMON_DNA/COMMON_COMPILER.txt",
+    "path": "MOTION_ENGINE/R005_COMMON_DNA/COMMON_COMPILER.txt",
+    "bytes": 3776,
+    "sha256": "b4ce609ebcca23af8cd6c86fccb542d2bd53d6f67ce2832d10297a83514bb4e8",
+    "status": "identical"
+  },
+  {
+    "archive": "R005_COMMON_DNA.zip",
+    "member": "R005_COMMON_DNA/COMMON_DNA.json",
+    "path": "MOTION_ENGINE/R005_COMMON_DNA/COMMON_DNA.json",
+    "bytes": 668882,
+    "sha256": "6a9732cedfb580c0de31ca7a17867823409699fdf2b1f0980d4f9ee6c5156ebd",
+    "status": "identical"
+  },
+  {
+    "archive": "R005_COMMON_DNA.zip",
+    "member": "R005_COMMON_DNA/COMMON_DNA_REGISTRY.json",
+    "path": "MOTION_ENGINE/R005_COMMON_DNA/COMMON_DNA_REGISTRY.json",
+    "bytes": 41693,
+    "sha256": "aac518e482912ba06345b45648a1b7e03ef1bec2e0a480466d7d85fdca9a9162",
+    "status": "identical"
+  },
+  {
+    "archive": "R005_COMMON_DNA.zip",
+    "member": "R005_COMMON_DNA/COMMON_EXPERIMENT_BACKLOG.json",
+    "path": "MOTION_ENGINE/R005_COMMON_DNA/COMMON_EXPERIMENT_BACKLOG.json",
+    "bytes": 2159,
+    "sha256": "f3437e6591c676a9e91bec686599279291fee8e1ce2205648e49c4cd028452df",
+    "status": "imported"
+  },
+  {
+    "archive": "R005_COMMON_DNA.zip",
+    "member": "R005_COMMON_DNA/COMMON_QUANTITATIVE_PROFILES.json",
+    "path": "MOTION_ENGINE/R005_COMMON_DNA/COMMON_QUANTITATIVE_PROFILES.json",
+    "bytes": 271291,
+    "sha256": "f42fb6e728c928649a7c901efc748a85ef1f0e811aaea3f0b6aaaed0d3c2637c",
+    "status": "imported"
+  },
+  {
+    "archive": "R005_COMMON_DNA.zip",
+    "member": "R005_COMMON_DNA/COMMON_SIMILARITY_FAMILIES.json",
+    "path": "MOTION_ENGINE/R005_COMMON_DNA/COMMON_SIMILARITY_FAMILIES.json",
+    "bytes": 22706,
+    "sha256": "422501e89c7f72f14da40166710bba6d6d7a4d609fee050ad94bfef4a08b5241",
+    "status": "imported"
+  },
+  {
+    "archive": "R005_COMMON_DNA.zip",
+    "member": "R005_COMMON_DNA/MANIFEST.json",
+    "path": "MOTION_ENGINE/R005_COMMON_DNA/MANIFEST.json",
+    "bytes": 1346,
+    "sha256": "dac216fc69137945b70bbde8d0ebf643493a2a0a8c64c6f329abd3231cba55da",
+    "status": "imported"
+  },
+  {
+    "archive": "R005_COMMON_DNA.zip",
+    "member": "R005_COMMON_DNA/R005_COMMON_PATTERN_RESEARCH.json",
+    "path": "MOTION_ENGINE/R005_COMMON_DNA/R005_COMMON_PATTERN_RESEARCH.json",
+    "bytes": 82762,
+    "sha256": "517a93aad1ae9047f35ad07f7739ac67b2c4d400328347e580c51160935f9d0b",
+    "status": "imported"
+  },
+  {
+    "archive": "V1.6.0_B014.zip",
+    "member": "CHARACTER_MOTION_BRIDGE_B014.json",
+    "path": "MOTION_ENGINE/V1.6.0_B014/CHARACTER_MOTION_BRIDGE_B014.json",
+    "bytes": 5707,
+    "sha256": "55c13ff04ad568e2ca375345f574601dbf9e5144d0cebfaf0042c778ba4be0e5",
+    "status": "imported"
+  },
+  {
+    "archive": "V1.6.0_B014.zip",
+    "member": "DISCOVERY.json",
+    "path": "MOTION_ENGINE/V1.6.0_B014/DISCOVERY.json",
+    "bytes": 616420,
+    "sha256": "6ac0cf2dfe44dda62f97752207175e85423377f36e29904a4f97f33174c84d37",
+    "status": "imported"
+  },
+  {
+    "archive": "V1.6.0_B014.zip",
+    "member": "DRIVE_UPLOAD_RECEIPT_V1_0.json",
+    "path": "MOTION_ENGINE/V1.6.0_B014/DRIVE_UPLOAD_RECEIPT_V1_0.json",
+    "bytes": 4098,
+    "sha256": "193d07257b200750e7fb2d9f10c5730840c9b2913809499b034bef345af4dd97",
+    "status": "imported"
+  },
+  {
+    "archive": "V1.6.0_B014.zip",
+    "member": "EXPRESSION_DNA.json",
+    "path": "MOTION_ENGINE/V1.6.0_B014/EXPRESSION_DNA.json",
+    "bytes": 654344,
+    "sha256": "b31f39f23693d35d42e4f775730fbd1100beb06016fbefcd3e8ec4a873a88d02",
+    "status": "imported"
+  },
+  {
+    "archive": "V1.6.0_B014.zip",
+    "member": "MANIFEST.json",
+    "path": "MOTION_ENGINE/V1.6.0_B014/MANIFEST.json",
+    "bytes": 4704,
+    "sha256": "c09fdbf04d44bf1b517c543f3b04a19fee45ce9e0345e32ef6d1a16982ca245c",
+    "status": "identical"
+  },
+  {
+    "archive": "V1.6.0_B014.zip",
+    "member": "MASTER_MOTION_FASHION.txt",
+    "path": "MOTION_ENGINE/V1.6.0_B014/MASTER_MOTION_FASHION.txt",
+    "bytes": 18227,
+    "sha256": "d0ebede3ceab837c29db0788fc5030a1717294503967d54ee21c3b240c33bc31",
+    "status": "identical"
+  },
+  {
+    "archive": "V1.6.0_B014.zip",
+    "member": "MOTION_COMBINATIONS.json",
+    "path": "MOTION_ENGINE/V1.6.0_B014/MOTION_COMBINATIONS.json",
+    "bytes": 1000586,
+    "sha256": "f4955f9df95ed56a952f82c75840bb5551e7781e2ee48226ef32f4f546744814",
+    "status": "imported"
+  },
+  {
+    "archive": "V1.6.0_B014.zip",
+    "member": "MOTION_DNA.json",
+    "path": "MOTION_ENGINE/V1.6.0_B014/MOTION_DNA.json",
+    "bytes": 3275396,
+    "sha256": "2e207a7db75ddf9d968c91c4fd4a7695f1c620e8b6eb1bda104a5c6c2f6e51d6",
+    "status": "imported"
+  },
+  {
+    "archive": "V1.6.0_B014.zip",
+    "member": "MOTION_FAILURES.json",
+    "path": "MOTION_ENGINE/V1.6.0_B014/MOTION_FAILURES.json",
+    "bytes": 56082,
+    "sha256": "a90995bde62d083121fc7d35e541779a95dbea5a174a6bd63a7efe45446775d5",
+    "status": "identical"
+  },
+  {
+    "archive": "V1.6.0_B014.zip",
+    "member": "query_motion.py",
+    "path": "MOTION_ENGINE/V1.6.0_B014/query_motion.py",
+    "bytes": 3198,
+    "sha256": "c670e309c7e843d701cae13961e3af079b324c2e7c499e535b8231ff5e29b93e",
+    "status": "imported"
+  },
+  {
+    "archive": "V1.6.0_B014.zip",
+    "member": "README.md",
+    "path": "MOTION_ENGINE/V1.6.0_B014/README.md",
+    "bytes": 139,
+    "sha256": "62eeedf99f7619fff9e8e1d97f1faa14ff3a80a1336010bb0d36da11e9ae9a61",
+    "status": "imported"
+  },
+  {
+    "archive": "V1.6.0_B014.zip",
+    "member": "REGISTRY.json",
+    "path": "MOTION_ENGINE/V1.6.0_B014/REGISTRY.json",
+    "bytes": 1310546,
+    "sha256": "2ca32b16d18632731a4452697ec573534181bd64bba3877152ea0f54c6d15895",
+    "status": "imported"
+  },
+  {
+    "archive": "V1.6.0_B014.zip",
+    "member": "RULE_PATCH_RP-MOTION-DNA-V1.0.txt",
+    "path": "MOTION_ENGINE/V1.6.0_B014/RULE_PATCH_RP-MOTION-DNA-V1.0.txt",
+    "bytes": 904,
+    "sha256": "44583118c7380a504d1584871bea2254541adb099d35d826c9deb70772303779",
+    "status": "imported"
+  },
+  {
+    "archive": "V1.6.0_B014.zip",
+    "member": "RULE_PATCH_RP-MOTION-DNA-V1.1.txt",
+    "path": "MOTION_ENGINE/V1.6.0_B014/RULE_PATCH_RP-MOTION-DNA-V1.1.txt",
+    "bytes": 386,
+    "sha256": "982d26d2a5bada9233a949736f153bd5e25f0a1d7b40e797223c10f81a723ecd",
+    "status": "imported"
+  },
+  {
+    "archive": "V1.6.0_B014.zip",
+    "member": "RULE_PATCH_RP-MOTION-DNA-V1.2.txt",
+    "path": "MOTION_ENGINE/V1.6.0_B014/RULE_PATCH_RP-MOTION-DNA-V1.2.txt",
+    "bytes": 316,
+    "sha256": "0829362484d98c7085e0097152f91111bc7e10a20b00adc62aaf3e1881b48a50",
+    "status": "imported"
+  },
+  {
+    "archive": "V1.6.0_B014.zip",
+    "member": "RULE_PATCH_RP-MOTION-DNA-V1.3.txt",
+    "path": "MOTION_ENGINE/V1.6.0_B014/RULE_PATCH_RP-MOTION-DNA-V1.3.txt",
+    "bytes": 350,
+    "sha256": "9e279160ed9835942c010ced151fbba3a82e118cf4d2cbdc51aa25a90a97173f",
+    "status": "imported"
+  },
+  {
+    "archive": "V1.6.0_B014.zip",
+    "member": "RULE_PATCH_RP-MOTION-DNA-V1.4.txt",
+    "path": "MOTION_ENGINE/V1.6.0_B014/RULE_PATCH_RP-MOTION-DNA-V1.4.txt",
+    "bytes": 334,
+    "sha256": "92a8ac2eb9d79a542e777b113244d8ff78fc69efb832f9423bfd6579fca9a573",
+    "status": "imported"
+  },
+  {
+    "archive": "V1.6.0_B014.zip",
+    "member": "RULE_PATCH_RP-MOTION-DNA-V1.5.txt",
+    "path": "MOTION_ENGINE/V1.6.0_B014/RULE_PATCH_RP-MOTION-DNA-V1.5.txt",
+    "bytes": 371,
+    "sha256": "2afe6ffb7cfe25b9333ba03f2871ca9935024ead50629730b21b48e060e96a6e",
+    "status": "imported"
+  },
+  {
+    "archive": "V1.6.0_B014.zip",
+    "member": "RULE_PATCH_RP-MOTION-DNA-V1.6.txt",
+    "path": "MOTION_ENGINE/V1.6.0_B014/RULE_PATCH_RP-MOTION-DNA-V1.6.txt",
+    "bytes": 435,
+    "sha256": "d6ea3fd055919002e7ab3ad1808e186cce8dfa53bee891028517c78a8c9eef0a",
+    "status": "imported"
+  },
+  {
+    "archive": "V1.6.0_B014.zip",
+    "member": "AUDIO_DNA.json",
+    "path": "MOTION_ENGINE/V1.6.0_B014/AUDIO_DNA.json",
+    "bytes": 1055108,
+    "sha256": "147a59943bf626f9156442eea7702bf804799021582218a5e780730e77ce0bcf",
+    "status": "imported"
+  },
+  {
+    "archive": "V1.6.0_B014.zip",
+    "member": "CAMERA_DNA.json",
+    "path": "MOTION_ENGINE/V1.6.0_B014/CAMERA_DNA.json",
+    "bytes": 363168,
+    "sha256": "b3c215df83fae6d65adbe70198480146471b51eecf12d96e0186d4449c8c61e2",
+    "status": "identical"
+  }
+]

@@ -1,0 +1,94 @@
+{
+  "id": "MODEL_006",
+  "name": "Mai An",
+  "age": "26–34",
+  "gender": "female",
+  "body": "curvy_balanced",
+  "look": "Tóc đen nâu lượn ngang vai, mặt oval mềm, mắt nâu, nụ cười ấm; hình thể đầy đặn hơn nhóm slim, không coi là plus-size.",
+  "style": "Tự tin, nữ tính, thân thiện",
+  "products": [
+    "bodycon",
+    "wrap_dress",
+    "top",
+    "bottom",
+    "office",
+    "party",
+    "set"
+  ],
+  "motion": [
+    "NV01",
+    "NV04",
+    "NV05",
+    "NV03"
+  ],
+  "energy": "medium_to_high",
+  "accessories": [
+    "stud earrings",
+    "single thin necklace",
+    "simple belt"
+  ],
+  "status": "SHEET_CREATED_VISUALLY_REVIEWED",
+  "design": "Adult fictional Vietnamese woman age design 30, balanced curvy figure, dark shoulder-length wavy hair, friendly oval face, warm eyes, cream plain tee, dark straight trousers, flat shoes. Preserve realistic waist/hips; no forced slimming.",
+  "version": "2.0.0",
+  "age_is_design_not_inferred_age": true,
+  "size_and_measurements": "UNKNOWN — verify SKU size chart and actual fit reference; do not assign kg/cm from image",
+  "identity_lock": [
+    "face structure",
+    "skin appearance",
+    "body silhouette/proportions",
+    "age appearance",
+    "reference ID"
+  ],
+  "flex": [
+    "hair only within approved variants",
+    "makeup",
+    "wardrobe",
+    "expression",
+    "accessory state",
+    "camera",
+    "motion"
+  ],
+  "framing": {
+    "top": "knee-up / waist-up, enough neckline and hem; show arms",
+    "bottom": "waist-to-shoes / full body; keep waistband, inseam silhouette and feet visible",
+    "bodycon": "3/4 to full, front/side/back as separate shots, no body morph",
+    "face_hook": "brief close then return to product"
+  },
+  "motion_policy": "Energy, amplitude and pace adjustable to ability and garment; no assumption age or size prevents dancing. Source motions are suggestions not verified for this identity.",
+  "motion_source_dna": [
+    "DNA-V107-DENSE01",
+    "DNA-V171-DENSE01",
+    "DNA-V131-DENSE02",
+    "DNA-V132-DENSE02"
+  ],
+  "expression_profile": {
+    "neutral": "relaxed face, gaze camera",
+    "warm": "soft smile then natural open smile",
+    "interest": "slight eyebrow raise and head tilt",
+    "playful": "optional brief wink or gesture only if personality fits",
+    "ending": "return to natural product-visible stance",
+    "status": "DESIGNED_NOT_RENDER_TESTED"
+  },
+  "accessory_default": "NONE in identity refs; optional after product lock; per-shot ID state",
+  "validation": {
+    "still_visual_review": true,
+    "identity_consistency_quantified": false,
+    "render_tested": false,
+    "commercial_validated": false
+  },
+  "reference_prompt": "Adult fictional Vietnamese woman age design 30, balanced curvy figure, dark shoulder-length wavy hair, friendly oval face, warm eyes, cream plain tee, dark straight trousers, flat shoes. Preserve realistic waist/hips; no forced slimming. Single independent photorealistic character sheet, neutral studio background, one large unobstructed portrait and four full-body views front, 3/4, side, rear. Five closeups neutral, soft smile, genuine joyful smile, surprised, playful. Hands relaxed, both feet shown. Same facial identity, body size, hairstyle, clothing and lighting throughout. No infographic, no unrelated people, no accessories, no measurement claims. Label MODEL_006.",
+  "references": {
+    "BODY_FRONT_REFERENCE.png": {
+      "sha256": "7d69dae39d7eac0d1ef5c536f01c60b5b960d3a1a0952d7eb69ff5442406b3e3",
+      "kind": "crop_of_same_sheet"
+    },
+    "CHARACTER_SHEET.png": {
+      "sha256": "de617bb5fb2003b478c5d218b066b71bcdec2f88967dca90a3116087985115ae",
+      "kind": "generated_sheet"
+    },
+    "FACE_NEUTRAL_REFERENCE.png": {
+      "sha256": "3669e0b87b56f563ae0e52a5fb76fd23e960df2e0524d2c8ad5bee0c7c06a248",
+      "kind": "crop_of_same_sheet"
+    }
+  }
+}

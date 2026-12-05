@@ -1,0 +1,20 @@
+{
+  "version": "R002.1-R002A.1",
+  "base_path": "MOTION_ENGINE/V1.6.0_B014",
+  "files": {
+    "EVIDENCE_R002.zip": "3f26a054a1b25aa2706f8894e05195fbdf5634d29aabe4abe081448403e02a81",
+    "PERFORMANCE_COMPILER.txt": "db6d2711ab648d52891613483fdab24f7a537974a11451c4c6a26b1959c03b28",
+    "PERFORMANCE_LIBRARY.json": "f91ed5d2e31ff1caa6d561710bf57945f7c5beb5b582093df13e23123cde2bc4",
+    "README_EVIDENCE.txt": "210e3371de8949f57d20da5e2e4b86fee519bbd08e4a11c97ec111d1e5c5be42",
+    "RP_FACE_FIRST_R002A.json": "3dfe6b8113c1b7f1a47d4b462ec0a36dee34d77fb574051bf394328fed20ecd3",
+    "dance_proxy_comparison.json": "679ccd79843acc7046ab095714be7162752e10ab25ebaf5cb63cd302331b19fd",
+    "measurements.jsonl": "be91ac5e2bb2951755c40ef5df45cd5739b1c3e7bf8b8190519bb9c0ef6524a3",
+    "old_PRODUCTION_TEST_REGISTRY.jsonl": "577dfadb616e18ff402d5c66fad2232a6c704422c81d474a55393a8f0c06f4dd",
+    "old_TEST_PROMPTS_VI.md": "ab9b3584491a99c514b9bc056087a8b73ddb10ee07b540b5db5a748506f8004d",
+    "old_TOOL_SPECIFIC_PROMPT_LIBRARY.jsonl": "51c5e552aa5b523b103f525e8f59bc07df2bccdfc9ff9f9d0ec8a9471b32e865",
+    "scan_opening.py": "a7a08e4fa328341ef3b7824a4f6f9042160b1bba91cfe2341d0b23c3b8526233",
+    "source_inventory.json": "e0eda84e117322a563c20b0475595343da1fd9cda66cfaef3d4d47ca25971be3"
+  },
+  "status": "PARTIAL_RESEARCH_PROMPT_DESIGNED",
+  "render_validation": "NOT_RUN"
+}

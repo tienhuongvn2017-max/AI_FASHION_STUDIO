@@ -1,0 +1,13 @@
+{
+  "version": "R005.1",
+  "status": "COMPILED_SOURCE_DESCRIPTIVE",
+  "cards": 24,
+  "source_scope": 345,
+  "dance_scope": 123,
+  "dense_scope": 23,
+  "source_video_rescan_this_turn": 0,
+  "render_tested": 0,
+  "performance_validated": 0,
+  "parent_report_sha256": "517a93aad1ae9047f35ad07f7739ac67b2c4d400328347e580c51160935f9d0b",
+  "next_action": "Apply compatible cards automatically; run matched tests when outputs/retention available."
+}

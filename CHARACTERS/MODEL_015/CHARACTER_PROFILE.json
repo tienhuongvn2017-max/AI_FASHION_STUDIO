@@ -1,0 +1,65 @@
+{
+  "id": "MODEL_015",
+  "name": "Hà My",
+  "age": "28–35",
+  "gender": "female",
+  "body": "balanced",
+  "look": "Da nâu ấm, tóc đen thẳng dài, cười tự nhiên",
+  "style": "natural_ao_dai",
+  "products": [
+    "ao_dai",
+    "casual",
+    "dress"
+  ],
+  "age_is_design_not_inferred_age": true,
+  "size_and_measurements": "UNKNOWN; SKU size and fit must be verified",
+  "identity_lock": [
+    "approved face structure",
+    "approved body silhouette",
+    "age appearance",
+    "reference ID"
+  ],
+  "flex": [
+    "hair approved variants",
+    "makeup",
+    "wardrobe",
+    "expression",
+    "accessories",
+    "camera",
+    "motion"
+  ],
+  "motion_policy": "Select by actual ability, garment and desired persona, not demographic stereotypes. Face/hand cues, product reveal, and appropriate cadence; test first.",
+  "expression_profile": {
+    "neutral": "relaxed gaze",
+    "warm": "natural smile",
+    "interest": "brief brow raise or head tilt",
+    "playful": "optional hand cue",
+    "ending": "product visible"
+  },
+  "motion_source_dna": [
+    "DNA-V107-DENSE01",
+    "DNA-V171-DENSE01",
+    "DNA-V132-DENSE02"
+  ],
+  "accessory_default": "NONE",
+  "validation": {
+    "casting_visual_review": true,
+    "identity_consistency_quantified": false,
+    "render_tested": false,
+    "commercial_validated": false
+  },
+  "reference_prompt": "Create one photorealistic character reference sheet for MODEL_015, fictional adult Vietnamese-market model, design age 28–35, gender female, body target balanced. Appearance concept: Da nâu ấm, tóc đen thẳng dài, cười tự nhiên. Use approved standalone portrait as identity anchor; if thumbnail only, first create and review a high-resolution portrait. Neutral grey background, plain opaque tee and trousers, large face front/three-quarter/profile, full-body front/three-quarter/side/back with feet visible, neutral, warm smile, interest and expressive eyes. Preserve body proportions, no accessories, no text except ID, no other people. Body is a target, not measured; do not invent size. Keep reference distinct from other IDs.",
+  "version": "3.0.0",
+  "status": "CASTING_PORTRAIT_NEEDS_FULL_SHEET",
+  "casting": {
+    "image": "MODEL_015/CASTING_FACE_CROP.png",
+    "source": "CASTING_BOARD_B002.png",
+    "crop_size_px": [
+      500,
+      257
+    ],
+    "body_target_unverified": true,
+    "limitations": "Portrait only; no full body or identity consistency across angles verified."
+  },
+  "production_eligible": false
+}

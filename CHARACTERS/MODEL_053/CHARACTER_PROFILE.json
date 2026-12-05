@@ -1,0 +1,15 @@
+{
+  "character_id": "MODEL_053",
+  "age_design_adult": "22–32",
+  "body_design": "body unverified under long garment",
+  "archetype": "Oriental elegant",
+  "description": "Tóc nửa búi, nét thanh lịch; áo dài, váy dài, tạo hình Á Đông; ưu tiên biểu cảm tinh tế.",
+  "reference_path": "CHARACTERS/MODEL_053/CHARACTER_SHEET.png",
+  "source_path": "CHARACTERS/MODEL_053/SOURCE_REFERENCE.jpeg",
+  "sheet_sha256": "64efa2e6728e8bd9380f9234709c16b15b03328b8193b652ab55da03bc5a9dbb",
+  "status": "USER_SELECTED_REFERENCE_GENERATED_SHEET_CANDIDATE",
+  "rights_status": "UNVERIFIED_REQUIRE_APPROPRIATE_PERMISSION_FOR_PUBLIC_COMMERCIAL_USE",
+  "production_eligible": false,
+  "limitations": "Single screenshot source; full-body and other angles are generated design, not measured. No back/neutral turnaround verified. No Veo render. Verify rights, identity and actual SKU fit before promotion. Age is design target, not inferred real age.",
+  "motion_rule": "Read AI_READ_FIRST.txt and R002 performance overlay. Test CAST-T01–05 and T22–24 where appropriate."
+}

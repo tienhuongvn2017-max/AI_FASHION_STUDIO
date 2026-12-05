@@ -1,0 +1,116 @@
+{
+  "version": "1.0.0",
+  "folder_url": "https://drive.google.com/drive/folders/1eOjYMVEJNfYFIpL4BvwUlQLqreg8kaCo",
+  "folder_id": "1eOjYMVEJNfYFIpL4BvwUlQLqreg8kaCo",
+  "verified_file_count": 15,
+  "verification": "UPLOAD_SUCCESS_AND_FOLDER_READBACK_NAME_ID_SIZE_MATCH",
+  "remote_hash_verified": false,
+  "studio_runtime_integration": "NOT_RUN",
+  "files": [
+    {
+      "name": "MANIFEST.json",
+      "drive_id": "1zOGLr-f8Jzo4YPponVQp7WEgh3cz1LuP",
+      "remote_bytes": 2302,
+      "local_sha256": "141940ca4a2933062fab86cf34e447e4eeba4c376be386ed0b555d5cab9c27c9",
+      "size_match": true
+    },
+    {
+      "name": "SOURCE_SNAPSHOT_B008.zip",
+      "drive_id": "1kBQvPjwE2U0ESNKJ1VIJNEl-wJlEMopw",
+      "remote_bytes": 26535482,
+      "local_sha256": "59ad5c173dff45bdb2ea44af62f2aab2f3252852b0a9997082bd2507620429c0",
+      "size_match": true
+    },
+    {
+      "name": "SUPPORTING_EVIDENCE.zip",
+      "drive_id": "1JdOIK36SBjxddtac7e6TZ6pY6Ol9e22K",
+      "remote_bytes": 1350098,
+      "local_sha256": "39feb8aad8866ffd39d38152126e4ccf589d6238f2a0c74841137f1a7a3e95ec",
+      "size_match": true
+    },
+    {
+      "name": "query_motion.py",
+      "drive_id": "1mlgkcgIiQsFpkxSJMJCgtFzfq_eLCgcP",
+      "remote_bytes": 3036,
+      "local_sha256": "65a7615fb1e16a7c2e2b3a07d45e9e60359cf5835f5fa5008e531d7c08090f93",
+      "size_match": true
+    },
+    {
+      "name": "README.md",
+      "drive_id": "1UNG2CqWDsvCBiL0laOnvnFNOuTX7uTVS",
+      "remote_bytes": 1656,
+      "local_sha256": "dbbfede04073921511d8f786d0c11042b41157f8006262171dd5bff5efe4a3b8",
+      "size_match": true
+    },
+    {
+      "name": "RULE_PATCH_RP-MOTION-DNA-V1.0.txt",
+      "drive_id": "1lA22WheP0rvIFAvNKG5A7sSEjdATQTw7",
+      "remote_bytes": 904,
+      "local_sha256": "44583118c7380a504d1584871bea2254541adb099d35d826c9deb70772303779",
+      "size_match": true
+    },
+    {
+      "name": "REGISTRY.json",
+      "drive_id": "1uJ0uC843M9YRswzBBUuLTU9TmYumL3wC",
+      "remote_bytes": 541355,
+      "local_sha256": "ed6a62320bc3a0ce992252535106e0c18caafe22e5005ed7c095b2517b191765",
+      "size_match": true
+    },
+    {
+      "name": "DISCOVERY.json",
+      "drive_id": "1hm63WOzF0u4NiBP8rVAzvJNFXiA4M_-p",
+      "remote_bytes": 172322,
+      "local_sha256": "8eea15c5c99c7bca4f2f75cb4ce91d13a5b4bd8830e91f3db8fb33579a0ba23e",
+      "size_match": true
+    },
+    {
+      "name": "MOTION_FAILURES.json",
+      "drive_id": "1w6Yv_OloMpswMQJv2fz0yWCTaKhWoSwH",
+      "remote_bytes": 43970,
+      "local_sha256": "2c5920c1c56eb08c3c87bc6499465093557a2a2a013c6b2acafbe92dccd80b30",
+      "size_match": true
+    },
+    {
+      "name": "AUDIO_DNA.json",
+      "drive_id": "1uQbc8DmnwlkxyUFM2spRcfLk1yClGM0H",
+      "remote_bytes": 459316,
+      "local_sha256": "058dbe91bc4a5d520ba7e4851e21523c467f34c2094d243e49971d99b2b0de3a",
+      "size_match": true
+    },
+    {
+      "name": "CAMERA_DNA.json",
+      "drive_id": "1MsXcn7-ACEJC_AbeTtJl5RYPdAYyrJ5w",
+      "remote_bytes": 101276,
+      "local_sha256": "10dc8050866570a119e1a42b94795b75e8ba4881103ce205614de5fb1cf8b57b",
+      "size_match": true
+    },
+    {
+      "name": "EXPRESSION_DNA.json",
+      "drive_id": "13vUa457cocucUTTLUQBV_SGmURRWA4yS",
+      "remote_bytes": 70476,
+      "local_sha256": "c60d9a41078333ec57260b217bcfe8a633908be2c05ea7a5a43a4e7795652c3d",
+      "size_match": true
+    },
+    {
+      "name": "MOTION_COMBINATIONS.json",
+      "drive_id": "1b-OpFASpmNKwyeg1zmkPA_wEQ-_RF0dS",
+      "remote_bytes": 367200,
+      "local_sha256": "11c9d07919e1a099e34e6d6c42bd170b73f4c1df326dccbfd428986e08ca7ebe",
+      "size_match": true
+    },
+    {
+      "name": "MOTION_DNA.json",
+      "drive_id": "1mpCjR8UvYj2jQhMEXQpBsWFlO0loyxn3",
+      "remote_bytes": 1444885,
+      "local_sha256": "b539b7a773b082ec17aeda5e3e54e4624846772b4ab5f7c9e01509103aff0dcc",
+      "size_match": true
+    },
+    {
+      "name": "MASTER_MOTION_FASHION.txt",
+      "drive_id": "1d8H0veB8zlGngI-9pN-J8O12rKvszIBH",
+      "remote_bytes": 15459,
+      "local_sha256": "548cfafb1c9d56ca8945144e602b339f995d3bdcf147ca1476965fbdb2955bf3",
+      "size_match": true
+    }
+  ]
+}

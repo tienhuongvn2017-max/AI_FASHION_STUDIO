@@ -1,0 +1,17 @@
+{
+  "version": "R005.1",
+  "card_count": 24,
+  "type_counts": {
+    "MOTIF": 13,
+    "COOCCURRENCE": 1,
+    "COORDINATION": 1,
+    "QUANTITATIVE_PROFILE": 5,
+    "SIMILARITY_FAMILY": 4
+  },
+  "source_report_sha256": "517a93aad1ae9047f35ad07f7739ac67b2c4d400328347e580c51160935f9d0b",
+  "all_candidate_refs_resolve": true,
+  "all_exact_cue_dna_refs_resolve": true,
+  "distinct_candidate_parent_ids": 206,
+  "render_validation": "NOT_RUN",
+  "performance_validation": "NOT_RUN"
+}

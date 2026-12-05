@@ -1,0 +1,304 @@
+{
+  "schema": "QUANTITATIVE_DNA_PILOT",
+  "version": "R003.0-PILOT",
+  "source_video_id": "V321",
+  "parent_dna_id": "DNA-V321-DENSE01",
+  "source_filename": "oMDgxGfERAfAnTQwiIFfGtAlEBQzF4ROD2vrYf.mp4",
+  "source_sha256": "c1da8a9a3d508221feec9c557dbd3ed7179dc1f1f89cccb9428bc918d870680d",
+  "frame_size_px": [
+    576,
+    1024
+  ],
+  "fps_reported": 30.0,
+  "timebase": "frame_index / reported fps; actual per-frame PTS not verified in this pilot",
+  "coverage_s": [
+    5,
+    8
+  ],
+  "frame_count_sampled": 13,
+  "manual_estimates": {
+    "coordinate_convention": "x from image left, y from image top, normalized by width and height. Left/right refers to screen sides, not anatomical sides.",
+    "grid_spacing": 0.05,
+    "uncertainty": "approximate manual estimates; quantized to 0.05, no calibrated uncertainty or validation; not tracking",
+    "rows": [
+      {
+        "frame": 150,
+        "time_s": 5.0,
+        "screen_left_wrist_xy_norm_approx": [
+          0.1,
+          0.45
+        ],
+        "screen_right_wrist_xy_norm_approx": [
+          0.75,
+          0.45
+        ],
+        "visible_pose_note": "hai tay gần vai, cười nhẹ",
+        "status": "ESTIMATED_MANUAL_2D_GRID"
+      },
+      {
+        "frame": 180,
+        "time_s": 6.0,
+        "screen_left_wrist_xy_norm_approx": [
+          0.15,
+          0.65
+        ],
+        "screen_right_wrist_xy_norm_approx": [
+          0.9,
+          0.7
+        ],
+        "visible_pose_note": "hạ/mở hai tay, tay phía phải ảnh gần mép",
+        "status": "ESTIMATED_MANUAL_2D_GRID"
+      },
+      {
+        "frame": 195,
+        "time_s": 6.5,
+        "screen_left_wrist_xy_norm_approx": [
+          0.3,
+          0.5
+        ],
+        "screen_right_wrist_xy_norm_approx": [
+          0.6,
+          0.5
+        ],
+        "visible_pose_note": "hai ngón trỏ hướng vùng má, cười",
+        "status": "ESTIMATED_MANUAL_2D_GRID"
+      },
+      {
+        "frame": 203,
+        "time_s": 6.766666666666667,
+        "screen_left_wrist_xy_norm_approx": [
+          0.25,
+          0.5
+        ],
+        "screen_right_wrist_xy_norm_approx": [
+          0.55,
+          0.5
+        ],
+        "visible_pose_note": "ngón trỏ dựng cạnh má, một mắt khép",
+        "status": "ESTIMATED_MANUAL_2D_GRID"
+      },
+      {
+        "frame": 218,
+        "time_s": 7.266666666666667,
+        "screen_left_wrist_xy_norm_approx": [
+          0.3,
+          0.5
+        ],
+        "screen_right_wrist_xy_norm_approx": [
+          0.55,
+          0.5
+        ],
+        "visible_pose_note": "hai ngón trỏ dựng cạnh má, cười",
+        "status": "ESTIMATED_MANUAL_2D_GRID"
+      },
+      {
+        "frame": 240,
+        "time_s": 8.0,
+        "screen_left_wrist_xy_norm_approx": [
+          0.25,
+          0.5
+        ],
+        "screen_right_wrist_xy_norm_approx": [
+          0.7,
+          0.45
+        ],
+        "visible_pose_note": "hai ngón trỏ hướng má, chu môi",
+        "status": "ESTIMATED_MANUAL_2D_GRID"
+      }
+    ]
+  },
+  "background_feature_displacement": {
+    "method": "Shi-Tomasi corners in upper 19% of frame at t=5.0; pyramidal LK against each sample; forward-backward error <1 px; median displacement and median residual.",
+    "limitations": "Only image feature displacement in this region. Small number of tracks, no camera 3D or whole-frame verification.",
+    "rows": [
+      {
+        "frame": 150,
+        "time_s": 5.0,
+        "tracked_points": 20,
+        "median_dx_px": 0.0,
+        "median_dy_px": 0.0,
+        "median_radial_residual_px": 0.0
+      },
+      {
+        "frame": 158,
+        "time_s": 5.266666666666667,
+        "tracked_points": 19,
+        "median_dx_px": -0.001068115234375,
+        "median_dy_px": -0.011562347412109375,
+        "median_radial_residual_px": 0.07517312467098236
+      },
+      {
+        "frame": 165,
+        "time_s": 5.5,
+        "tracked_points": 16,
+        "median_dx_px": -0.0668792724609375,
+        "median_dy_px": -0.08222198486328125,
+        "median_radial_residual_px": 0.13894444704055786
+      },
+      {
+        "frame": 173,
+        "time_s": 5.766666666666667,
+        "tracked_points": 9,
+        "median_dx_px": -0.14141845703125,
+        "median_dy_px": -0.23150634765625,
+        "median_radial_residual_px": 0.23536576330661774
+      },
+      {
+        "frame": 180,
+        "time_s": 6.0,
+        "tracked_points": 8,
+        "median_dx_px": -0.3789024353027344,
+        "median_dy_px": -0.3118586540222168,
+        "median_radial_residual_px": 0.39752042293548584
+      },
+      {
+        "frame": 188,
+        "time_s": 6.266666666666667,
+        "tracked_points": 7,
+        "median_dx_px": -0.266815185546875,
+        "median_dy_px": -0.2101287841796875,
+        "median_radial_residual_px": 0.31322869658470154
+      },
+      {
+        "frame": 195,
+        "time_s": 6.5,
+        "tracked_points": 11,
+        "median_dx_px": -0.10784912109375,
+        "median_dy_px": -0.17955780029296875,
+        "median_radial_residual_px": 0.40548253059387207
+      },
+      {
+        "frame": 203,
+        "time_s": 6.766666666666667,
+        "tracked_points": 6,
+        "median_dx_px": -0.16927337646484375,
+        "median_dy_px": -0.2313232421875,
+        "median_radial_residual_px": 0.08129960298538208
+      },
+      {
+        "frame": 210,
+        "time_s": 7.0,
+        "tracked_points": 6,
+        "median_dx_px": -0.0631561279296875,
+        "median_dy_px": -0.1366424560546875,
+        "median_radial_residual_px": 0.20293262600898743
+      },
+      {
+        "frame": 218,
+        "time_s": 7.266666666666667,
+        "tracked_points": 6,
+        "median_dx_px": -0.0571746826171875,
+        "median_dy_px": -0.232086181640625,
+        "median_radial_residual_px": 0.15408799052238464
+      },
+      {
+        "frame": 225,
+        "time_s": 7.5,
+        "tracked_points": 8,
+        "median_dx_px": -0.1537933349609375,
+        "median_dy_px": -0.1953887939453125,
+        "median_radial_residual_px": 0.3013192415237427
+      },
+      {
+        "frame": 233,
+        "time_s": 7.766666666666667,
+        "tracked_points": 11,
+        "median_dx_px": -0.065673828125,
+        "median_dy_px": -0.206787109375,
+        "median_radial_residual_px": 0.26980701088905334
+      },
+      {
+        "frame": 240,
+        "time_s": 8.0,
+        "tracked_points": 12,
+        "median_dx_px": -0.00250244140625,
+        "median_dy_px": -0.09812545776367188,
+        "median_radial_residual_px": 0.33636537194252014
+      }
+    ]
+  },
+  "observed_pose_points": [
+    {
+      "timestamp_s": 5.0,
+      "observed_pose_and_coordination": "Hai tay gần vai, miệng cười nhẹ",
+      "status": "OBSERVED"
+    },
+    {
+      "timestamp_s": 5.266667,
+      "observed_pose_and_coordination": "Hai tay ngang vai, mắt nhìn xuống, miệng mở",
+      "status": "OBSERVED"
+    },
+    {
+      "timestamp_s": 5.5,
+      "observed_pose_and_coordination": "Hai tay ngang vai, mắt khép, miệng mở",
+      "status": "OBSERVED"
+    },
+    {
+      "timestamp_s": 5.766667,
+      "observed_pose_and_coordination": "Tay ngang vai, mắt mở, miệng mở",
+      "status": "OBSERVED"
+    },
+    {
+      "timestamp_s": 6.0,
+      "observed_pose_and_coordination": "Hai tay hạ và mở, nhìn trước",
+      "status": "OBSERVED"
+    },
+    {
+      "timestamp_s": 6.266667,
+      "observed_pose_and_coordination": "Tay nâng lại, cười nhẹ",
+      "status": "OBSERVED"
+    },
+    {
+      "timestamp_s": 6.5,
+      "observed_pose_and_coordination": "Hai ngón trỏ hướng má, cười",
+      "status": "OBSERVED"
+    },
+    {
+      "timestamp_s": 6.766667,
+      "observed_pose_and_coordination": "Hai ngón trỏ dựng cạnh má, nhắm một mắt",
+      "status": "OBSERVED"
+    },
+    {
+      "timestamp_s": 7.0,
+      "observed_pose_and_coordination": "Hai ngón trỏ hướng má, cười",
+      "status": "OBSERVED"
+    },
+    {
+      "timestamp_s": 7.266667,
+      "observed_pose_and_coordination": "Hai ngón trỏ dựng cạnh má, cười",
+      "status": "OBSERVED"
+    },
+    {
+      "timestamp_s": 7.5,
+      "observed_pose_and_coordination": "Hai ngón trỏ hướng vùng miệng, cười",
+      "status": "OBSERVED"
+    },
+    {
+      "timestamp_s": 7.766667,
+      "observed_pose_and_coordination": "Hai ngón trỏ cạnh má, miệng mở",
+      "status": "OBSERVED"
+    },
+    {
+      "timestamp_s": 8.0,
+      "observed_pose_and_coordination": "Hai ngón trỏ hướng má, chu môi",
+      "status": "OBSERVED"
+    }
+  ],
+  "unmeasured": [
+    "3D joint angles",
+    "physical speed",
+    "true gaze vector",
+    "facial landmark dynamics",
+    "hand skeleton",
+    "foot contact",
+    "beat alignment",
+    "hair/fabric forces",
+    "lighting calibration"
+  ],
+  "render_status": "NOT_RUN",
+  "performance_status": "NOT_VALIDATED",
+  "evidence_files": [
+    "V321_grid_6frames.jpg",
+    "V321_grid_13frames.jpg"
+  ]
+}

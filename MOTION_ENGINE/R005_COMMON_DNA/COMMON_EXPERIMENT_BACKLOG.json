@@ -1,0 +1,55 @@
+{
+  "version": "R005.1",
+  "status": "NOT_RUN",
+  "tests": [
+    {
+      "id": "CDNA-T01",
+      "hypothesis": {
+        "id": "H-R005-01",
+        "description": "Test facial intention and hand communication already present in opening, against neutral expression with same timing/pose/product.",
+        "state": "HYPOTHESIS"
+      },
+      "cards": [
+        "CDNA-R005-014",
+        "CDNA-R005-015"
+      ],
+      "control": "Same character, pose/timing, product, framing, audio; neutral expression.",
+      "variant": "Communicative facial intention and expression change with same hand cue.",
+      "measure": "0–2s visual QC; retention 1/2/3s if available, average watch and completion.",
+      "render": "NOT_RUN"
+    },
+    {
+      "id": "CDNA-T02",
+      "hypothesis": {
+        "id": "H-R005-02",
+        "description": "Test face center near source typical range for similar upper-body framing, retain UI clearance and product; do not impose on full body.",
+        "state": "HYPOTHESIS"
+      },
+      "cards": [
+        "CDNA-R005-016"
+      ],
+      "control": "Existing approved crop.",
+      "variant": "Source-typical face bbox placement for comparable framing, preserve visibility.",
+      "measure": "Actual bbox/headroom, UI preview, retention; exclude invalid renders.",
+      "render": "NOT_RUN"
+    },
+    {
+      "id": "CDNA-T03",
+      "hypothesis": {
+        "id": "H-R005-03",
+        "description": "Test stable opening composition and gesture-scale variation; do not force maximal motion intensity.",
+        "state": "HYPOTHESIS"
+      },
+      "cards": [
+        "CDNA-R005-017",
+        "CDNA-R005-018",
+        "CDNA-R005-019"
+      ],
+      "control": "Same stable framing; existing opening gesture amplitude.",
+      "variant": "Only alter opening gesture amplitude; maintain facial intention. Test camera separately.",
+      "measure": "Actual first 3s flow and QC, retention.",
+      "render": "NOT_RUN"
+    }
+  ],
+  "protocol": "Matched product, character, tool/version, duration, music, posting context as feasible; randomize or counterbalance; log seed where supported, repeat; no causal assertion from one render."
+}

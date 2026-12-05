@@ -1,0 +1,1 @@
+RP-B010: Khóa bất đối xứng theo biến thể tham chiếu; không gộp SKU từ cùng bối cảnh. Chuỗi tay nhanh dùng PTS và quét 0.25s khi khả dụng; ghi trạng thái điểm, không nội suy xuyên cut. Tà/lớp khoác phản ứng riêng chỉ ở mức quan sát; không bịa độ trễ.
