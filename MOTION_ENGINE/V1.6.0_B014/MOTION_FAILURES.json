@@ -1,0 +1,1755 @@
+{
+  "schema": "fashion_motion_failures_v1",
+  "version": "1.6.0",
+  "parent_knowledge_version": "B014.1-R001.1-P001.1",
+  "language": "vi",
+  "count": 74,
+  "entries": [
+    {
+      "failure_id": "RISK-K-B001-001",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B001-001",
+      "source_video_ids": [
+        "V003",
+        "V007",
+        "V013",
+        "V017",
+        "V026",
+        "V035",
+        "V038",
+        "V051",
+        "V057"
+      ],
+      "failure_modes": [
+        "Crop mất áo hoặc mất nét; di chuyển camera và chủ thể chưa phân giải."
+      ],
+      "limitations": null,
+      "negative_constraints": [
+        "Crop mất áo hoặc mất nét; di chuyển camera và chủ thể chưa phân giải."
+      ],
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B001-002",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B001-002",
+      "source_video_ids": [
+        "V004",
+        "V008",
+        "V009",
+        "V016",
+        "V026",
+        "V033",
+        "V035",
+        "V042",
+        "V046",
+        "V054",
+        "V072",
+        "V074",
+        "V084",
+        "V088",
+        "V108",
+        "V109",
+        "V119"
+      ],
+      "failure_modes": [
+        "Drift form, biến dạng khớp, che áo."
+      ],
+      "limitations": null,
+      "negative_constraints": [
+        "Drift form, biến dạng khớp, che áo."
+      ],
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B001-003",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B001-003",
+      "source_video_ids": [
+        "V003",
+        "V012",
+        "V014",
+        "V015",
+        "V022",
+        "V028",
+        "V035",
+        "V037",
+        "V052",
+        "V065",
+        "V076",
+        "V077",
+        "V095",
+        "V096",
+        "V102",
+        "V104",
+        "V105",
+        "V107",
+        "V112",
+        "V121",
+        "V122",
+        "V124",
+        "V130"
+      ],
+      "failure_modes": [
+        "Che mặt/cổ áo; ngón thừa; không mặc định đúng beat."
+      ],
+      "limitations": null,
+      "negative_constraints": [
+        "Che mặt/cổ áo; ngón thừa; không mặc định đúng beat."
+      ],
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B001-004",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B001-004",
+      "source_video_ids": [
+        "V013",
+        "V017",
+        "V047",
+        "V051",
+        "V064",
+        "V106",
+        "V109"
+      ],
+      "failure_modes": [
+        "Vải xuyên người hoặc gấu bị kéo sai."
+      ],
+      "limitations": null,
+      "negative_constraints": [
+        "Vải xuyên người hoặc gấu bị kéo sai."
+      ],
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B001-005",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B001-005",
+      "source_video_ids": [
+        "V008",
+        "V010",
+        "V011",
+        "V016",
+        "V019",
+        "V031",
+        "V034",
+        "V060",
+        "V061",
+        "V070",
+        "V083"
+      ],
+      "failure_modes": [
+        "Sai texture, ngón tay, logo hoặc phóng đại độ co giãn."
+      ],
+      "limitations": null,
+      "negative_constraints": [
+        "Sai texture, ngón tay, logo hoặc phóng đại độ co giãn."
+      ],
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B001-006",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B001-006",
+      "source_video_ids": [
+        "V005",
+        "V010",
+        "V018",
+        "V049",
+        "V062",
+        "V087",
+        "V091"
+      ],
+      "failure_modes": [
+        "Không gọi là long take; mất continuity."
+      ],
+      "limitations": null,
+      "negative_constraints": [
+        "Không gọi là long take; mất continuity."
+      ],
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B001-007",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B001-007",
+      "source_video_ids": [
+        "V002",
+        "V021"
+      ],
+      "failure_modes": [
+        "Gương đảo chữ; sai SKU, trải nghiệm giả."
+      ],
+      "limitations": null,
+      "negative_constraints": [
+        "Gương đảo chữ; sai SKU, trải nghiệm giả."
+      ],
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B001-008",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B001-008",
+      "source_video_ids": [
+        "V006",
+        "V023",
+        "V034"
+      ],
+      "failure_modes": [
+        "Đổi màu/logo sai hoặc biến thể tự xuất hiện."
+      ],
+      "limitations": null,
+      "negative_constraints": [
+        "Đổi màu/logo sai hoặc biến thể tự xuất hiện."
+      ],
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B001-009",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B001-009",
+      "source_video_ids": [
+        "V005",
+        "V006",
+        "V010",
+        "V033",
+        "V030",
+        "V036",
+        "V051",
+        "V054",
+        "V066"
+      ],
+      "failure_modes": [
+        "Cạnh tranh chú ý, nền drift, actor teleport."
+      ],
+      "limitations": null,
+      "negative_constraints": [
+        "Cạnh tranh chú ý, nền drift, actor teleport."
+      ],
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B001-010",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B001-010",
+      "source_video_ids": [
+        "V015",
+        "V028"
+      ],
+      "failure_modes": [
+        "Che mặt, nhầm nguồn âm, tay biến dạng."
+      ],
+      "limitations": null,
+      "negative_constraints": [
+        "Che mặt, nhầm nguồn âm, tay biến dạng."
+      ],
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B001-011",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B001-011",
+      "source_video_ids": [
+        "V018"
+      ],
+      "failure_modes": [
+        "Foot sliding; mất form/đổi pose đột ngột."
+      ],
+      "limitations": null,
+      "negative_constraints": [
+        "Foot sliding; mất form/đổi pose đột ngột."
+      ],
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B001-012",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B001-012",
+      "source_video_ids": [
+        "V001",
+        "V002"
+      ],
+      "failure_modes": [
+        "Chuyển giao chưa kiểm chứng."
+      ],
+      "limitations": null,
+      "negative_constraints": [
+        "Chuyển giao chưa kiểm chứng."
+      ],
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B002-001",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B002-001",
+      "source_video_ids": [
+        "V019",
+        "V025",
+        "V032",
+        "V060",
+        "V061",
+        "V070",
+        "V083"
+      ],
+      "failure_modes": [
+        "Không suy lực hoặc độ đàn hồi; giữ cúc, màu, vạt; không xuyên ngón tay."
+      ],
+      "limitations": null,
+      "negative_constraints": [
+        "Không suy lực hoặc độ đàn hồi; giữ cúc, màu, vạt; không xuyên ngón tay."
+      ],
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B002-002",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B002-002",
+      "source_video_ids": [
+        "V025",
+        "V032"
+      ],
+      "failure_modes": [
+        "Chỉ khi có tham chiếu mặt sau; không suy cấu tạo mặt khuất."
+      ],
+      "limitations": null,
+      "negative_constraints": [
+        "Chỉ khi có tham chiếu mặt sau; không suy cấu tạo mặt khuất."
+      ],
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B002-003",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B002-003",
+      "source_video_ids": [
+        "V031"
+      ],
+      "failure_modes": [
+        "Một video; không suy kích thước; tránh ánh sáng sai màu."
+      ],
+      "limitations": null,
+      "negative_constraints": [
+        "Một video; không suy kích thước; tránh ánh sáng sai màu."
+      ],
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B002-004",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B002-004",
+      "source_video_ids": [
+        "V020",
+        "V030"
+      ],
+      "failure_modes": [
+        "Không chứng minh chống UV; chỉ mô tả chức năng cơ khí đã xác minh, không suy SKU."
+      ],
+      "limitations": null,
+      "negative_constraints": [
+        "Không chứng minh chống UV; chỉ mô tả chức năng cơ khí đã xác minh, không suy SKU."
+      ],
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B002-005",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B002-005",
+      "source_video_ids": [
+        "V029",
+        "V114"
+      ],
+      "failure_modes": [
+        "Không suy retention, không sao chép đạo cụ nhận diện, không che tầm nhìn khi chuyển động."
+      ],
+      "limitations": null,
+      "negative_constraints": [
+        "Không suy retention, không sao chép đạo cụ nhận diện, không che tầm nhìn khi chuyển động."
+      ],
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B002-006",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B002-006",
+      "source_video_ids": [
+        "V033"
+      ],
+      "failure_modes": [
+        "Một video; không đo gaze hoặc tác động retention; không suy danh tính."
+      ],
+      "limitations": null,
+      "negative_constraints": [
+        "Một video; không đo gaze hoặc tác động retention; không suy danh tính."
+      ],
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B002-007",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B002-007",
+      "source_video_ids": [
+        "V024",
+        "V039",
+        "V050",
+        "V067",
+        "V084",
+        "V094"
+      ],
+      "failure_modes": [
+        "Không tự đảo chữ/logo hoặc gán chuyển động camera; nguồn có viền đen."
+      ],
+      "limitations": null,
+      "negative_constraints": [
+        "Không tự đảo chữ/logo hoặc gán chuyển động camera; nguồn có viền đen."
+      ],
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B002-008",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B002-008",
+      "source_video_ids": [
+        "V033",
+        "V036",
+        "V040",
+        "V058",
+        "V067",
+        "V096",
+        "V098",
+        "V106",
+        "V109"
+      ],
+      "failure_modes": [
+        "Không biến đổi chiều dài, vật liệu hoặc số lớp của SKU."
+      ],
+      "limitations": null,
+      "negative_constraints": [
+        "Không biến đổi chiều dài, vật liệu hoặc số lớp của SKU."
+      ],
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B003-001",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B003-001",
+      "source_video_ids": [
+        "V037",
+        "V052",
+        "V066",
+        "V089",
+        "V092",
+        "V093"
+      ],
+      "failure_modes": [
+        "Che cổ áo, ngón tay lỗi, chuyển động giật; không xác nhận chuỗi trung gian."
+      ],
+      "limitations": null,
+      "negative_constraints": [
+        "Che cổ áo, ngón tay lỗi, chuyển động giật; không xác nhận chuỗi trung gian."
+      ],
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B003-002",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B003-002",
+      "source_video_ids": [
+        "V047",
+        "V048",
+        "V054"
+      ],
+      "failure_modes": [
+        "Không xác minh độ trễ hoặc lực; không thêm khăn nếu SKU không có."
+      ],
+      "limitations": null,
+      "negative_constraints": [
+        "Không xác minh độ trễ hoặc lực; không thêm khăn nếu SKU không có."
+      ],
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B003-003",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B003-003",
+      "source_video_ids": [
+        "V049",
+        "V064",
+        "V057",
+        "V090",
+        "V092"
+      ],
+      "failure_modes": [
+        "Không suy thành phần lụa, nguồn dải sáng hoặc tính chất quang học định lượng."
+      ],
+      "limitations": null,
+      "negative_constraints": [
+        "Không suy thành phần lụa, nguồn dải sáng hoặc tính chất quang học định lượng."
+      ],
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B003-004",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B003-004",
+      "source_video_ids": [
+        "V045"
+      ],
+      "failure_modes": [
+        "Không mặc định cùng cảnh thật, không đổi màu sản phẩm tùy ý."
+      ],
+      "limitations": null,
+      "negative_constraints": [
+        "Không mặc định cùng cảnh thật, không đổi màu sản phẩm tùy ý."
+      ],
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B003-005",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B003-005",
+      "source_video_ids": [
+        "V054",
+        "V057",
+        "V085",
+        "V084"
+      ],
+      "failure_modes": [
+        "Đạo cụ biến dạng/đổi tay vô lý, che eo/cổ; chưa xác minh mọi frame."
+      ],
+      "limitations": null,
+      "negative_constraints": [
+        "Đạo cụ biến dạng/đổi tay vô lý, che eo/cổ; chưa xác minh mọi frame."
+      ],
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B003-006",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B003-006",
+      "source_video_ids": [
+        "V041",
+        "V043",
+        "V055",
+        "V069"
+      ],
+      "failure_modes": [
+        "Tay che thân áo, drift đường may; không suy góc khớp/footwork."
+      ],
+      "limitations": null,
+      "negative_constraints": [
+        "Tay che thân áo, drift đường may; không suy góc khớp/footwork."
+      ],
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B003-007",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B003-007",
+      "source_video_ids": [
+        "V040",
+        "V058"
+      ],
+      "failure_modes": [
+        "Không suy hai nguồn độc lập, thành phần sợi, độ xuyên sáng tuyệt đối."
+      ],
+      "limitations": null,
+      "negative_constraints": [
+        "Không suy hai nguồn độc lập, thành phần sợi, độ xuyên sáng tuyệt đối."
+      ],
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B003-008",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B003-008",
+      "source_video_ids": [
+        "V060"
+      ],
+      "failure_modes": [
+        "Không coi ảnh chèn là trải nghiệm thật hoặc chứng minh chất liệu."
+      ],
+      "limitations": null,
+      "negative_constraints": [
+        "Không coi ảnh chèn là trải nghiệm thật hoặc chứng minh chất liệu."
+      ],
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B003-009",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B003-009",
+      "source_video_ids": [
+        "V067"
+      ],
+      "failure_modes": [
+        "Không suy biểu cảm mặt, không đổi phụ kiện hoặc gương méo."
+      ],
+      "limitations": null,
+      "negative_constraints": [
+        "Không suy biểu cảm mặt, không đổi phụ kiện hoặc gương méo."
+      ],
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B003-010",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B003-010",
+      "source_video_ids": [
+        "V051"
+      ],
+      "failure_modes": [
+        "Không khẳng định tăng retention; không thêm tình tiết giả làm sự kiện thật."
+      ],
+      "limitations": null,
+      "negative_constraints": [
+        "Không khẳng định tăng retention; không thêm tình tiết giả làm sự kiện thật."
+      ],
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B004-001",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B004-001",
+      "source_video_ids": [
+        "V080"
+      ],
+      "failure_modes": [
+        "Không đổi tỷ lệ, không gán quan hệ thật, không ép đồng bộ chân khi chưa đo."
+      ],
+      "limitations": null,
+      "negative_constraints": [
+        "Không đổi tỷ lệ, không gán quan hệ thật, không ép đồng bộ chân khi chưa đo."
+      ],
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B004-002",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B004-002",
+      "source_video_ids": [
+        "V075",
+        "V081",
+        "V072"
+      ],
+      "failure_modes": [
+        "Không bịa độ trễ/độ cứng, tránh xuyên tay, không làm mất lớp vải."
+      ],
+      "limitations": null,
+      "negative_constraints": [
+        "Không bịa độ trễ/độ cứng, tránh xuyên tay, không làm mất lớp vải."
+      ],
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B004-003",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B004-003",
+      "source_video_ids": [
+        "V082",
+        "V080"
+      ],
+      "failure_modes": [
+        "Không nhầm ghosting có chủ ý với motion liên tục; không khẳng định retention."
+      ],
+      "limitations": null,
+      "negative_constraints": [
+        "Không nhầm ghosting có chủ ý với motion liên tục; không khẳng định retention."
+      ],
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B004-004",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B004-004",
+      "source_video_ids": [
+        "V070",
+        "V083"
+      ],
+      "failure_modes": [
+        "Không tự bịa chất liệu/công dụng, màu SKU hoặc mặt khuất."
+      ],
+      "limitations": null,
+      "negative_constraints": [
+        "Không tự bịa chất liệu/công dụng, màu SKU hoặc mặt khuất."
+      ],
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B004-005",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B004-005",
+      "source_video_ids": [
+        "V076",
+        "V078",
+        "V079",
+        "V111",
+        "V115"
+      ],
+      "failure_modes": [
+        "Không làm ngón thừa, không kéo tay méo, không gán timing chính xác."
+      ],
+      "limitations": null,
+      "negative_constraints": [
+        "Không làm ngón thừa, không kéo tay méo, không gán timing chính xác."
+      ],
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B005-001",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B005-001",
+      "source_video_ids": [
+        "V086"
+      ],
+      "failure_modes": [
+        "Không bịa sự kiện, không reset đạo cụ, không khẳng định tăng retention."
+      ],
+      "limitations": null,
+      "negative_constraints": [
+        "Không bịa sự kiện, không reset đạo cụ, không khẳng định tăng retention."
+      ],
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B005-002",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B005-002",
+      "source_video_ids": [
+        "V085",
+        "V087",
+        "V088",
+        "V091"
+      ],
+      "failure_modes": [
+        "Không nhân bản phản chiếu hoặc bịa thông số đèn, vật liệu."
+      ],
+      "limitations": null,
+      "negative_constraints": [
+        "Không nhân bản phản chiếu hoặc bịa thông số đèn, vật liệu."
+      ],
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B005-003",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B005-003",
+      "source_video_ids": [
+        "V090",
+        "V094"
+      ],
+      "failure_modes": [
+        "Không biến màu bằng morph thiếu chủ đích; không suy mặt khuất hoặc cùng SKU nếu chưa xác minh."
+      ],
+      "limitations": null,
+      "negative_constraints": [
+        "Không biến màu bằng morph thiếu chủ đích; không suy mặt khuất hoặc cùng SKU nếu chưa xác minh."
+      ],
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-R001-001",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-R001-001",
+      "source_video_ids": [
+        "V080",
+        "V074"
+      ],
+      "failure_modes": [
+        "Không đồng bộ mọi khớp, không đổi tay/nắm xuyên; không ép sải bước bằng nhau."
+      ],
+      "limitations": "Chưa tracking khớp/ID và beat; vùng cố định lẫn nền.",
+      "negative_constraints": null,
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-R001-002",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-R001-002",
+      "source_video_ids": [
+        "V047",
+        "V048",
+        "V054",
+        "V071",
+        "V072",
+        "V075",
+        "V081",
+        "V085",
+        "V086",
+        "V109",
+        "V117",
+        "V118",
+        "V125",
+        "V128"
+      ],
+      "failure_modes": [
+        "Không làm mọi lớp vải chuyển động cứng cùng nhau, không xuyên tay áo, không bịa hệ số vật liệu."
+      ],
+      "limitations": "Thiếu segmentation/pose và thông tin vật liệu; chưa đo lag tóc/vải đáng tin.",
+      "negative_constraints": null,
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-R001-003",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-R001-003",
+      "source_video_ids": [
+        "V080",
+        "V082",
+        "V045",
+        "V036",
+        "V123"
+      ],
+      "failure_modes": [
+        "Không gắn mọi ghosting là AI; không đếm overlap hai lần."
+      ],
+      "limitations": "Thiếu project dựng gốc, không xác minh AI hay hậu kỳ; V045 cần review vùng chuyên biệt.",
+      "negative_constraints": null,
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-R001-006",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-R001-006",
+      "source_video_ids": [
+        "V094",
+        "V084",
+        "V085",
+        "V087",
+        "V088",
+        "V090",
+        "V091",
+        "V101"
+      ],
+      "failure_modes": [
+        "Không nhân đôi người như thực thể ngoài gương, không đổi màu/pose phản chiếu."
+      ],
+      "limitations": "Thiếu calibration, plane segmentation và mẫu nước/kim loại đủ; chưa xác minh geometry 3D.",
+      "negative_constraints": null,
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-R001-007",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-R001-007",
+      "source_video_ids": [
+        "V085",
+        "V086",
+        "V087",
+        "V088",
+        "V091",
+        "V097",
+        "V098"
+      ],
+      "failure_modes": [
+        "Không foot slide, teleport, váy xuyên chân; không gán chân trụ khi khuất."
+      ],
+      "limitations": "Không pose/ground calibration; chân bị che; chưa có mẫu đủ cho mọi kiểu giày.",
+      "negative_constraints": null,
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-R001-008",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-R001-008",
+      "source_video_ids": [
+        "V094",
+        "V090",
+        "V071",
+        "V073",
+        "V006",
+        "V034"
+      ],
+      "failure_modes": [
+        "Không tự đổi màu giữa shot; không áp chi tiết biến thể khác."
+      ],
+      "limitations": "Chưa có catalog/SKU; không xác nhận cùng family thương mại.",
+      "negative_constraints": null,
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-R001-009",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-R001-009",
+      "source_video_ids": [
+        "V086",
+        "V080",
+        "V005",
+        "V006",
+        "V010",
+        "V101",
+        "V103"
+      ],
+      "failure_modes": [
+        "Không crowd clone, teleport hay nhìn camera đồng loạt, không giả sự kiện thật."
+      ],
+      "limitations": "Thiếu tracking danh tính liên tục, audio semantic; camera di chuyển.",
+      "negative_constraints": null,
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-R001-012",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-R001-012",
+      "source_video_ids": [
+        "V019",
+        "V025",
+        "V031",
+        "V032",
+        "V070",
+        "V083",
+        "V099"
+      ],
+      "failure_modes": [
+        "Không biến đổi cúc/đường may, tay xuyên vải, không bịa chất liệu/công năng."
+      ],
+      "limitations": "Chưa đo lực/độ rủ vật lý, chưa nghe Foley; mannequin chưa nghiên cứu sâu.",
+      "negative_constraints": null,
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-R001-013",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-R001-013",
+      "source_video_ids": [
+        "V029",
+        "V086",
+        "V080"
+      ],
+      "failure_modes": [
+        "Không coi vật lạ là retention tăng; không tạo hành động nguy hiểm hoặc gây hiểu lầm."
+      ],
+      "limitations": "Không eye tracking/retention; không quan sát trực tiếp cả 446 frame.",
+      "negative_constraints": null,
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B006-001",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B006-001",
+      "source_video_ids": [
+        "V098",
+        "V097"
+      ],
+      "failure_modes": [
+        "Không học gia tốc, bước chân hay vật lý vải xuyên điểm cắt."
+      ],
+      "limitations": "Quan sát mẫu; không xác minh nguồn độc lập hay render.",
+      "negative_constraints": null,
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B006-002",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B006-002",
+      "source_video_ids": [
+        "V099",
+        "V100",
+        "V101"
+      ],
+      "failure_modes": [
+        "Không để phụ kiện tự xuất hiện trong shot liên tục; không mặc định phụ kiện bán kèm SKU."
+      ],
+      "limitations": "Quan sát mẫu; không xác minh nguồn độc lập hay render.",
+      "negative_constraints": null,
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B007-001",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B007-001",
+      "source_video_ids": [
+        "V107",
+        "V112"
+      ],
+      "failure_modes": [
+        "Không sao chép nguyên xi nếu hạn chế khớp/vải; không dùng audio không quyền; không coi waveform khớp là đúng beat; không biến đổi SKU trong shot."
+      ],
+      "limitations": "Không biết kỹ thuật tạo nguồn; chưa có pose tracking hay beat xác minh; chưa render.",
+      "negative_constraints": null,
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B008-001",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B008-001",
+      "source_video_ids": [
+        "V123",
+        "V126"
+      ],
+      "failure_modes": [
+        "Không kéo dài chi; không thêm ngón; không che cổ áo lâu; không suy phối cảnh là biến dạng AI."
+      ],
+      "limitations": "Chưa render, chưa pose, SKU và nguồn độc lập chưa xác minh.",
+      "negative_constraints": null,
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "RISK-K-B008-002",
+      "kind": "KNOWN_RISK_OR_SOURCE_LIMIT",
+      "knowledge_id": "K-B008-002",
+      "source_video_ids": [
+        "V127",
+        "V129"
+      ],
+      "failure_modes": [
+        "Không hoán đổi hình in giữa SKU, không sửa logo/chữ từ nguồn mờ, không ép texture đứng yên khi vải biến dạng."
+      ],
+      "limitations": "Chưa render, chưa pose, SKU và nguồn độc lập chưa xác minh.",
+      "negative_constraints": null,
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false
+    },
+    {
+      "failure_id": "OBS-V098-E02",
+      "kind": "OBSERVED_SOURCE_ARTIFACT_OR_METHOD_LIMIT",
+      "status": "OBSERVED",
+      "veo_render_failure_verified": false,
+      "original_event": {
+        "event_id": "V098-E02",
+        "video_id": "V098",
+        "type": "EDIT_TRANSITION_CANDIDATE",
+        "timestamps": [
+          2.5,
+          2.625,
+          3.5,
+          3.625
+        ],
+        "observed_description": "Mặt trước → mặt sau → mặt trước thay đổi đột ngột giữa các mẫu; nghi cắt dựng, nguyên nhân chưa xác minh.",
+        "status": "OBSERVED",
+        "audio_sync": "UNKNOWN",
+        "notes": "8fps resampled approximate; MAD not ground truth"
+      },
+      "repair_rule": "Exclude from continuous biomechanics; diagnose cause only with evidence."
+    },
+    {
+      "failure_id": "OBS-V099-E02",
+      "kind": "OBSERVED_SOURCE_ARTIFACT_OR_METHOD_LIMIT",
+      "status": "OBSERVED",
+      "veo_render_failure_verified": false,
+      "original_event": {
+        "event_id": "V099-E02",
+        "video_id": "V099",
+        "type": "EDIT_TRANSITION_CANDIDATE",
+        "timestamps": [
+          6.625,
+          6.75,
+          6.8,
+          7.0
+        ],
+        "observed_description": "Mẫu 8fps chuyển từ mặc áo sang cầm áo; MAD frame gốc lớn tại 6.8s, điểm cắt ứng viên.",
+        "status": "OBSERVED",
+        "audio_sync": "UNKNOWN",
+        "notes": "8fps resampled approximate; MAD not ground truth"
+      },
+      "repair_rule": "Exclude from continuous biomechanics; diagnose cause only with evidence."
+    },
+    {
+      "failure_id": "OBS-V123-E02",
+      "kind": "OBSERVED_SOURCE_ARTIFACT_OR_METHOD_LIMIT",
+      "status": "OBSERVED",
+      "veo_render_failure_verified": false,
+      "original_event": {
+        "event_id": "V123-E02",
+        "video_id": "V123",
+        "type": "TRANSITION_ARTIFACT_CANDIDATE",
+        "timestamps": [
+          3.2,
+          3.2333333333333334,
+          3.2666666666666666,
+          3.3,
+          3.3333333333333335,
+          3.3666666666666667,
+          3.4,
+          3.433333333333333,
+          3.466666666666667,
+          3.5,
+          3.533333333333333,
+          3.566666666666667,
+          3.6,
+          3.6333333333333333,
+          3.6666666666666665,
+          3.7
+        ],
+        "observed_description": "Hình chồng khuôn mặt/đầu trong chuỗi 3.2–3.7s; không xác định nguyên nhân.",
+        "status": "OBSERVED",
+        "audio_sync": "UNKNOWN",
+        "evidence": "batch008_evidence/V123_focus.jpg"
+      },
+      "repair_rule": "Exclude from continuous biomechanics; diagnose cause only with evidence."
+    },
+    {
+      "failure_id": "OBS-V128-E02",
+      "kind": "OBSERVED_SOURCE_ARTIFACT_OR_METHOD_LIMIT",
+      "status": "OBSERVED",
+      "veo_render_failure_verified": false,
+      "original_event": {
+        "event_id": "V128-E02",
+        "video_id": "V128",
+        "type": "MATERIAL_ROI_LIMITATION",
+        "timestamps": [
+          4.5,
+          4.7,
+          4.9,
+          5.1,
+          5.3,
+          5.5,
+          5.7,
+          5.9,
+          6.1,
+          6.3,
+          6.5,
+          6.7,
+          6.9,
+          7.1,
+          7.3,
+          7.5,
+          7.7,
+          7.9,
+          8.1,
+          8.3,
+          8.5,
+          8.7
+        ],
+        "observed_description": "4.5–8.7s cử chỉ và xoay nhẹ; ROI nền P90 cao, phép đo vật liệu chưa tách được.",
+        "status": "OBSERVED",
+        "audio_sync": "UNKNOWN",
+        "evidence": "batch008_evidence/V128_focus.jpg"
+      },
+      "repair_rule": "Exclude from continuous biomechanics; diagnose cause only with evidence."
+    },
+    {
+      "failure_id": "MF-P001-001",
+      "kind": "TESTED_METHOD_FAILURE",
+      "status": "ANALYZED",
+      "veo_render_failure_verified": false,
+      "original_record": {
+        "failure_id": "MF-P001-001",
+        "tool": "GrabCut",
+        "source": "V019 1.0s",
+        "evidence": "production_evidence/V019_grabcut.jpg",
+        "observed": "mask bỏ sót tay áo",
+        "status": "FAIL_PRODUCT_MASK",
+        "root_cause": "ROI crop/màu nền tương tự là giả thuyết",
+        "repair": "Dùng reference nhiều góc, manual mask/segmentation model đã xác minh; không dùng mask này làm product lock."
+      }
+    },
+    {
+      "failure_id": "RISK-B009-001",
+      "kind": "SOURCE_CONTINUITY_RISK",
+      "status": "OBSERVED",
+      "veo_render_failure_verified": false,
+      "source_video_id": "V132",
+      "evidence_refs": [
+        "SOURCE_SNAPSHOT_B009.zip::batch009_evidence/V132_0.jpg",
+        "SOURCE_SNAPSHOT_B009.zip::batch009_evidence/V132_2.jpg",
+        "SOURCE_SNAPSHOT_B009.zip::batch009_evidence/V132_3.jpg",
+        "SOURCE_SNAPSHOT_B009.zip::batch009_evidence/V132_cut_focus_sequential.jpg"
+      ],
+      "observed": "V132: giày mũi tròn có nơ ở 5.515s, mũi nhọn hồng ở 24s và giày có dây ở cổ chân tại 41s. Năm điểm thay cảnh đã xác nhận bằng frame kề; không suy cùng take.",
+      "repair": "Separate takes, provide exact side/back and accessory references, re-render affected shot.",
+      "cause": "UNKNOWN"
+    },
+    {
+      "failure_id": "RISK-B010-001",
+      "kind": "DESIGN_RISK",
+      "status": "INFERRED",
+      "veo_render_failure_verified": false,
+      "source_video_ids": [
+        "V134",
+        "V139",
+        "V142",
+        "V147"
+      ],
+      "evidence_refs": [
+        "SOURCE_SNAPSHOT_B010.zip::batch010_evidence/V134.jpg",
+        "SOURCE_SNAPSHOT_B010.zip::batch010_evidence/V139.jpg",
+        "SOURCE_SNAPSHOT_B010.zip::batch010_evidence/V142.jpg",
+        "SOURCE_SNAPSHOT_B010.zip::batch010_evidence/V147.jpg"
+      ],
+      "observed": "V134 hiển thị áo đen/xám/kem/nâu và góc trước/sau; V139 và V142 có nếp chéo hoặc ngang khác nhau, V147 có nếp chéo và chi tiết tròn eo. Không xác minh cùng SKU.",
+      "repair": "Giảm số cue, bổ sung ảnh biến thể và tách shot; render lại phần lỗi.",
+      "cause": "UNKNOWN"
+    },
+    {
+      "failure_id": "RISK-B010-002",
+      "kind": "DESIGN_RISK",
+      "status": "INFERRED",
+      "veo_render_failure_verified": false,
+      "source_video_ids": [
+        "V137",
+        "V149"
+      ],
+      "evidence_refs": [
+        "SOURCE_SNAPSHOT_B010.zip::batch010_evidence/V137_focus.jpg",
+        "SOURCE_SNAPSHOT_B010.zip::batch010_evidence/V149_focus.jpg"
+      ],
+      "observed": "V137: hai tay gần môi 1.767–2s, lòng bàn tay mở 2.5–2.767s, một tay cao một tay thấp 3s. V149: nắm/ngón cái, hạ cổ tay, mở tay và bắt chéo 3–6s; lớp khoác thay đổi độ mở.",
+      "repair": "Giảm số cue, bổ sung ảnh biến thể và tách shot; render lại phần lỗi.",
+      "cause": "UNKNOWN"
+    },
+    {
+      "failure_id": "RISK-B011-001",
+      "kind": "DESIGN_RISK",
+      "status": "INFERRED",
+      "veo_render_failure_verified": false,
+      "source_video_ids": [
+        "V153"
+      ],
+      "evidence_refs": [
+        "SOURCE_SNAPSHOT_B011.zip::batch011_evidence/V153_focus.jpg"
+      ],
+      "observed": "V153 5.517–8.5s: chỉnh tóc, vật thể tiền cảnh che phần lớn ảnh tại 7.017s, xuất hiện lại với chữ phản chiếu. Không xác minh cú máy liên tục.",
+      "repair": "Giảm số cue, bổ sung ảnh biến thể và tách shot; render lại phần lỗi.",
+      "cause": "UNKNOWN"
+    },
+    {
+      "failure_id": "RISK-B011-002",
+      "kind": "DESIGN_RISK",
+      "status": "INFERRED",
+      "veo_render_failure_verified": false,
+      "source_video_ids": [
+        "V161"
+      ],
+      "evidence_refs": [
+        "SOURCE_SNAPSHOT_B011.zip::batch011_evidence/V161_focus.jpg"
+      ],
+      "observed": "V161 7–10s: hai người có cử chỉ gần cằm tương ứng, 8–8.77s tay khác nhau, 9.27s gần tương ứng, 9.77s khác pose.",
+      "repair": "Giảm số cue, bổ sung ảnh biến thể và tách shot; render lại phần lỗi.",
+      "cause": "UNKNOWN"
+    },
+    {
+      "failure_id": "RISK-B011-003",
+      "kind": "DESIGN_RISK",
+      "status": "INFERRED",
+      "veo_render_failure_verified": false,
+      "source_video_ids": [
+        "V158"
+      ],
+      "evidence_refs": [
+        "SOURCE_SNAPSHOT_B011.zip::batch011_evidence/V158_focus.jpg"
+      ],
+      "observed": "V158 3–3.77s khung ngón, 4–4.5s hạ tay, 4.77–6s cẳng tay ngang cao thấp; váy xếp ly.",
+      "repair": "Giảm số cue, bổ sung ảnh biến thể và tách shot; render lại phần lỗi.",
+      "cause": "UNKNOWN"
+    },
+    {
+      "failure_id": "RISK-B012-001",
+      "kind": "DESIGN_RISK",
+      "status": "INFERRED",
+      "veo_render_failure_verified": false,
+      "source_video_ids": [
+        "V171"
+      ],
+      "evidence_refs": [
+        "SOURCE_SNAPSHOT_B012.zip::batch012_evidence/V171_focus.jpg"
+      ],
+      "observed": "V171 5–6s nắm tay cạnh má; 6.267–6.5s ngón/bàn tay sát ống kính; 6.767–8s thu tay, khung rộng hơn, áo in hình hiện rõ. Không đo riêng camera.",
+      "repair": "Giảm số cue, bổ sung ảnh biến thể và tách shot; render lại phần lỗi.",
+      "cause": "UNKNOWN"
+    },
+    {
+      "failure_id": "RISK-B012-002",
+      "kind": "DESIGN_RISK",
+      "status": "INFERRED",
+      "veo_render_failure_verified": false,
+      "source_video_ids": [
+        "V172"
+      ],
+      "evidence_refs": [
+        "SOURCE_SNAPSHOT_B012.zip::batch012_evidence/V172_focus.jpg"
+      ],
+      "observed": "V172 4–4.267s ngón trỏ; 4.5–5.267s tay giao nhau; 5.5–7s luân phiên cổ tay gập và bàn tay mở, tay áo loe đổi hình dạng biểu kiến.",
+      "repair": "Giảm số cue, bổ sung ảnh biến thể và tách shot; render lại phần lỗi.",
+      "cause": "UNKNOWN"
+    },
+    {
+      "failure_id": "RISK-B013-001",
+      "kind": "DESIGN_RISK",
+      "status": "INFERRED",
+      "veo_render_failure_verified": false,
+      "source_video_ids": [
+        "V214",
+        "V228"
+      ],
+      "evidence_refs": [
+        "SOURCE_SNAPSHOT_B013.zip::batch013_evidence/V214_focus.jpg",
+        "SOURCE_SNAPSHOT_B013.zip::batch013_evidence/V228.jpg"
+      ],
+      "observed": "V214 9–12s hai người đứng lệch trước/sau; 10.767–11.5s mở bàn tay ở các độ cao khác nhau; V228 hai người tiến gần camera. Không đo lệch pha khớp.",
+      "repair": "Giảm số cue, bổ sung ảnh biến thể và tách shot; render lại phần lỗi.",
+      "cause": "UNKNOWN"
+    },
+    {
+      "failure_id": "RISK-B013-002",
+      "kind": "DESIGN_RISK",
+      "status": "INFERRED",
+      "veo_render_failure_verified": false,
+      "source_video_ids": [
+        "V246"
+      ],
+      "evidence_refs": [
+        "SOURCE_SNAPSHOT_B013.zip::batch013_evidence/V246_focus.jpg"
+      ],
+      "observed": "V246 6.052–7.043s áo xanh nhìn từ trên cao, cánh quạt che thân; 7.513s vùng hồng xuất hiện, 8.296s áo hồng lộ rõ. Không xác định kỹ thuật dựng chính xác.",
+      "repair": "Giảm số cue, bổ sung ảnh biến thể và tách shot; render lại phần lỗi.",
+      "cause": "UNKNOWN"
+    },
+    {
+      "failure_id": "RISK-B013-003",
+      "kind": "DESIGN_RISK",
+      "status": "INFERRED",
+      "veo_render_failure_verified": false,
+      "source_video_ids": [
+        "V303",
+        "V238",
+        "V251"
+      ],
+      "evidence_refs": [
+        "SOURCE_SNAPSHOT_B013.zip::batch013_evidence/V303_focus.jpg",
+        "SOURCE_SNAPSHOT_B013.zip::batch013_evidence/V238.jpg",
+        "SOURCE_SNAPSHOT_B013.zip::batch013_evidence/V251.jpg"
+      ],
+      "observed": "V303 6–6.5s tà váy trên mannequin; 6.767–8s tay giữ mép, 8.267–9s cận lớp hoa và lớp sáng. V238/V251 luân phiên mặc và treo.",
+      "repair": "Giảm số cue, bổ sung ảnh biến thể và tách shot; render lại phần lỗi.",
+      "cause": "UNKNOWN"
+    },
+    {
+      "failure_id": "RISK-B013-004",
+      "kind": "DESIGN_RISK",
+      "status": "INFERRED",
+      "veo_render_failure_verified": false,
+      "source_video_ids": [
+        "V242"
+      ],
+      "evidence_refs": [
+        "SOURCE_SNAPSHOT_B013.zip::batch013_evidence/V242.jpg"
+      ],
+      "observed": "V242 các mẫu 0–15s luân phiên chủ thể sáng và hình bóng tối trên cửa; chưa xác định bóng thực hay dựng.",
+      "repair": "Giảm số cue, bổ sung ảnh biến thể và tách shot; render lại phần lỗi.",
+      "cause": "UNKNOWN"
+    },
+    {
+      "failure_id": "RISK-B013-005",
+      "kind": "DESIGN_RISK",
+      "status": "INFERRED",
+      "veo_render_failure_verified": false,
+      "source_video_ids": [
+        "V296",
+        "V307"
+      ],
+      "evidence_refs": [
+        "SOURCE_SNAPSHOT_B013.zip::batch013_evidence/V296.jpg",
+        "SOURCE_SNAPSHOT_B013.zip::batch013_evidence/V307.jpg"
+      ],
+      "observed": "V296 cận mặt rồi toàn váy trong khu đông người, tà váy mở; V307 có người đi ngang và nhiều bộ đồ ở sảnh. Chưa có tracking hoặc retention.",
+      "repair": "Giảm số cue, bổ sung ảnh biến thể và tách shot; render lại phần lỗi.",
+      "cause": "UNKNOWN"
+    },
+    {
+      "failure_id": "RISK-B014-001",
+      "kind": "DESIGN_RISK",
+      "status": "INFERRED",
+      "veo_render_failure_verified": false,
+      "source_video_ids": [
+        "V321",
+        "V315",
+        "V342"
+      ],
+      "evidence_refs": [
+        "SOURCE_SNAPSHOT_B014.zip::batch014_evidence/V321_focus.jpg",
+        "SOURCE_SNAPSHOT_B014.zip::batch014_evidence/V315.jpg",
+        "SOURCE_SNAPSHOT_B014.zip::batch014_evidence/V342.jpg"
+      ],
+      "observed": "V321 5–8s: tay ngang vai, mắt/miệng đổi trạng thái; hạ tay; chỉ má luân phiên với ngón dựng, cười rồi chu môi. V315/V342 có cử chỉ tay và biểu cảm thay đổi.",
+      "repair": "Simplify cue, shorten clip, repair reference or split shot; controlled re-render.",
+      "cause": "UNKNOWN"
+    },
+    {
+      "failure_id": "RISK-B014-002",
+      "kind": "DESIGN_RISK",
+      "status": "INFERRED",
+      "veo_render_failure_verified": false,
+      "source_video_ids": [
+        "V340",
+        "V344",
+        "V311"
+      ],
+      "evidence_refs": [
+        "SOURCE_SNAPSHOT_B014.zip::batch014_evidence/V340_focus.jpg",
+        "SOURCE_SNAPSHOT_B014.zip::batch014_evidence/V344.jpg",
+        "SOURCE_SNAPSHOT_B014.zip::batch014_evidence/V311.jpg"
+      ],
+      "observed": "V340 3–6s: một rồi hai tim ngón gần camera, đổi cao thấp, mở lòng bàn tay và giao tay. V344/V311 có tay hướng trước.",
+      "repair": "Simplify cue, shorten clip, repair reference or split shot; controlled re-render.",
+      "cause": "UNKNOWN"
+    },
+    {
+      "failure_id": "RISK-B014-003",
+      "kind": "DESIGN_RISK",
+      "status": "INFERRED",
+      "veo_render_failure_verified": false,
+      "source_video_ids": [
+        "V316",
+        "V329",
+        "V337"
+      ],
+      "evidence_refs": [
+        "SOURCE_SNAPSHOT_B014.zip::batch014_evidence/V316_focus.jpg",
+        "SOURCE_SNAPSHOT_B014.zip::batch014_evidence/V329.jpg",
+        "SOURCE_SNAPSHOT_B014.zip::batch014_evidence/V337.jpg"
+      ],
+      "observed": "V316 6–9s: người trước che người sau, khung chuyển lên mái tại 7s rồi trở lại hai người; chưa xác định cắt hay camera liền. V329/V337 hai người khác vị trí và pose.",
+      "repair": "Simplify cue, shorten clip, repair reference or split shot; controlled re-render.",
+      "cause": "UNKNOWN"
+    },
+    {
+      "failure_id": "RISK-B014-004",
+      "kind": "DESIGN_RISK",
+      "status": "INFERRED",
+      "veo_render_failure_verified": false,
+      "source_video_ids": [
+        "V345",
+        "V321"
+      ],
+      "evidence_refs": [
+        "SOURCE_SNAPSHOT_B014.zip::batch014_evidence/V345_focus.jpg",
+        "SOURCE_SNAPSHOT_B014.zip::batch014_evidence/V321_focus.jpg"
+      ],
+      "observed": "V345 15–18s: giữ gấu bông, nhắm mắt, nâng cằm, nghiêng đầu, mặt lớn dần trong khung rồi chu môi. Không xác định phần camera/tiến thân.",
+      "repair": "Simplify cue, shorten clip, repair reference or split shot; controlled re-render.",
+      "cause": "UNKNOWN"
+    }
+  ],
+  "original_failure_library": {
+    "render_failures": [],
+    "method_failures": [
+      {
+        "failure_id": "MF-P001-001",
+        "tool": "GrabCut",
+        "source": "V019 1.0s",
+        "evidence": "production_evidence/V019_grabcut.jpg",
+        "observed": "mask bỏ sót tay áo",
+        "status": "FAIL_PRODUCT_MASK",
+        "root_cause": "ROI crop/màu nền tương tự là giả thuyết",
+        "repair": "Dùng reference nhiều góc, manual mask/segmentation model đã xác minh; không dùng mask này làm product lock."
+      }
+    ],
+    "root_cause_taxonomy": [
+      "PROMPT_AMBIGUITY",
+      "PROMPT_CONFLICT",
+      "EXCESSIVE_COMPLEXITY",
+      "REFERENCE_ERROR",
+      "PRODUCT_INFORMATION_MISSING",
+      "MOTION_CONTROL_LIMITATION",
+      "MODEL_LIMITATION",
+      "TEMPORAL_INCONSISTENCY",
+      "AUDIO_SYNC_ERROR",
+      "PHYSICS_ERROR",
+      "GENERATION_RANDOMNESS",
+      "UNKNOWN_CAUSE"
+    ]
+  },
+  "original_render_validation_log": {
+    "render_count": 0,
+    "entries": [],
+    "local_controls": [
+      {
+        "duration_target": 24,
+        "duration_probe": 24.0,
+        "frames_decoded": 720,
+        "expected_frames": 720,
+        "visual_cues": [
+          0.26666666666666666,
+          0.7333333333333333,
+          1.2666666666666666,
+          1.7333333333333334,
+          2.2666666666666666,
+          2.7333333333333334,
+          3.2666666666666666,
+          3.7333333333333334,
+          4.266666666666667,
+          4.733333333333333,
+          5.266666666666667,
+          5.733333333333333,
+          6.266666666666667,
+          6.733333333333333,
+          7.266666666666667,
+          7.733333333333333,
+          8.266666666666667,
+          8.733333333333333,
+          9.266666666666667,
+          9.733333333333333,
+          10.266666666666667,
+          10.733333333333333,
+          11.266666666666667,
+          11.733333333333333,
+          12.266666666666667,
+          12.733333333333333,
+          13.266666666666667,
+          13.733333333333333,
+          14.266666666666667,
+          14.733333333333333,
+          15.266666666666667,
+          15.733333333333333,
+          16.266666666666666,
+          16.733333333333334,
+          17.266666666666666,
+          17.733333333333334,
+          18.266666666666666,
+          18.733333333333334,
+          19.266666666666666,
+          19.733333333333334,
+          20.266666666666666,
+          20.733333333333334,
+          21.266666666666666,
+          21.733333333333334,
+          22.266666666666666,
+          22.733333333333334,
+          23.266666666666666,
+          23.733333333333334
+        ],
+        "audio_onsets": [
+          0.25002267573696146,
+          0.7500680272108844,
+          1.2500226757369615,
+          1.7500680272108844,
+          2.2500226757369615,
+          2.7500680272108844,
+          3.2500226757369615,
+          3.7500680272108844,
+          4.250022675736961,
+          4.750068027210884,
+          5.250022675736961,
+          5.750068027210884,
+          6.250022675736961,
+          6.750068027210884,
+          7.250022675736961,
+          7.750068027210884,
+          8.250022675736961,
+          8.750068027210885,
+          9.250022675736961,
+          9.750068027210885,
+          10.250022675736961,
+          10.750068027210885,
+          11.250022675736961,
+          11.750068027210885,
+          12.250022675736961,
+          12.750068027210885,
+          13.250022675736961,
+          13.750068027210885,
+          14.250022675736961,
+          14.750068027210885,
+          15.250022675736961,
+          15.750068027210885,
+          16.25002267573696,
+          16.750068027210883,
+          17.25002267573696,
+          17.750068027210883,
+          18.25002267573696,
+          18.750068027210883,
+          19.25002267573696,
+          19.750068027210883,
+          20.25002267573696,
+          20.750068027210883,
+          21.25002267573696,
+          21.750068027210883,
+          22.25002267573696,
+          22.750068027210883,
+          23.25002267573696,
+          23.750068027210883
+        ],
+        "median_abs_sync_ms": 16.689342403627627,
+        "max_abs_sync_ms": 16.73469387755233,
+        "pass": true,
+        "scope": "synthetic EDL and audio mux QA only, no AI render or dance"
+      },
+      {
+        "duration_target": 30,
+        "duration_probe": 30.0,
+        "frames_decoded": 900,
+        "expected_frames": 900,
+        "visual_cues": [
+          0.26666666666666666,
+          0.7333333333333333,
+          1.2666666666666666,
+          1.7333333333333334,
+          2.2666666666666666,
+          2.7333333333333334,
+          3.2666666666666666,
+          3.7333333333333334,
+          4.266666666666667,
+          4.733333333333333,
+          5.266666666666667,
+          5.733333333333333,
+          6.266666666666667,
+          6.733333333333333,
+          7.266666666666667,
+          7.733333333333333,
+          8.266666666666667,
+          8.733333333333333,
+          9.266666666666667,
+          9.733333333333333,
+          10.266666666666667,
+          10.733333333333333,
+          11.266666666666667,
+          11.733333333333333,
+          12.266666666666667,
+          12.733333333333333,
+          13.266666666666667,
+          13.733333333333333,
+          14.266666666666667,
+          14.733333333333333,
+          15.266666666666667,
+          15.733333333333333,
+          16.266666666666666,
+          16.733333333333334,
+          17.266666666666666,
+          17.733333333333334,
+          18.266666666666666,
+          18.733333333333334,
+          19.266666666666666,
+          19.733333333333334,
+          20.266666666666666,
+          20.733333333333334,
+          21.266666666666666,
+          21.733333333333334,
+          22.266666666666666,
+          22.733333333333334,
+          23.266666666666666,
+          23.733333333333334,
+          24.266666666666666,
+          24.733333333333334,
+          25.266666666666666,
+          25.733333333333334,
+          26.266666666666666,
+          26.733333333333334,
+          27.266666666666666,
+          27.733333333333334,
+          28.266666666666666,
+          28.733333333333334,
+          29.266666666666666,
+          29.733333333333334
+        ],
+        "audio_onsets": [
+          0.25002267573696146,
+          0.7500680272108844,
+          1.2500226757369615,
+          1.7500680272108844,
+          2.2500226757369615,
+          2.7500680272108844,
+          3.2500226757369615,
+          3.7500680272108844,
+          4.250022675736961,
+          4.750068027210884,
+          5.250022675736961,
+          5.750068027210884,
+          6.250022675736961,
+          6.750068027210884,
+          7.250022675736961,
+          7.750068027210884,
+          8.250022675736961,
+          8.750068027210885,
+          9.250022675736961,
+          9.750068027210885,
+          10.250022675736961,
+          10.750068027210885,
+          11.250022675736961,
+          11.750068027210885,
+          12.250022675736961,
+          12.750068027210885,
+          13.250022675736961,
+          13.750068027210885,
+          14.250022675736961,
+          14.750068027210885,
+          15.250022675736961,
+          15.750068027210885,
+          16.25002267573696,
+          16.750068027210883,
+          17.25002267573696,
+          17.750068027210883,
+          18.25002267573696,
+          18.750068027210883,
+          19.25002267573696,
+          19.750068027210883,
+          20.25002267573696,
+          20.750068027210883,
+          21.25002267573696,
+          21.750068027210883,
+          22.25002267573696,
+          22.750068027210883,
+          23.25002267573696,
+          23.750068027210883,
+          24.25002267573696,
+          24.750068027210883,
+          25.25002267573696,
+          25.750068027210883,
+          26.25002267573696,
+          26.750068027210883,
+          27.25002267573696,
+          27.750068027210883,
+          28.25002267573696,
+          28.750068027210883,
+          29.25002267573696,
+          29.750068027210883
+        ],
+        "median_abs_sync_ms": 16.689342403627627,
+        "max_abs_sync_ms": 16.73469387755233,
+        "pass": true,
+        "scope": "synthetic EDL and audio mux QA only, no AI render or dance"
+      }
+    ],
+    "note": "Local deterministic MP4 fixture is not AI generation and cannot validate T15/T16 render."
+  },
+  "verified_veo_failures": 0
+}

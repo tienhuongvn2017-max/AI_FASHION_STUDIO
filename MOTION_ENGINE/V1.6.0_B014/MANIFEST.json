@@ -1,0 +1,148 @@
+{
+  "version": "1.6.0",
+  "parent": "1.5.0",
+  "parent_manifest_sha256": "22cba28760dba65195c1a7a4712bb5a9fd34f2efc1520b5174185230e218266f",
+  "parent_knowledge_version": "B014.1-R001.1-P001.1",
+  "files": [
+    {
+      "path": "AUDIO_DNA.json",
+      "sha256": "147a59943bf626f9156442eea7702bf804799021582218a5e780730e77ce0bcf",
+      "bytes": 1055108
+    },
+    {
+      "path": "CAMERA_DNA.json",
+      "sha256": "b3c215df83fae6d65adbe70198480146471b51eecf12d96e0186d4449c8c61e2",
+      "bytes": 363168
+    },
+    {
+      "path": "CHARACTER_MOTION_BRIDGE_B014.json",
+      "sha256": "55c13ff04ad568e2ca375345f574601dbf9e5144d0cebfaf0042c778ba4be0e5",
+      "bytes": 5707
+    },
+    {
+      "path": "DISCOVERY.json",
+      "sha256": "6ac0cf2dfe44dda62f97752207175e85423377f36e29904a4f97f33174c84d37",
+      "bytes": 616420
+    },
+    {
+      "path": "DRIVE_UPLOAD_RECEIPT_V1_0.json",
+      "sha256": "193d07257b200750e7fb2d9f10c5730840c9b2913809499b034bef345af4dd97",
+      "bytes": 4098
+    },
+    {
+      "path": "EXPRESSION_DNA.json",
+      "sha256": "b31f39f23693d35d42e4f775730fbd1100beb06016fbefcd3e8ec4a873a88d02",
+      "bytes": 654344
+    },
+    {
+      "path": "MASTER_MOTION_FASHION.txt",
+      "sha256": "d0ebede3ceab837c29db0788fc5030a1717294503967d54ee21c3b240c33bc31",
+      "bytes": 18227
+    },
+    {
+      "path": "MOTION_COMBINATIONS.json",
+      "sha256": "f4955f9df95ed56a952f82c75840bb5551e7781e2ee48226ef32f4f546744814",
+      "bytes": 1000586
+    },
+    {
+      "path": "MOTION_DNA.json",
+      "sha256": "2e207a7db75ddf9d968c91c4fd4a7695f1c620e8b6eb1bda104a5c6c2f6e51d6",
+      "bytes": 3275396
+    },
+    {
+      "path": "MOTION_FAILURES.json",
+      "sha256": "a90995bde62d083121fc7d35e541779a95dbea5a174a6bd63a7efe45446775d5",
+      "bytes": 56082
+    },
+    {
+      "path": "README.md",
+      "sha256": "62eeedf99f7619fff9e8e1d97f1faa14ff3a80a1336010bb0d36da11e9ae9a61",
+      "bytes": 139
+    },
+    {
+      "path": "REGISTRY.json",
+      "sha256": "2ca32b16d18632731a4452697ec573534181bd64bba3877152ea0f54c6d15895",
+      "bytes": 1310546
+    },
+    {
+      "path": "RULE_PATCH_RP-MOTION-DNA-V1.0.txt",
+      "sha256": "44583118c7380a504d1584871bea2254541adb099d35d826c9deb70772303779",
+      "bytes": 904
+    },
+    {
+      "path": "RULE_PATCH_RP-MOTION-DNA-V1.1.txt",
+      "sha256": "982d26d2a5bada9233a949736f153bd5e25f0a1d7b40e797223c10f81a723ecd",
+      "bytes": 386
+    },
+    {
+      "path": "RULE_PATCH_RP-MOTION-DNA-V1.2.txt",
+      "sha256": "0829362484d98c7085e0097152f91111bc7e10a20b00adc62aaf3e1881b48a50",
+      "bytes": 316
+    },
+    {
+      "path": "RULE_PATCH_RP-MOTION-DNA-V1.3.txt",
+      "sha256": "9e279160ed9835942c010ced151fbba3a82e118cf4d2cbdc51aa25a90a97173f",
+      "bytes": 350
+    },
+    {
+      "path": "RULE_PATCH_RP-MOTION-DNA-V1.4.txt",
+      "sha256": "92a8ac2eb9d79a542e777b113244d8ff78fc69efb832f9423bfd6579fca9a573",
+      "bytes": 334
+    },
+    {
+      "path": "RULE_PATCH_RP-MOTION-DNA-V1.5.txt",
+      "sha256": "2afe6ffb7cfe25b9333ba03f2871ca9935024ead50629730b21b48e060e96a6e",
+      "bytes": 371
+    },
+    {
+      "path": "RULE_PATCH_RP-MOTION-DNA-V1.6.txt",
+      "sha256": "d6ea3fd055919002e7ab3ad1808e186cce8dfa53bee891028517c78a8c9eef0a",
+      "bytes": 435
+    },
+    {
+      "path": "SOURCE_SNAPSHOT_B008.zip",
+      "sha256": "59ad5c173dff45bdb2ea44af62f2aab2f3252852b0a9997082bd2507620429c0",
+      "bytes": 26535482
+    },
+    {
+      "path": "SOURCE_SNAPSHOT_B009.zip",
+      "sha256": "6b50275554c3100943bcc6a4672c37ba694a9cf1492078ef3a74d33c6657be7d",
+      "bytes": 27850350
+    },
+    {
+      "path": "SOURCE_SNAPSHOT_B010.zip",
+      "sha256": "6c6ff140cdf078dee03af2b1b89d7c028c356d1b83b196b8f497738ddac904f4",
+      "bytes": 30306132
+    },
+    {
+      "path": "SOURCE_SNAPSHOT_B011.zip",
+      "sha256": "9df28c244834b441c8c52f37a8f5d136c9c546674731af824a20d9bf8e1b8edb",
+      "bytes": 32827987
+    },
+    {
+      "path": "SOURCE_SNAPSHOT_B012.zip",
+      "sha256": "829087b94d4e813b91a924ed0c22f56293a2b4b447d3ec2c0a2beed21ba0eb38",
+      "bytes": 33994930
+    },
+    {
+      "path": "SOURCE_SNAPSHOT_B013.zip",
+      "sha256": "6b30c72852923dba3f6d7896de6923a62f00a5aa22d21bc8ef815280b32436c2",
+      "bytes": 43556913
+    },
+    {
+      "path": "SOURCE_SNAPSHOT_B014.zip",
+      "sha256": "6d0e246dab0b4048d04afc9c71c593477ad2a1044ebe23498e7bff9831ebc5ee",
+      "bytes": 48223551
+    },
+    {
+      "path": "SUPPORTING_EVIDENCE.zip",
+      "sha256": "39feb8aad8866ffd39d38152126e4ccf589d6238f2a0c74841137f1a7a3e95ec",
+      "bytes": 1350098
+    },
+    {
+      "path": "query_motion.py",
+      "sha256": "c670e309c7e843d701cae13961e3af079b324c2e7c499e535b8231ff5e29b93e",
+      "bytes": 3198
+    }
+  ]
+}
