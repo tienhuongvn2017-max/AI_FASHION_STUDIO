@@ -1,0 +1,234 @@
+{
+  "schema": "RAW_PRODUCTION_PACK_PILOT",
+  "version": "0.1",
+  "verification_token": "LOTUS-7319-BRAID",
+  "status": "DERIVED_SUBSET_NOT_CANONICAL",
+  "source_commit": "e0ffd37ac8e5ca535eb7708739154e0963671124",
+  "source_files": [
+    {
+      "path": "MOTION_ENGINE/R005_COMMON_DNA/COMMON_DNA.json",
+      "blob_sha": "9b887cc8b9ff68d06c7134084c89eb94826cb91d"
+    },
+    {
+      "path": "MOTION_ENGINE/V1.6.0_B014/MOTION_DNA.json",
+      "blob_sha": "94091807ed6926b99d1cf94aa974ea314cc57860"
+    },
+    {
+      "path": "MOTION_ENGINE/R004_QUANTITATIVE_DNA/QDNA_V316_V345.json",
+      "blob_sha": "571346c56821b9485322d6a78b5ef28cda9cfa36"
+    }
+  ],
+  "common": {
+    "id": "CDNA-R005-015",
+    "name": "FACE-FIRST: tay + mặt/hướng nhìn cùng mốc",
+    "evidence_status": "SOURCE_DESCRIPTIVE_NOT_PERFORMANCE_VALIDATED",
+    "source_count": 21,
+    "independent_source_count": null,
+    "evidence": {
+      "dense_source_count": 21,
+      "denominator": 23,
+      "note": "Đồng hiện ở ít nhất một mốc ghi nhận, không chứng minh tương quan động học liên tục."
+    },
+    "applicability": "Dance/gesture thấy mặt và tay.",
+    "production_rule": "Lấy một cue đồng thời cụ thể từ nguồn; thiết kế ảnh ở pose đó hoặc pose liền trước hợp lệ. Khi animate, duy trì cảm xúc trên mặt trong lúc tay diễn đạt, đổi sắc thái theo chuỗi cue đã chọn.",
+    "avoid": "Không ép lip sync, không xem tốc độ là charisma.",
+    "quality_gate": "Kiểm tra 0–2s mặt/tay đồng bộ ý đồ; đối chứng với biểu cảm trung tính.",
+    "cues": [
+      {
+        "video_id": "V321",
+        "dna": "DNA-V321-DENSE01",
+        "t": 5,
+        "cue": "hai tay gần vai, miệng cười nhẹ"
+      },
+      {
+        "video_id": "V321",
+        "dna": "DNA-V321-DENSE01",
+        "t": 5.266667,
+        "cue": "hai tay ngang vai, mắt nhìn xuống, miệng mở"
+      },
+      {
+        "video_id": "V321",
+        "dna": "DNA-V321-DENSE01",
+        "t": 5.5,
+        "cue": "hai tay ngang vai, mắt khép, miệng mở"
+      },
+      {
+        "video_id": "V321",
+        "dna": "DNA-V321-DENSE01",
+        "t": 5.766667,
+        "cue": "tay ngang vai, mắt mở, miệng mở"
+      },
+      {
+        "video_id": "V321",
+        "dna": "DNA-V321-DENSE01",
+        "t": 6,
+        "cue": "hai tay hạ và mở, nhìn trước"
+      },
+      {
+        "video_id": "V321",
+        "dna": "DNA-V321-DENSE01",
+        "t": 6.266667,
+        "cue": "tay nâng lại, cười nhẹ"
+      },
+      {
+        "video_id": "V321",
+        "dna": "DNA-V321-DENSE01",
+        "t": 6.5,
+        "cue": "hai ngón trỏ hướng má, cười"
+      },
+      {
+        "video_id": "V321",
+        "dna": "DNA-V321-DENSE01",
+        "t": 6.766667,
+        "cue": "hai ngón trỏ dựng cạnh má, nhắm một mắt"
+      },
+      {
+        "video_id": "V321",
+        "dna": "DNA-V321-DENSE01",
+        "t": 7,
+        "cue": "hai ngón trỏ hướng má, cười"
+      },
+      {
+        "video_id": "V321",
+        "dna": "DNA-V321-DENSE01",
+        "t": 7.266667,
+        "cue": "hai ngón trỏ dựng cạnh má, cười"
+      },
+      {
+        "video_id": "V321",
+        "dna": "DNA-V321-DENSE01",
+        "t": 7.5,
+        "cue": "hai ngón trỏ hướng vùng miệng, cười"
+      },
+      {
+        "video_id": "V321",
+        "dna": "DNA-V321-DENSE01",
+        "t": 7.766667,
+        "cue": "hai ngón trỏ cạnh má, miệng mở"
+      },
+      {
+        "video_id": "V321",
+        "dna": "DNA-V321-DENSE01",
+        "t": 8,
+        "cue": "hai ngón trỏ hướng má, chu môi"
+      }
+    ]
+  },
+  "motion": {
+    "id": "DNA-V321-DENSE01",
+    "source": "V321",
+    "source_timestamp": {
+      "sample_points_s": [
+        5,
+        5.266667,
+        5.5,
+        5.766667,
+        6,
+        6.266667,
+        6.5,
+        6.766667,
+        7,
+        7.266667,
+        7.5,
+        7.766667,
+        8
+      ],
+      "observed_span_s": [
+        5,
+        8
+      ],
+      "boundary_status": "CAP_PROP_POS_MSEC_SAMPLE_POINTS"
+    },
+    "initial_pose": {
+      "value": "Hai tay gần vai, miệng cười nhẹ",
+      "status": "OBSERVED"
+    },
+    "framing": {
+      "value": "Mẫu đại diện, khung thân/trang phục; xem evidence",
+      "status": "OBSERVED"
+    },
+    "adaptation_rules": [
+      "Lock approved identity and verified SKU; adapt body and movement.",
+      "Keep garment visible, simplify hands if holding prop.",
+      "Verify audio before beat cue."
+    ]
+  },
+  "qdna": {
+    "id": "Q-DNA-V321-DENSE01",
+    "parent": "DNA-V321-DENSE01",
+    "source": "V321",
+    "status": "MEASURED_IMAGE_SIGNAL_PARTIAL_ANATOMY",
+    "requested_span_s": [
+      5,
+      8
+    ],
+    "actual_sample_span_s": [
+      4.933333,
+      8
+    ],
+    "samples": 24,
+    "valid_flow_intervals": 23,
+    "flow_norm_per_s_p50_p90_quantiles_over_time": [
+      [
+        0.03213,
+        0.15756
+      ],
+      [
+        0.06494,
+        0.20751
+      ],
+      [
+        0.10211,
+        0.2932
+      ]
+    ],
+    "face_box_center_xy_width_height_top_left_quantiles": [
+      [
+        0.44643,
+        0.33706,
+        0.19841,
+        0.11161,
+        0.34524,
+        0.28125
+      ],
+      [
+        0.47024,
+        0.3404,
+        0.20238,
+        0.11384,
+        0.36905,
+        0.28348
+      ],
+      [
+        0.51191,
+        0.34933,
+        0.21032,
+        0.1183,
+        0.40873,
+        0.29018
+      ]
+    ],
+    "unmeasured": {
+      "pose_landmarks_2d": null,
+      "pose_3d": null,
+      "hand_landmarks": null,
+      "face_landmarks": null,
+      "gaze_direction": null,
+      "foot_contact": null,
+      "hair_cloth_segmentation": null,
+      "physical_units": null,
+      "verified_beat_map": null,
+      "motion_beat_error": null
+    }
+  },
+  "limits": [
+    "Flow is normalized image motion per second, not joint speed. Face bbox is not gaze or expression. Observed cue samples are not continuous tracking.",
+    "Only V321 span 5–8s, not full COMMON library. No verified beat map, no render or performance validation."
+  ],
+  "production": [
+    "Inspect actual image; preserve verified visible garment, identity, framing and background.",
+    "Use compatible face/hand cue only if visible and hands free. Adapt to actual pose; do not force wink or obstruct product.",
+    "Create standalone prompt with timed actions; distinguish source observations from design adaptations; no claim of exact reproduction.",
+    "If no image, do not claim image QC. No Google Drive. BACKGROUNDS and LOGS deferred."
+  ]
+}
