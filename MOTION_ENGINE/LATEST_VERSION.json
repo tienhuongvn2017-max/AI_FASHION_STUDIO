@@ -8,7 +8,7 @@
   "manifest_file_id": "10br5wPNNK9xHrSF8YgdZziwg2Mcv9xmq",
   "manifest_sha256_local": "c09fdbf04d44bf1b517c543f3b04a19fee45ce9e0345e32ef6d1a16982ca245c",
   "master_file_id": "1SdpXsZ7Imd0TuXlFj5mdfoKSqC4zj6LM",
-  "load_instruction": "Locate AI_FASHION_STUDIO by folder name. Read AI_READ_FIRST.txt, MASTER_FASHION, then folder_path/REGISTRY.json and active overlays by names; IDs/URLs are optional connector metadata only. Root motion files are historical V1.0. No runtime execution assumed. For both image planning and video prompt compilation, retrieve original semantic DNA and R004 quantitative companion by parent DNA_ID; consult QUANTITATIVE_COMPILER.txt. Never infer anatomical landmarks from image flow. Load R005.1 common layer before image and video planning; choose compatible common patterns, retrieve actual source cues + parent DNA + QDNA. Do not treat common as causal viral formula.",
+  "load_instruction": "Read RUNTIME_GITHUB.md, AI_READ_FIRST.txt and MASTER_FASHION.md from current GitHub commit; resolve active overlays by exact repository-relative paths. Locate AI_FASHION_STUDIO by folder name. Read AI_READ_FIRST.txt, MASTER_FASHION, then folder_path/REGISTRY.json and active overlays by names; IDs/URLs are optional connector metadata only. Root motion files are historical V1.0. No runtime execution assumed. For both image planning and video prompt compilation, retrieve original semantic DNA and R004 quantitative companion by parent DNA_ID; consult QUANTITATIVE_COMPILER.txt. Never infer anatomical landmarks from image flow. Load R005.1 common layer before image and video planning; choose compatible common patterns, retrieve actual source cues + parent DNA + QDNA. Do not treat common as causal viral formula.",
   "status": "UPLOADED_METADATA_VERIFIED",
   "render_validation": "NOT_RUN",
   "remote_content_checksum": "NOT_RUN",
@@ -45,5 +45,19 @@
     }
   ],
   "entrypoint_path": "AI_READ_FIRST.txt",
-  "character_registry_path": "CHARACTERS/CHARACTER_REGISTRY.json"
+  "character_registry_path": "CHARACTERS/CHARACTER_REGISTRY.json",
+  "runtime": {
+    "version": "R006.1",
+    "repository": "tienhuongvn2017-max/AI_FASHION_STUDIO",
+    "branch": "main",
+    "policy_path": "RUNTIME_GITHUB.md",
+    "project_instruction_path": "CHATGPT_PROJECT_INSTRUCTIONS.txt",
+    "retrieval": "EXACT_PATH_GITHUB_FIRST",
+    "modules": {
+      "AI_DOCS_COMPATIBILITY": "EXCLUDED",
+      "BACKGROUNDS": "DEFERRED_NONBLOCKING",
+      "LOGS": "DEFERRED_NONBLOCKING"
+    },
+    "drive_metadata": "HISTORICAL_ONLY"
+  }
 }

@@ -1,3 +1,5 @@
+GITHUB-FIRST R006.1 — ACTIVE: Read RUNTIME_GITHUB.md first. Its retrieval and deferred-module policy overrides all older Drive/BACKGROUNDS/LOGS requirements below. Knowledge and QC rules remain active.
+
 MASTER_FASHION — UNIVERSAL AI OPERATING GUIDE
 Update 2026-12-05 | R002.1–R002A.1 | Motion V1.6 + performance overlay | Character V3.1
 
@@ -44,8 +46,8 @@ When the user submits the generated fashion image and requests video motion, ins
 
 User may simply say “Tạo ảnh” with a product image or “Tạo prompt video” with a generated image. Execute the corresponding stage automatically. These rules override any earlier illustrative fill-in templates; templates remain internal compiler structures only. Preserve all other evidence and production rules.
 
-MANDATORY: SEARCH GOOGLE DRIVE BY FOLDER AND FILE NAME, NOT URL.
-Tìm thư mục AI_FASHION_STUDIO trong Google Drive bằng chức năng tìm kiếm hoặc liệt kê thư mục. Đọc AI_READ_FIRST.txt cùng cấp với MASTER_FASHION này trước khi tạo prompt. Các đường dẫn dưới đây là tên thư mục/tên file, tính từ AI_FASHION_STUDIO; không phải URL. Kiểm tra thư mục cha khi trùng tên. Không đọc bản BACKUP hoặc DO_NOT_LOAD như bản hiện hành. Nếu AI không có kết nối/quyền đọc Drive, báo file còn thiếu và yêu cầu người dùng cung cấp; không tuyên bố đã đọc.
+MANDATORY: GITHUB-FIRST EXACT PATH RETRIEVAL. See RUNTIME_GITHUB.md.
+Truy xuất repository tienhuongvn2017-max/AI_FASHION_STUDIO nhánh main bằng đường dẫn file chính xác. Đọc AI_READ_FIRST.txt cùng cấp với MASTER_FASHION này trước khi tạo prompt. Các đường dẫn dưới đây là tên thư mục/tên file, tính từ AI_FASHION_STUDIO; không phải URL. Kiểm tra thư mục cha khi trùng tên. Không đọc bản BACKUP hoặc DO_NOT_LOAD như bản hiện hành. Nếu AI không có kết nối/quyền đọc GitHub, báo file còn thiếu; không tuyên bố đã đọc.
 
 LOAD ORDER — THỨ TỰ NẠP DỮ LIỆU
 1. AI_READ_FIRST.txt — hướng dẫn tự chứa, quy trình, mẫu đầu ra.

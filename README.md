@@ -1,7 +1,5 @@
 # AI_FASHION_STUDIO
 
-Public multi-AI fashion production knowledge mirror. Original research and reference assets remain on Google Drive. This repository is being initialized; consult the published manifest for actual coverage. No source videos, personal production logs or unverified third-party reference imagery are published by default.
+GitHub-first fashion knowledge repository. Start with [RUNTIME_GITHUB.md](RUNTIME_GITHUB.md), [AI_READ_FIRST.txt](AI_READ_FIRST.txt), [MASTER_FASHION.md](MASTER_FASHION.md), and [current version pointer](MOTION_ENGINE/LATEST_VERSION.json). For ChatGPT project setup use [CHATGPT_PROJECT_INSTRUCTIONS.txt](CHATGPT_PROJECT_INSTRUCTIONS.txt).
 
-Raw base: https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/
-
-Native knowledge and image access are separate capabilities. An AI must verify actual retrieval and reference conditioning before claiming use. No prompt-only or performance validation is implied.
+BACKGROUNDS and LOGS are temporarily deferred, AI_DOCS_COMPATIBILITY excluded. Original research and historical assets may remain on Google Drive. Native knowledge retrieval and actual image conditioning are separate capabilities. No render or performance validation is implied. This repository is public; do not publish private assets or secrets.
