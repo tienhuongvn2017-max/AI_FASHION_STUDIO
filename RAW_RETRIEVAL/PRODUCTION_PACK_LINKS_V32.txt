@@ -1,0 +1,38 @@
+META AI V3.2 — DIRECT USER URL ONLY
+NATURAL_TOPS is default for ordinary upperwear; gesture/dance only if explicitly requested. V3.2 enforces style eligibility, motion economy and exact COMMON evidence. Selected subsets only, V3.2 untested. No automatic sync or retention claim.
+
+NATURAL_TOPS (12616 bytes)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_NATURAL_TOPS_V32.txt
+
+FASHION_GESTURE (15636 bytes)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_FASHION_GESTURE_V32.txt
+
+FASHION_DANCE (16342 bytes)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_FASHION_DANCE_V32.txt
+
+CATWALK (12546 bytes)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_CATWALK_V32.txt
+
+SOFT_FEMININE (14422 bytes)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_SOFT_FEMININE_V32.txt
+
+FACE_FIRST (16513 bytes)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_FACE_FIRST_V32.txt
+
+PRODUCT_SHOWCASE (12583 bytes)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_PRODUCT_SHOWCASE_V32.txt
+
+OUTDOOR_FASHION (12761 bytes)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_OUTDOOR_FASHION_V32.txt
+
+LIFESTYLE_FASHION (11962 bytes)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_LIFESTYLE_FASHION_V32.txt
+
+PRINTED_TOP_BAG (12109 bytes)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_PRINTED_TOP_BAG_V32.txt
+
+CARDIGAN_KNIT (14033 bytes)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_CARDIGAN_KNIT_V32.txt
+
+TOPS_AUTO (12627 bytes)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_TOPS_AUTO_V32.txt
