@@ -1,0 +1,77 @@
+RAW PRODUCTION PACK SOFT_FEMININE v3.1 | DERIVED SUBSET | NOT CANONICAL
+source_commit=285f678496debc9d3447664b7cd016acfd8d7e15
+verification_token=FASHION-SOFT_FEMININE-R31-1206
+SCOPE: Soft expressive performance, not static posing. Choose actual garment and pose fit; no default hem grip.
+V3.1 COMPILER — DESIGN ONLY. Inspect the actual image; lock visible garment, identity, scene, crop, camera, product zone and attachments. Hard visual defect=IMAGE_REPAIR_REQUIRED; unknown provenance=UNKNOWN. Classify starting pose, visible anatomy, free hands, rail/prop/support contact, accessories, goal. Rank by pose/contact/product compatibility before style; use compatible excerpts, not mandatory whole sequences. No default V131, hem grip, grin, wink, dance or palm display. If previous receipt supplied, avoid repeating an equally replaceable action; no global history claimed. If pack scope mismatches image, use compatible source excerpt only as DESIGN, report CROSS_CATEGORY_TRANSFER; never invent missing props; if none fits report NO_COMPATIBLE_RECORD.
+COMMON: one primary action arc + 1–2 compatible supporting motifs (expression/head/hand/body), anchored to actual source cue links below. Preserve actual source IDs/time; no fabricated COMMON links, no assigning exact t to coarse windows/order, no interpolation across cuts. Changes, excerpt joins and extensions are DESIGN, not measured choreography. Q flow normalized image displacement/s, not joint amplitude/speed or energy; bbox not gaze; no verified beat/anatomy or numeric generator control.
+CONTINUITY GATE: plan state of each hand (free/rail/prop/garment/other hand), body orientation, gaze and expression at start/end of each phase. Explicitly release before using occupied hand, recontact after release, and preserve true support; do not release essential balance support. Do not say hand stays attached while moving away. Prefer keeping supported hand in place and performing one-handed when feasible; no obligatory two-hand clasp. A turn must start from a different orientation; never turn toward lens again if already facing it. Side labels consistent; unknown side use screen or contact descriptor. At adjacent phases inherit prior end state. No arbitrary new actions just to fill time.
+PERFORMANCE GATE: exact opening frame; immediately after, by 0.5s a visible intentional action beyond breath/blink/weight shift alone. Face-visible: responsive expression/gaze, not fixed stare or frozen grin. 8s guideline: 0–2 opening, 2–4 development, 4–6 meaningful variation, 6–8 active resolution then settle; scale duration. No static filler >1s unless intentional detail hold or user-requested stillness. Do not repeat palm-open/clasp cycles as filler; recurring motif only when justified by choreography or product intent. Variation should change action purpose or body/face emphasis, not merely repeat same hand shape at a new height. Final move must be feasible from previous state. Preserve product focal zone, do not invent unseen detail, footwork outside frame, camera drift or new props. Natural environmental motion only if scene-compatible.
+SELF-AUDIT actual prompt, not labels: mentally trace both hand contact states and head/gaze across every boundary; check immediate action, distinct variation, real resolution, garment visibility, motion economy, source vs DESIGN. Quote opening/variation/finish intervals; receipt gives compact contact transitions (or continuous contact), changed/omitted cues, selected IDs/span, Q limits, pack token and source commit. Rewrite contradictions/repetition before DESIGN_QC_PASS; if unresolved DESIGN_QC_FAIL. PACK_READ_PASS only if complete; LIBRARY_SCOPE_SUBSET always. Standalone English VIDEO_PROMPT, no codes/placeholders. No image -> no final image QC. No Drive/extra URL needed; BACKGROUNDS/LOGS deferred. Render NOT_RUN.
+COMMON=MOTION_ENGINE/R005_COMMON_DNA/COMMON_DNA.json blob=9b887cc8b9ff68d06c7134084c89eb94826cb91d
+MOTION=MOTION_ENGINE/V1.6.0_B014/MOTION_DNA.json blob=94091807ed6926b99d1cf94aa974ea314cc57860
+
+RECORD DNA-V131-DENSE01 | Xoay về chính diện và nâng nhẹ vải
+category=dress,party_dress,fitted_dress; purpose=TRY_ON,PRODUCT_SHOWCASE; kind=SOURCE_SEQUENCE_REFINED; span=[0,3.5]; boundary=SAMPLED_NOT_EXACT_ACTION_BOUNDARY
+start={"value":"Nghiêng thân, nhìn về camera, tay thấp","status":"OBSERVED"}; frame={"value":"Đầu đến dưới hông; không thấy chân","status":"OBSERVED"}
+CUES: 0s:Nghiêng thân, nhìn về camera, tay thấp | 0.5s:Nghiêng bên, mắt hạ, tay ở đùi | 1s:Chính diện, hai tay thấp giữ vải | 1.5s:Hai tay nắm nhẹ hai bên vải, cười | 2s:Giữ vải bên hông, tay kia hạ | 2.5s:Chính diện, hai tay thấp, cười | 3s:Mắt hạ, giữ nhẹ hai bên vải | 3.5s:Mắt hạ, tay thả ra bên
+COMMON_CUE_LINKS: 004@1.5,2.5 | 005@0 | 015@1.5,2.5
+Q=Q-DNA-V131-DENSE01; span=[0,3.466667]; n=27; valid_flow=26; cuts=[]; flow_p50_p90_quantiles=[[0.01412,0.14913],[0.07392,0.22927],[0.15099,0.32494]]; status=MEASURED_IMAGE_SIGNAL_PARTIAL_ANATOMY; shard=QDNA_V106_V140.json
+
+RECORD DNA-V128-DENSE01 | Váy tầng: pose tay hông → cử chỉ ngang eo → xoay nhẹ → mở tay
+category=dress,layered_garment; purpose=FASHION_GESTURE,TRY_ON; kind=SOURCE_SEQUENCE_REFINED; span=[3,8.5]; boundary=SAMPLED_0.5S_NOT_EXACT_ACTION_BOUNDARY
+start={"value":"Hai tay hông, nhìn máy","status":"OBSERVED"}; frame={"value":"đầu đến phần váy, chân ngoài khung","status":"OBSERVED"}
+CUES: 3s:Hai tay hông, nhìn máy | 3.5s:Hai tay hông, giữ pose | 4s:Một tay bắt đầu mở ngang, tay kia thấp | 4.5s:Một tay ngang thấp trước eo, tay kia thấp | 5s:Hai lòng bàn tay mở trước thân | 5.5s:Hai tay gần nhau thấp trước eo | 6s:Thân xoay nhẹ, một tay ngang eo | 6.5s:Tay mở thấp trước thân, nhìn máy | 7s:Thân nghiêng, hai tay thấp chéo | 7.5s:Hai tay thấp hai bên, chính diện | 8s:Hai tay đưa ra một bên ở tầm ngực | 8.5s:Hai lòng bàn tay mở trước ngực, mắt khép
+COMMON_CUE_LINKS: 002@5,6.5,8.5 | 005@3,6.5 | 006@8.5 | 015@3,6.5,8.5
+Q=Q-DNA-V128-DENSE01; span=[2.933333,8.533333]; n=43; valid_flow=42; cuts=[]; flow_p50_p90_quantiles=[[0.01542,0.13143],[0.04022,0.22004],[0.08514,0.29132]]; status=MEASURED_IMAGE_SIGNAL_PARTIAL_ANATOMY; shard=QDNA_V106_V140.json
+
+RECORD DNA-V141-SAMPLE01 | Cardigan xám cài cúc — SAMPLE01
+category=cardigan; purpose=GESTURE_DANCE,PRODUCT_SHOWCASE; kind=SOURCE_EVENT_COARSE; span=[0,10.933333]; boundary=SAMPLED_NOT_EXACT
+start={"value":"Hai tay thấp","status":"OBSERVED"}; frame={"value":"Đầu đến phần váy","status":"OBSERVED"}
+CUES: 0s:Hai tay thấp | 1s:Tay hông, miệng mở | 2s:Tay hông, nhìn trước | 3s:Hai lòng bàn tay ngửa | 4s:Tay mở sang bên | 4.966667s:Hai tay thấp trước thân | 5.966667s:Tay thấp, cười | 6.966667s:Một ngón hướng trước | 7.966667s:Hai ngón trỏ sang bên | 8.933333s:Hai tay tạo hình gần cổ | 9.933333s:Hai bàn tay mở | 10.933333s:Một ngón gần thái dương
+COMMON_CUE_LINKS: 002@3,4,9.933333 | 004@5.966667
+Q=Q-DNA-V141-SAMPLE01; span=[0,10.933333]; n=83; valid_flow=82; cuts=[]; flow_p50_p90_quantiles=[[0.00644,0.04847],[0.01185,0.11952],[0.02141,0.19107]]; status=MEASURED_IMAGE_SIGNAL_PARTIAL_ANATOMY; shard=QDNA_V141_V175.json
+
+RECORD DNA-V137-DENSE01 | Áo khoác kem có mũ — DENSE01
+category=jacket; purpose=GESTURE_DANCE,PRODUCT_SHOWCASE; kind=SOURCE_SEQUENCE_REFINED; span=[1,4]; boundary=SAMPLED_NOT_EXACT
+start={"value":"Hai tay thấp, chính diện","status":"OBSERVED"}; frame={"value":"Đầu đến đùi","status":"OBSERVED"}
+CUES: 1s:Hai tay thấp, chính diện | 1.266667s:Tay thả thấp, nhìn trước | 1.5s:Nâng hai tay, miệng mở | 1.766667s:Hai tay gần môi | 2s:Hai tay gần môi | 2.266667s:Hai tay ngang cằm | 2.5s:Hai lòng bàn tay mở cạnh mặt | 2.766667s:Giữ hai lòng bàn tay mở | 3s:Một tay ngang vai, tay kia hạ cổ tay | 3.266667s:Một tay gần má, cười | 3.5s:Một tay ngang ngực, tay kia thấp | 3.766667s:Hai tay gần miệng và ngực | 4s:Hai tay trước ngực, cười
+COMMON_CUE_LINKS: 001@1.766667,2,2.5,3.266667,3.766667 | 002@2.5,2.766667 | 004@3.266667,4 | 015@1.266667,1.5,3.266667,4
+Q=Q-DNA-V137-DENSE01; span=[0.933333,4]; n=24; valid_flow=23; cuts=[]; flow_p50_p90_quantiles=[[0.0211,0.12497],[0.06061,0.23861],[0.09197,0.30473]]; status=MEASURED_IMAGE_SIGNAL_PARTIAL_ANATOMY; shard=QDNA_V106_V140.json
+
+RECORD DNA-V052-DENSE01 | Áo dài: khung cằm bất đối xứng → tay thấp → khung tay → chắp
+category=ao_dai; purpose=GESTURE_DANCE; kind=SOURCE_SEQUENCE_REFINED; span=[0,5.5]; boundary=SAMPLED_0.5S_NOT_EXACT_ACTION_BOUNDARY
+start={"value":"Một tay ngang dưới cằm, một tay dựng cạnh ngực, đầu nghiêng","status":"OBSERVED"}; frame={"value":"đầu đến tà áo phía trên; chân ngoài khung","status":"OBSERVED"}
+CUES: 0s:Một tay ngang dưới cằm, một tay dựng cạnh ngực, đầu nghiêng | 0.5s:Tay hạ, thân nghiêng, môi hơi tròn | 1s:Hai tay thấp, cười nhẹ | 1.5s:Tay thấp, chính diện | 2s:Hai tay tạo khung ngang và dựng trước ngực | 2.5s:Một tay ngang cạnh vai, một tay ngang trước ngực, môi mở | 3s:Lặp khung cằm bất đối xứng, đầu nghiêng | 3.5s:Một tay ngang trước ngực và một tay dựng gần mặt, mắt khép | 4s:Một tay gần thái dương, tay kia ngang dưới cằm | 4.5s:Hai tay vẫn tạo khung quanh mặt, cười | 5s:Đổi bên khung ngang, miệng mở | 5.5s:Hai lòng bàn tay chắp cạnh ngực, mắt khép
+COMMON_CUE_LINKS: 001@3.5,4.5 | 003@0,3 | 004@1,4.5 | 006@3.5,5.5 | 015@1,3.5,4.5,5.5
+Q=Q-DNA-V052-DENSE01; span=[0,5.466667]; n=42; valid_flow=41; cuts=[]; flow_p50_p90_quantiles=[[0.0322,0.17284],[0.0578,0.22916],[0.08907,0.29669]]; status=MEASURED_IMAGE_SIGNAL_PARTIAL_ANATOMY; shard=QDNA_V036_V070.json
+
+RECORD DNA-V170-SAMPLE01 | Áo dài tay sáng in chữ vàng — SAMPLE01
+category=printed_garment; purpose=GESTURE_DANCE,PRODUCT_SHOWCASE; kind=SOURCE_EVENT_COARSE; span=[0,9.1]; boundary=SAMPLED_NOT_EXACT
+start={"value":"Một lòng bàn tay mở, tay kia gấu","status":"OBSERVED"}; frame={"value":"Đầu đến đùi","status":"OBSERVED"}
+CUES: 0s:Một lòng bàn tay mở, tay kia gấu | 0.833333s:Một tay gần mắt | 1.666667s:Tay nâng nhẹ, mắt nhắm | 2.5s:Hai tay thấp mở | 3.333333s:Hai bàn tay mở hướng trước | 4.133333s:Hai tay thấp | 4.966667s:Hai tay nâng chỉ ngón | 5.8s:Hai tay mở ngang | 6.633333s:Hai tay chắp thấp | 7.466667s:Giữ tay chắp thấp | 8.266667s:Hai tay mở thấp | 9.1s:Một tay nâng, tay kia thấp
+COMMON_CUE_LINKS: 001@0.833333 | 002@0,3.333333,5.8,8.266667 | 006@1.666667
+Q=Q-DNA-V170-SAMPLE01; span=[0,9.066667]; n=69; valid_flow=68; cuts=[]; flow_p50_p90_quantiles=[[0.0273,0.16463],[0.06064,0.2473],[0.09843,0.34207]]; status=MEASURED_IMAGE_SIGNAL_PARTIAL_ANATOMY; shard=QDNA_V141_V175.json
+
+RECORD DNA-V309-SAMPLE01 | Áo dài tay hồng, quần short, mũ — SAMPLE01
+category=casual; purpose=PRODUCT_SHOWCASE; kind=SOURCE_EVENT_COARSE; span=[0,28.5]; boundary=APPROXIMATE_4HZ_GRID; ORDERED OBSERVATIONS, NO EXACT CUE TIME
+start={"value":"Tay thấp chính diện","status":"OBSERVED_COARSE"}; frame={"value":"Mẫu đại diện, khung thân/trang phục; xem evidence","status":"OBSERVED"}
+CUES: ordered/no exact time:Tay thấp chính diện | ordered/no exact time:nghiêng đầu | ordered/no exact time:quay lưng thấy hình in | ordered/no exact time:chỉnh mũ hai tay | ordered/no exact time:trở lại chính diện
+COMMON_CUE_LINKS: none exact in selected source. Motion/QDNA only; no fabricated motif link.
+Q=Q-DNA-V309-SAMPLE01; span=[0,28.533333]; n=215; valid_flow=214; cuts=[]; flow_p50_p90_quantiles=[[0.00538,0.04941],[0.01062,0.11725],[0.02808,0.22197]]; status=MEASURED_IMAGE_SIGNAL_PARTIAL_ANATOMY; shard=QDNA_V281_V315.json
+
+COMMON COMPONENT RULES (suffix NNN = CDNA-R005-NNN; exact cue links above identify observed source times; rules are DESIGN):
+004 cười: Chọn sắc thái cười phù hợp cá tính; chuyển giữa cười nhẹ và thư giãn theo cue thực tế.
+005 hướng nhìn camera: Dùng giao tiếp bằng mắt có chủ đích ở mốc quan sát; cho phép hướng nhìn rời lens rồi trở lại.
+015 FACE-FIRST: tay + mặt/hướng nhìn cùng mốc: Lấy một cue đồng thời cụ thể từ nguồn; thiết kế ảnh ở pose đó hoặc pose liền trước hợp lệ. Khi animate, duy trì cảm xúc trên mặt trong lúc tay diễn đạt, đổi sắc thái theo chuỗi cue đã chọn.
+002 lòng bàn tay mở: Mở lòng bàn tay hướng ngoài, ngang vai hoặc cạnh má rồi thu về; chọn vị trí từ cue nguồn.
+006 nhắm mắt/nháy mắt: Nếu nguồn có nhắm/nháy mắt, dùng ở điểm nhấn phù hợp, không lặp máy móc.
+001 tay gần mặt/đầu: Giữ tay gần má/cằm/đầu ở ngoài đường viền mặt, đổi bên hoặc hạ tay để lộ cổ áo; bắt đầu từ pose phù hợp.
+003 nghiêng/quay đầu: Nghiêng hoặc quay đầu nhỏ đồng thời đổi hướng nhìn; trở về hướng máy theo cue đã chọn.
+
+QDNA SOURCES:
+MOTION_ENGINE/R004_QUANTITATIVE_DNA/QDNA_V106_V140.json blob=530069ac9a7fdd43f509c7a860cf92a2156fa154
+MOTION_ENGINE/R004_QUANTITATIVE_DNA/QDNA_V141_V175.json blob=84cd6aaffe368c659d3643c10b94da676593e447
+MOTION_ENGINE/R004_QUANTITATIVE_DNA/QDNA_V036_V070.json blob=144e5fae5839acc78e4b2f007dfa57203cff53d4
+MOTION_ENGINE/R004_QUANTITATIVE_DNA/QDNA_V281_V315.json blob=05a2b63962954372e53f335c522c28f4fe0e9db1
+
+END OF PACK V3.1. Truncated -> LIMITED_RETRIEVAL. No actual image -> no final image QC. All source render/performance unvalidated.

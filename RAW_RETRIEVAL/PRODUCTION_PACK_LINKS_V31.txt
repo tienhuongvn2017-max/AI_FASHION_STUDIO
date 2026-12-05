@@ -1,0 +1,35 @@
+META AI V3.1 — DIRECT USER URL ONLY
+TOPS_AUTO is default for common upperwear images; specialized packs remain available. Do not assume automatic link follow. Source evidence unchanged; V3.1 adds continuity and motion economy. No automatic sync or render validation. All packs selected subsets, V3.1 untested in Meta AI.
+
+TOPS_AUTO (12111 bytes)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_TOPS_AUTO_V31.txt
+
+FASHION_GESTURE (15120 bytes)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_FASHION_GESTURE_V31.txt
+
+FASHION_DANCE (15826 bytes)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_FASHION_DANCE_V31.txt
+
+CATWALK (12030 bytes)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_CATWALK_V31.txt
+
+SOFT_FEMININE (13906 bytes)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_SOFT_FEMININE_V31.txt
+
+FACE_FIRST (15997 bytes)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_FACE_FIRST_V31.txt
+
+PRODUCT_SHOWCASE (12067 bytes)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_PRODUCT_SHOWCASE_V31.txt
+
+OUTDOOR_FASHION (12245 bytes)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_OUTDOOR_FASHION_V31.txt
+
+LIFESTYLE_FASHION (11446 bytes)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_LIFESTYLE_FASHION_V31.txt
+
+PRINTED_TOP_BAG (11593 bytes)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_PRINTED_TOP_BAG_V31.txt
+
+CARDIGAN_KNIT (13517 bytes)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_CARDIGAN_KNIT_V31.txt
