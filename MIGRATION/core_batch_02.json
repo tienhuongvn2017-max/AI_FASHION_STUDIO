@@ -1,0 +1,32 @@
+[
+  {
+    "path": "MOTION_ENGINE/R005_COMMON_DNA/COMMON_DNA.json",
+    "bytes": 668882,
+    "sha": "9b887cc8b9ff68d06c7134084c89eb94826cb91d"
+  },
+  {
+    "path": "MOTION_ENGINE/R005_COMMON_DNA/COMMON_DNA_REGISTRY.json",
+    "bytes": 41693,
+    "sha": "b54d48d993bb6347e4fedb539be86a7fea9f4ac1"
+  },
+  {
+    "path": "MOTION_ENGINE/R005_COMMON_DNA/COMMON_COMPILER.txt",
+    "bytes": 3776,
+    "sha": "c120359adfe29c2445eee8d9cb46bc0463a19b42"
+  },
+  {
+    "path": "MOTION_ENGINE/R004_QUANTITATIVE_DNA/QUANTITATIVE_COMPILER.txt",
+    "bytes": 5602,
+    "sha": "ed3fac847c20d0846ee5ff7574a07ebbd46adc3f"
+  },
+  {
+    "path": "MOTION_ENGINE/R002_FACE_FIRST_INSTANT_HOOK/PERFORMANCE_COMPILER.txt",
+    "bytes": 5148,
+    "sha": "55e293fb4e83fc49e9e738af16e5281d4fbf9d5c"
+  },
+  {
+    "path": "CHARACTERS/MASTER_CHARACTER.txt",
+    "bytes": 4950,
+    "sha": "df7168c0586da489f2d8a2ea7c60df0211d31bdd"
+  }
+]
