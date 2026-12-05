@@ -1,0 +1,123 @@
+{
+  "schema": "RAW_PRODUCTION_PACK_MANIFEST",
+  "version": "2.0",
+  "pack_parent_commit": "103d31bb0bf9a4a9c028b199c464eb07663c4f9f",
+  "source_commit": "656f815bd0b0e5fb860d13e0c70d596a5d5bc327",
+  "source_common_blob": "9b887cc8b9ff68d06c7134084c89eb94826cb91d",
+  "source_motion_blob": "94091807ed6926b99d1cf94aa974ea314cc57860",
+  "performance_rule_source": {
+    "path": "MOTION_ENGINE/R002_FACE_FIRST_INSTANT_HOOK/PERFORMANCE_COMPILER.txt",
+    "blob": "55e293fb4e83fc49e9e738af16e5281d4fbf9d5c"
+  },
+  "canonical": false,
+  "coverage": "SELECTED_SUBSET_ONLY",
+  "meta_ai_status": "V1_SOFT_FEMININE_READ_AND_PROMPT_REPORTED; V2_NOT_TESTED",
+  "render_status": "NOT_RUN",
+  "sync": "MANUAL_VERSIONED_REBUILD",
+  "packs": [
+    {
+      "name": "FASHION_GESTURE",
+      "path": "RAW_RETRIEVAL/PACK_FASHION_GESTURE_V2.txt",
+      "url": "https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_FASHION_GESTURE_V2.txt",
+      "bytes": 9797,
+      "v1_blob": "3bea1be79eb52ef1d3c95cb46c7c31bbbe3917d2",
+      "records": [
+        "DNA-V124-DENSE01",
+        "DNA-V122-DENSE01",
+        "DNA-V104-DENSE01"
+      ],
+      "record_section_unchanged": true
+    },
+    {
+      "name": "FASHION_DANCE",
+      "path": "RAW_RETRIEVAL/PACK_FASHION_DANCE_V2.txt",
+      "url": "https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_FASHION_DANCE_V2.txt",
+      "bytes": 9799,
+      "v1_blob": "2041213710973510531d8a0771b3319ced32f9e9",
+      "records": [
+        "DNA-V037-DENSE01",
+        "DNA-V076-DENSE01",
+        "DNA-V128-DENSE01"
+      ],
+      "record_section_unchanged": true
+    },
+    {
+      "name": "CATWALK",
+      "path": "RAW_RETRIEVAL/PACK_CATWALK_V2.txt",
+      "url": "https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_CATWALK_V2.txt",
+      "bytes": 8835,
+      "v1_blob": "c9de935eaaeb0b2d8477135330b289f248fcff14",
+      "records": [
+        "DNA-V132-DENSE02",
+        "DNA-V132-DENSE01",
+        "DNA-V085-E01"
+      ],
+      "record_section_unchanged": true
+    },
+    {
+      "name": "SOFT_FEMININE",
+      "path": "RAW_RETRIEVAL/PACK_SOFT_FEMININE_V2.txt",
+      "url": "https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_SOFT_FEMININE_V2.txt",
+      "bytes": 9740,
+      "v1_blob": "eefc66f3778fbcc722dd8efe246b8da0834eadde",
+      "records": [
+        "DNA-V131-DENSE01",
+        "DNA-V128-DENSE01",
+        "DNA-V321-DENSE01"
+      ],
+      "record_section_unchanged": true
+    },
+    {
+      "name": "FACE_FIRST",
+      "path": "RAW_RETRIEVAL/PACK_FACE_FIRST_V2.txt",
+      "url": "https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_FACE_FIRST_V2.txt",
+      "bytes": 9991,
+      "v1_blob": "4c779c3e1b44aef648bc90108792b732271cbe8c",
+      "records": [
+        "DNA-V321-DENSE01",
+        "DNA-V003-DENSE01",
+        "DNA-V104-DENSE01"
+      ],
+      "record_section_unchanged": true
+    },
+    {
+      "name": "PRODUCT_SHOWCASE",
+      "path": "RAW_RETRIEVAL/PACK_PRODUCT_SHOWCASE_V2.txt",
+      "url": "https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_PRODUCT_SHOWCASE_V2.txt",
+      "bytes": 8699,
+      "v1_blob": "ea7d9b62ccc3ec49fa7be1aef10f9944dcc7fb58",
+      "records": [
+        "DNA-V132-DENSE03",
+        "DNA-V131-DENSE01",
+        "DNA-V008-E01"
+      ],
+      "record_section_unchanged": true
+    },
+    {
+      "name": "OUTDOOR_FASHION",
+      "path": "RAW_RETRIEVAL/PACK_OUTDOOR_FASHION_V2.txt",
+      "url": "https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_OUTDOOR_FASHION_V2.txt",
+      "bytes": 8704,
+      "v1_blob": "c81ef3a146e7cc491d39a99b9b1a842b9b449e0a",
+      "records": [
+        "DNA-V030-E02",
+        "DNA-V005-E01",
+        "DNA-V128-DENSE01"
+      ],
+      "record_section_unchanged": true
+    },
+    {
+      "name": "LIFESTYLE_FASHION",
+      "path": "RAW_RETRIEVAL/PACK_LIFESTYLE_FASHION_V2.txt",
+      "url": "https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_LIFESTYLE_FASHION_V2.txt",
+      "bytes": 8172,
+      "v1_blob": "3e7ce631e6bc3ee5c4e347480e67bd7d987bb775",
+      "records": [
+        "DNA-V029-E02",
+        "DNA-V030-E02",
+        "DNA-V131-DENSE01"
+      ],
+      "record_section_unchanged": true
+    }
+  ]
+}

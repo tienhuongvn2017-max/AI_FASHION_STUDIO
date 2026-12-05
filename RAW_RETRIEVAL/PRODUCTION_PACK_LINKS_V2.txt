@@ -1,0 +1,26 @@
+RAW PRODUCTION PACKS V2.0 — PERFORMANCE INTELLIGENCE
+Paste ONE full URL directly in Meta AI with the actual image and request. Automatic follow failed in tests. V2 adds full-duration design and self-audit; same original source records as V1. No canonical evidence changed. New V2 not yet tested in Meta AI. No automatic sync; rebuild when canonical source changes.
+
+FASHION_GESTURE (9797 bytes)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_FASHION_GESTURE_V2.txt
+
+FASHION_DANCE (9799 bytes)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_FASHION_DANCE_V2.txt
+
+CATWALK (8835 bytes)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_CATWALK_V2.txt
+
+SOFT_FEMININE (9740 bytes)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_SOFT_FEMININE_V2.txt
+
+FACE_FIRST (9991 bytes)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_FACE_FIRST_V2.txt
+
+PRODUCT_SHOWCASE (8699 bytes)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_PRODUCT_SHOWCASE_V2.txt
+
+OUTDOOR_FASHION (8704 bytes)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_OUTDOOR_FASHION_V2.txt
+
+LIFESTYLE_FASHION (8172 bytes)
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PACK_LIFESTYLE_FASHION_V2.txt
