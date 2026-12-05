@@ -1,0 +1,159 @@
+{
+  "version": "3.0.0",
+  "tests": [
+    {
+      "id": "CHAR-T01",
+      "target": "expression and eye contact",
+      "status": "NOT_RUN",
+      "compare": "neutral vs eye contact + expressive cues; isolate variables in subsequent tests"
+    },
+    {
+      "id": "CHAR-T02",
+      "target": "body identity and SKU fidelity",
+      "status": "NOT_RUN",
+      "compare": "reference anchor vs anchor+explicit shape lock, same tool/config",
+      "acceptance": "no visual body morph, SKU features match, no added details"
+    },
+    {
+      "id": "CHAR-T03",
+      "target": "accessory stability",
+      "status": "NOT_RUN",
+      "compare": "same identity/pose, one accessory absent vs present; evaluate across frames"
+    },
+    {
+      "id": "CHAR-T04",
+      "target": "duo identity",
+      "status": "NOT_RUN",
+      "compare": "separate identity anchors and blocking vs combined descriptions",
+      "acceptance": "no face or outfit swap"
+    },
+    {
+      "id": "CHAR-T05",
+      "target": "top/bottom framing",
+      "status": "NOT_RUN",
+      "compare": "generic full-body vs product-specific framing, match other factors",
+      "acceptance": "clear target garment, no cropping vital details"
+    },
+    {
+      "id": "CHAR-T06",
+      "target": "mature and plus-size sheet",
+      "status": "NEEDS_REFERENCE",
+      "acceptance": "all four views match same age appearance/body; no slimming; one identity; distinct from existing"
+    },
+    {
+      "id": "CAST-T01",
+      "target": "6–8s face and gaze",
+      "status": "NEEDS_REFERENCE",
+      "acceptance": "No identity switch, natural blink, varied smile, direct gaze then release, no mouth/eye deformation.",
+      "candidates": [
+        "MODEL_007",
+        "MODEL_008",
+        "MODEL_009",
+        "MODEL_010",
+        "MODEL_011",
+        "MODEL_012"
+      ]
+    },
+    {
+      "id": "CAST-T02",
+      "target": "6–8s hand gesture",
+      "status": "NEEDS_REFERENCE",
+      "acceptance": "One short source motif; correct visible hands and fingers, no face occlusion lasting across product reveal.",
+      "candidates": [
+        "MODEL_007",
+        "MODEL_008",
+        "MODEL_009",
+        "MODEL_010",
+        "MODEL_011",
+        "MODEL_012"
+      ]
+    },
+    {
+      "id": "CAST-T03",
+      "target": "6–8s fit and full-body walk/turn",
+      "status": "NEEDS_REFERENCE",
+      "acceptance": "Body shape retained, verified SKU, front and side, feet contact plausible; no slimming or stretched limbs.",
+      "candidates": [
+        "MODEL_007",
+        "MODEL_008",
+        "MODEL_009",
+        "MODEL_010",
+        "MODEL_011",
+        "MODEL_012"
+      ]
+    },
+    {
+      "id": "CAST-T04",
+      "target": "accessory on/off A/B",
+      "status": "NOT_RUN",
+      "acceptance": "Same reference and garment, one accessory only; count, position, attachment stable.",
+      "candidates": [
+        "MODEL_007",
+        "MODEL_008",
+        "MODEL_009",
+        "MODEL_010",
+        "MODEL_011",
+        "MODEL_012"
+      ]
+    },
+    {
+      "id": "CAST-T05",
+      "target": "duo or group",
+      "status": "NOT_RUN",
+      "acceptance": "Separate IDs, no face/clothing swaps, no limb intersections, product visible.",
+      "candidates": [
+        "MODEL_007",
+        "MODEL_008",
+        "MODEL_009",
+        "MODEL_010",
+        "MODEL_011",
+        "MODEL_012"
+      ]
+    }
+  ],
+  "casting_pool": {
+    "ids": [
+      "MODEL_013",
+      "MODEL_014",
+      "MODEL_015",
+      "MODEL_016",
+      "MODEL_017",
+      "MODEL_018",
+      "MODEL_019",
+      "MODEL_020",
+      "MODEL_021",
+      "MODEL_022",
+      "MODEL_023",
+      "MODEL_024",
+      "MODEL_025",
+      "MODEL_026",
+      "MODEL_027",
+      "MODEL_028",
+      "MODEL_029",
+      "MODEL_030",
+      "MODEL_031",
+      "MODEL_032",
+      "MODEL_033",
+      "MODEL_034",
+      "MODEL_035",
+      "MODEL_036",
+      "MODEL_037",
+      "MODEL_038",
+      "MODEL_039",
+      "MODEL_040",
+      "MODEL_041",
+      "MODEL_042",
+      "MODEL_043",
+      "MODEL_044",
+      "MODEL_045",
+      "MODEL_046",
+      "MODEL_047",
+      "MODEL_048",
+      "MODEL_049",
+      "MODEL_050"
+    ],
+    "status": "NOT_RUN",
+    "next": "023–050 standalone portrait, then all full sheets; CAST-T01/T03 before T02/T04/T05",
+    "render_validated": 0
+  }
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "path": "CHARACTERS/MANIFEST.json",
+    "sha": "2539ab3f2184f171fe4a8086db631da08644faa8",
+    "bytes": 19377
+  },
+  {
+    "path": "CHARACTERS/CHARACTER_MOTION_BRIDGE_B014.json",
+    "sha": "31fee9fb7465ec018752abe1e216f9686437cc91",
+    "bytes": 5707
+  },
+  {
+    "path": "CHARACTERS/EXPERIMENT_BACKLOG.json",
+    "sha": "033aeda929eea60b15fd62d695a929aa5fc7e85f",
+    "bytes": 4283
+  },
+  {
+    "path": "CHARACTERS/CASTING_AND_TEST_PROTOCOL.json",
+    "sha": "64c12852c3369852d0b2b0ed51c5cf24bc269ff1",
+    "bytes": 3077
+  },
+  {
+    "path": "CHARACTERS/ACCESSORY_INTELLIGENCE.json",
+    "sha": "ab56f4f7a293199b1a0088d634e99aa82afdbb7b",
+    "bytes": 1902
+  },
+  {
+    "path": "CHARACTERS/DUO_GROUP_PRESETS.json",
+    "sha": "8c7522c4a016409bd9e0809b76a8d318b2e4aecd",
+    "bytes": 1623
+  },
+  {
+    "path": "CHARACTERS/PRODUCT_CHARACTER_MATCHER.json",
+    "sha": "504b0613d9849d763f747ac7f49b73f280eb780a",
+    "bytes": 2361
+  },
+  {
+    "path": "CHARACTERS/NONVERBAL_COMMUNICATION.json",
+    "sha": "68acabf6eb6d347c7991fb5cc739d3cf09c242e8",
+    "bytes": 12367
+  }
+]

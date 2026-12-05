@@ -1,0 +1,66 @@
+{
+  "version": "2.0.0",
+  "presets": [
+    {
+      "id": "DUO01",
+      "role": "bestie contrast",
+      "characters": [
+        "MODEL_001",
+        "MODEL_006"
+      ],
+      "dna": [
+        "DNA-V214-DENSE01",
+        "DNA-V161-DENSE01"
+      ],
+      "blocking": "staggered side-by-side, separate product zones; camera visible to both",
+      "status": "DESIGNED_NOT_RUN"
+    },
+    {
+      "id": "DUO02",
+      "role": "same product different size",
+      "characters": [
+        "MODEL_006",
+        "MODEL_007"
+      ],
+      "dna": [
+        "DNA-V214-DENSE01"
+      ],
+      "blocking": "each wears confirmed correct variant/size, equal framing, no ranking by body",
+      "status": "NEEDS_REFERENCE"
+    },
+    {
+      "id": "DUO03",
+      "role": "couple coordinated",
+      "characters": [
+        "MODEL_006",
+        "MODEL_009"
+      ],
+      "dna": [
+        "DNA-V214-DENSE01"
+      ],
+      "blocking": "independent identity, clothing and motion; no hand contact until tested",
+      "status": "NEEDS_REFERENCE"
+    },
+    {
+      "id": "DUO04",
+      "role": "intergenerational styling",
+      "characters": [
+        "MODEL_001",
+        "MODEL_008"
+      ],
+      "dna": [
+        "DNA-V161-DENSE01"
+      ],
+      "blocking": "same rhythm or alternate lead, choose independent preferred energy, no age stereotypes",
+      "status": "NEEDS_REFERENCE"
+    }
+  ],
+  "quality_gate": [
+    "same number of people throughout",
+    "no face/body/garment swaps",
+    "no intersecting limbs",
+    "no accidental accessory transfer",
+    "product area clear per role",
+    "audio cue only when verified"
+  ]
+}

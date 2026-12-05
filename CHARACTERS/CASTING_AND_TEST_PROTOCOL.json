@@ -1,0 +1,73 @@
+{
+  "version": "2.1.0",
+  "status": "DESIGNED_NOT_RENDER_TESTED",
+  "stages": [
+    {
+      "stage": "CASTING_CANDIDATE",
+      "gate": "Distinct visible face, target age/body visually plausible; not actual measurements; no known identity copied."
+    },
+    {
+      "stage": "SHEET_READY",
+      "gate": "Same identity and body across high-resolution front, three-quarter, side, rear and expressions; verify actual SKU fit separately."
+    },
+    {
+      "stage": "RENDER_TESTED",
+      "gate": "Actual tool/model and output registered, with same reference and controls."
+    },
+    {
+      "stage": "RENDER_VALIDATED",
+      "gate": "Pass identity, product, anatomy and continuity gates in two or more independent takes for specified scenario; not general validation."
+    },
+    {
+      "stage": "ARCHIVED",
+      "gate": "Repeated failure after targeted repair or user rejection; retain evidence, mark ineligible; replacement gets new ID."
+    }
+  ],
+  "tests": [
+    {
+      "id": "CAST-T01",
+      "scenario": "6–8s face and gaze",
+      "criteria": "No identity switch, natural blink, varied smile, direct gaze then release, no mouth/eye deformation."
+    },
+    {
+      "id": "CAST-T02",
+      "scenario": "6–8s hand gesture",
+      "criteria": "One short source motif; correct visible hands and fingers, no face occlusion lasting across product reveal."
+    },
+    {
+      "id": "CAST-T03",
+      "scenario": "6–8s fit and full-body walk/turn",
+      "criteria": "Body shape retained, verified SKU, front and side, feet contact plausible; no slimming or stretched limbs."
+    },
+    {
+      "id": "CAST-T04",
+      "scenario": "accessory on/off A/B",
+      "criteria": "Same reference and garment, one accessory only; count, position, attachment stable."
+    },
+    {
+      "id": "CAST-T05",
+      "scenario": "duo or group",
+      "criteria": "Separate IDs, no face/clothing swaps, no limb intersections, product visible."
+    }
+  ],
+  "test_control": "Use same tool/version, duration, seed if available, reference and prompt except one variable; log each take. Two takes per condition initial design; expand if variable. No performance claim from render.",
+  "critical_failures": [
+    "identity swap",
+    "body size morph",
+    "SKU details wrong",
+    "anatomy errors",
+    "accessory hallucination",
+    "unintended extra people"
+  ],
+  "ranking": "No universal attractiveness index. Compare audience warmth, distinctiveness, visual consistency, actual fit and task-specific performance separately. Score only after evidence; 0–2 per applicable quality dimension with critical-fail override. Record reviewer and uncertainty.",
+  "remaining_gaps": [
+    "55+ mature female",
+    "second plus-size with different proportions",
+    "adult male 40–50",
+    "tall straight silhouette",
+    "warm medium skin tone and diverse face shapes",
+    "dedicated áo dài character",
+    "more menswear body types"
+  ],
+  "source_context": "Motion V1.5, 308 videos and 435 DNA per source registry; user selected high-view samples, not controlled causal evidence."
+}

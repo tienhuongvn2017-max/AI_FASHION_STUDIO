@@ -1,0 +1,87 @@
+{
+  "version": "2.0.0",
+  "priority": [
+    "verified SKU size and fit",
+    "reference readiness",
+    "product area visibility",
+    "motion feasibility",
+    "campaign style",
+    "diversity and recent use"
+  ],
+  "rules": [
+    {
+      "product": "top",
+      "framing": [
+        "waist_up",
+        "knee_up"
+      ],
+      "motion": "open palms away from neckline, turn torso, show hem; no bag obscuring top"
+    },
+    {
+      "product": "bottom",
+      "framing": [
+        "waist_to_feet",
+        "full_body"
+      ],
+      "motion": "walk/turn, show waistband and back; verify foot contact; optional face only if hook requested"
+    },
+    {
+      "product": "bodycon",
+      "framing": [
+        "knee_up",
+        "full_body",
+        "side"
+      ],
+      "motion": "subtle turn/step, maintain material stretch; choose correct body and size; never force waist thinner"
+    },
+    {
+      "product": "plus_size",
+      "candidates": [
+        "MODEL_007"
+      ],
+      "framing": [
+        "full_body",
+        "knee_up"
+      ],
+      "motion": "same options as other adults based on fit/ability; no body morph; pending reference so not eligible yet"
+    },
+    {
+      "product": "ao_dai",
+      "framing": [
+        "knee_up",
+        "full_body"
+      ],
+      "motion": "soft wrist cues, movement of panels; show slit/length; avoid excessive leg occlusion"
+    },
+    {
+      "product": "couple_set",
+      "candidates": [
+        "MODEL_001",
+        "MODEL_002",
+        "MODEL_006",
+        "MODEL_009"
+      ],
+      "framing": [
+        "full_body",
+        "knee_up"
+      ],
+      "motion": "individual cue and separate variant state; MODEL_009 pending"
+    },
+    {
+      "product": "product_only",
+      "candidates": [],
+      "framing": [
+        "detail",
+        "flat_lay",
+        "mannequin"
+      ],
+      "motion": "hands or hanger with separate reference, no character necessary"
+    }
+  ],
+  "hard_gates": [
+    "Do not assume size from age/body; verify SKU chart and physical fit references.",
+    "Do not select pending or conflicted identities for production.",
+    "Age is not a hard motion restriction; use product, campaign and individual preference/capability.",
+    "No universal numerical attractiveness score; assess visual consistency, fit, warmth, expression variety, and audience feedback separately."
+  ]
+}

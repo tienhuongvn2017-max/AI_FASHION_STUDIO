@@ -1,0 +1,65 @@
+{
+  "version": "2.0.0",
+  "status": "DESIGN_RISK_HEURISTICS_NOT_MEASURED",
+  "default": "none; accessory only when requested or needed to support outfit, never override product reference",
+  "risk": [
+    {
+      "level": "lower_expected",
+      "items": [
+        "small studs",
+        "single smooth necklace",
+        "simple hair tie"
+      ],
+      "checks": "visibility, symmetry, count and position"
+    },
+    {
+      "level": "moderate_expected",
+      "items": [
+        "belt",
+        "watch",
+        "simple bag",
+        "glasses"
+      ],
+      "checks": "strap path, buckle direction, fixed attachment/hand, no duplication"
+    },
+    {
+      "level": "higher_expected",
+      "items": [
+        "layered jewelry",
+        "chain bags",
+        "loose long scarves",
+        "multiple rings",
+        "moving earrings"
+      ],
+      "checks": "contact, occlusion recovery, material, consistency; simplify if not SKU"
+    }
+  ],
+  "state_schema": [
+    "accessory_id",
+    "character_id",
+    "shot_id",
+    "product_or_decoration",
+    "reference_id",
+    "count",
+    "material",
+    "color",
+    "attachment_point",
+    "hand_or_side",
+    "start_state",
+    "end_state",
+    "occlusion_state",
+    "evidence_status"
+  ],
+  "repair": [
+    "omit optional accessory",
+    "use one reference with accessory already on model",
+    "simplify motion / reduce occlusion",
+    "separate detail shot and composite only if intentional",
+    "retry with one changed variable",
+    "if SKU, never remove or simplify actual design"
+  ],
+  "trend_registry": {
+    "status": "NOT_RESEARCHED_CURRENT_TRENDS",
+    "update_policy": "Research dated Vietnamese market/platform signals when requested or at a new production task; store source_url, date, audience/context, relevance, evidence, compatibility, render-risk. Avoid calling a trend validated without evidence; no background updates."
+  }
+}

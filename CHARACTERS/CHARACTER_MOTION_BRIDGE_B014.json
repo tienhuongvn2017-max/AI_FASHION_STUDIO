@@ -1,0 +1,101 @@
+{
+  "version": "3.0.0-B014",
+  "source_knowledge_version": "B014.1-R001.1-P001.1",
+  "source_motion_version": "1.6.0",
+  "character_registry_version": "3.0.0",
+  "status": "DESIGN_ONLY",
+  "rules": [
+    "Never infer source identity or copy a source face; transfer motion only.",
+    "Require approved independent character sheet, actual SKU sizing and reference; concept thumbnails excluded from render.",
+    "Select ability/intent/garment fit, not rigid age/body stereotypes.",
+    "No character promoted or removed without controlled render.",
+    "Accessory stability: if holding prop, reserve hand; no bag/hat swaps; keep print and product readable."
+  ],
+  "scenarios": [
+    {
+      "id": "K-B014-001",
+      "module": "PM-B014-001",
+      "dna_ids": [
+        "DNA-V315-SAMPLE01",
+        "DNA-V321-SAMPLE01",
+        "DNA-V321-DENSE01",
+        "DNA-V342-SAMPLE01"
+      ],
+      "source_observation": "V321 5–8s: tay ngang vai, mắt/miệng đổi trạng thái; hạ tay; chỉ má luân phiên với ngón dựng, cười rồi chu môi. V315/V342 có cử chỉ tay và biểu cảm thay đổi.",
+      "production_instruction": "Thiết kế cue mắt–miệng–tay cùng lúc, có nhịp nghỉ và giải phóng vùng mặt; không ép cười liên tục.",
+      "test_ids": [
+        "CAST-T01",
+        "02"
+      ],
+      "positive_prompt": "Coordinate gaze, facial changes and alternating cheek-point gestures, briefly lower the hands and reset naturally.",
+      "negative_prompt": "No frozen smile, facial drift, extra fingers or obscured garment.",
+      "qa": "Check at each cue: identity, eyes, fingers, SKU visibility, accessory persistence; reject identity/product/anatomy errors.",
+      "repair": "Simplify cue, shorten clip, repair reference or split shot; controlled re-render.",
+      "character_validation": "NOT_RUN"
+    },
+    {
+      "id": "K-B014-002",
+      "module": "PM-B014-002",
+      "dna_ids": [
+        "DNA-V311-SAMPLE01",
+        "DNA-V340-SAMPLE01",
+        "DNA-V340-DENSE01",
+        "DNA-V344-SAMPLE01"
+      ],
+      "source_observation": "V340 3–6s: một rồi hai tim ngón gần camera, đổi cao thấp, mở lòng bàn tay và giao tay. V344/V311 có tay hướng trước.",
+      "production_instruction": "Cho tay tiến gần vừa phải, giữ giải phẫu và phối cảnh, sau đó thu tay để thấy áo.",
+      "test_ids": [
+        "CAST-T02"
+      ],
+      "positive_prompt": "Alternate finger hearts at different depths, then open the palms and return to a readable product pose.",
+      "negative_prompt": "No oversized anatomy beyond perspective, fused fingers, logo changes or persistent product occlusion.",
+      "qa": "Check at each cue: identity, eyes, fingers, SKU visibility, accessory persistence; reject identity/product/anatomy errors.",
+      "repair": "Simplify cue, shorten clip, repair reference or split shot; controlled re-render.",
+      "character_validation": "NOT_RUN"
+    },
+    {
+      "id": "K-B014-003",
+      "module": "PM-B014-003",
+      "dna_ids": [
+        "DNA-V316-SAMPLE01",
+        "DNA-V316-DENSE01",
+        "DNA-V329-SAMPLE01",
+        "DNA-V337-SAMPLE01"
+      ],
+      "source_observation": "V316 6–9s: người trước che người sau, khung chuyển lên mái tại 7s rồi trở lại hai người; chưa xác định cắt hay camera liền. V329/V337 hai người khác vị trí và pose.",
+      "production_instruction": "Khóa hai identity và SKU, cue riêng; chuyển khung có chủ đích, không nội suy qua thời điểm mất người khỏi khung.",
+      "test_ids": [
+        "CAST-T05"
+      ],
+      "positive_prompt": "Reveal two independently moving models with distinct outfits, keeping separate positions and restoring both full silhouettes after a planned camera transition.",
+      "negative_prompt": "No identity swaps, duplicate persons, bag swaps, unplanned collisions or invented cut continuity.",
+      "qa": "Check at each cue: identity, eyes, fingers, SKU visibility, accessory persistence; reject identity/product/anatomy errors.",
+      "repair": "Simplify cue, shorten clip, repair reference or split shot; controlled re-render.",
+      "character_validation": "NOT_RUN"
+    },
+    {
+      "id": "K-B014-004",
+      "module": "PM-B014-004",
+      "dna_ids": [
+        "DNA-V321-SAMPLE01",
+        "DNA-V321-DENSE01",
+        "DNA-V345-SAMPLE01",
+        "DNA-V345-DENSE01"
+      ],
+      "source_observation": "V345 15–18s: giữ gấu bông, nhắm mắt, nâng cằm, nghiêng đầu, mặt lớn dần trong khung rồi chu môi. Không xác định phần camera/tiến thân.",
+      "production_instruction": "Giữ đạo cụ ở một vùng, dùng mắt và đầu làm chủ đạo, không buộc vũ đạo tay khi tay đang giữ đồ; thêm cảnh sản phẩm rõ nếu đạo cụ che.",
+      "test_ids": [
+        "CAST-T01",
+        "04"
+      ],
+      "positive_prompt": "Hold one consistent prop and vary gaze, eyelid state, head tilt and subtle lip expression; maintain identity and garment details.",
+      "negative_prompt": "No prop morphing, extra fingers, facial drift or unsupported camera-trajectory claims.",
+      "qa": "Check at each cue: identity, eyes, fingers, SKU visibility, accessory persistence; reject identity/product/anatomy errors.",
+      "repair": "Simplify cue, shorten clip, repair reference or split shot; controlled re-render.",
+      "character_validation": "NOT_RUN"
+    }
+  ],
+  "test_status": "NOT_RUN",
+  "evidence_status": "SOURCE_OBSERVED+ANALYZED_DESIGN",
+  "next_action": "CAST-T01/02/04/05 after sheet readiness; compare base prompt vs cue; repeated seeds if available."
+}

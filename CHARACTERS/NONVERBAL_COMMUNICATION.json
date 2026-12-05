@@ -1,0 +1,415 @@
+{
+  "version": "2.0.0",
+  "source_motion_version": "1.5.0",
+  "source_count": 435,
+  "expression_count": 220,
+  "sampling_note": "Tập chọn video view cao do người dùng; không có nhóm đối chứng/retention. Mẫu quan sát không phải quỹ đạo liên tục.",
+  "patterns": [
+    {
+      "pattern_id": "NV01",
+      "name": "Ánh mắt + nét mặt + tay quanh mặt",
+      "dna_id": "DNA-V107-DENSE01",
+      "video_id": "V107",
+      "source_timestamp": {
+        "sample_points_s": [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0,
+          2.5,
+          3.0,
+          3.5,
+          4.0,
+          4.5,
+          5.0,
+          5.5
+        ],
+        "observed_span_s": [
+          0.0,
+          5.5
+        ],
+        "boundary_status": "SAMPLED_0.5S_NOT_EXACT_ACTION_BOUNDARY"
+      },
+      "observed_summary": "Nhìn máy, cười, mở tay/đổi hướng nhìn; 0–5,5s",
+      "source_evidence": [
+        "SUPPORTING_EVIDENCE.zip::evidence/V107_V112_V122.jpg",
+        "SUPPORTING_EVIDENCE.zip::evidence/V107_V112_V122.json",
+        "SOURCE_SNAPSHOT_B008.zip::evidence/V107.jpg"
+      ],
+      "adaptation_rule": "Dùng đoạn ngắn, không ép lip-sync; ưu tiên trả mặt và cổ áo về vùng rõ.",
+      "source_status": "OBSERVED_SAMPLES",
+      "production_status": "PRODUCTION_HYPOTHESIS_NOT_RUN"
+    },
+    {
+      "pattern_id": "NV02",
+      "name": "Tay nhanh, chuyển đối xứng sang bất đối xứng",
+      "dna_id": "DNA-V137-DENSE01",
+      "video_id": "V137",
+      "source_timestamp": {
+        "sample_points_s": [
+          1.0,
+          1.266667,
+          1.5,
+          1.766667,
+          2.0,
+          2.266667,
+          2.5,
+          2.766667,
+          3.0,
+          3.266667,
+          3.5,
+          3.766667,
+          4.0
+        ],
+        "observed_span_s": [
+          1.0,
+          4.0
+        ],
+        "boundary_status": "SAMPLED_NOT_EXACT"
+      },
+      "observed_summary": "1–4s, tay gần môi, ngang cằm, lòng bàn tay mở",
+      "source_evidence": [
+        "SOURCE_SNAPSHOT_B010.zip::batch010_evidence/V137_focus.jpg"
+      ],
+      "adaptation_rule": "Giảm số cue khi hình tay lỗi; đầu và vai phối hợp, không gồng cười.",
+      "source_status": "OBSERVED_SAMPLES",
+      "production_status": "PRODUCTION_HYPOTHESIS_NOT_RUN"
+    },
+    {
+      "pattern_id": "NV03",
+      "name": "Tương tác chiều sâu rồi mở sản phẩm",
+      "dna_id": "DNA-V171-DENSE01",
+      "video_id": "V171",
+      "source_timestamp": {
+        "sample_points_s": [
+          5.0,
+          5.266667,
+          5.5,
+          5.766667,
+          6.0,
+          6.266667,
+          6.5,
+          6.766667,
+          7.0,
+          7.266667,
+          7.5,
+          7.766667,
+          8.0
+        ],
+        "observed_span_s": [
+          5.0,
+          8.0
+        ],
+        "boundary_status": "SAMPLED_NOT_EXACT"
+      },
+      "observed_summary": "5–8s, tay tiến lens rồi thu về, khung rộng hơn",
+      "source_evidence": [
+        "SOURCE_SNAPSHOT_B012.zip::batch012_evidence/V171_focus.jpg"
+      ],
+      "adaptation_rule": "Tránh che mặt và print quá lâu; không khẳng định camera di chuyển.",
+      "source_status": "OBSERVED_SAMPLES",
+      "production_status": "PRODUCTION_HYPOTHESIS_NOT_RUN"
+    },
+    {
+      "pattern_id": "NV04",
+      "name": "Vũ đạo thanh lịch cho đồ ôm",
+      "dna_id": "DNA-V131-DENSE02",
+      "video_id": "V131",
+      "source_timestamp": {
+        "sample_points_s": [
+          4.0,
+          4.5,
+          5.0,
+          5.5,
+          6.0,
+          6.5
+        ],
+        "observed_span_s": [
+          4.0,
+          6.5
+        ],
+        "boundary_status": "SAMPLED_NOT_EXACT_ACTION_BOUNDARY"
+      },
+      "observed_summary": "4–6,5s, cử chỉ ngang cổ/ngực",
+      "source_evidence": [
+        "SOURCE_SNAPSHOT_B009.zip::batch009_evidence/V131_0.jpg"
+      ],
+      "adaptation_rule": "Khóa form, không thay eo hoặc độ dài; giảm biên độ nếu áo bó.",
+      "source_status": "OBSERVED_SAMPLES",
+      "production_status": "PRODUCTION_HYPOTHESIS_NOT_RUN"
+    },
+    {
+      "pattern_id": "NV05",
+      "name": "Trình diễn dáng và bước ngắn",
+      "dna_id": "DNA-V132-DENSE02",
+      "video_id": "V132",
+      "source_timestamp": {
+        "sample_points_s": [
+          11.029029,
+          11.514584,
+          12.000139,
+          12.520376,
+          13.005931,
+          13.526168,
+          14.011723
+        ],
+        "observed_span_s": [
+          11.029029,
+          14.011723
+        ],
+        "boundary_status": "SAMPLED_NOT_EXACT_ACTION_BOUNDARY"
+      },
+      "observed_summary": "11–14s, bước hướng camera",
+      "source_evidence": [
+        "SOURCE_SNAPSHOT_B009.zip::batch009_evidence/V132_0.jpg",
+        "SOURCE_SNAPSHOT_B009.zip::batch009_evidence/V132_1.jpg"
+      ],
+      "adaptation_rule": "Dùng khi chân/giày nhìn thấy và có khoảng trống; kiểm tra contact.",
+      "source_status": "OBSERVED_SAMPLES",
+      "production_status": "PRODUCTION_HYPOTHESIS_NOT_RUN"
+    },
+    {
+      "pattern_id": "NV06",
+      "name": "Tay áo loe và cổ tay",
+      "dna_id": "DNA-V172-DENSE01",
+      "video_id": "V172",
+      "source_timestamp": {
+        "sample_points_s": [
+          4.0,
+          4.266667,
+          4.5,
+          4.766667,
+          5.0,
+          5.266667,
+          5.5,
+          5.766667,
+          6.0,
+          6.266667,
+          6.5,
+          6.766667,
+          7.0
+        ],
+        "observed_span_s": [
+          4.0,
+          7.0
+        ],
+        "boundary_status": "SAMPLED_NOT_EXACT"
+      },
+      "observed_summary": "4–7s, đổi cổ tay, tay áo đổi hình",
+      "source_evidence": [
+        "SOURCE_SNAPSHOT_B012.zip::batch012_evidence/V172_focus.jpg"
+      ],
+      "adaptation_rule": "Không tự bịa lag, giữ vải và cổ tay không xuyên.",
+      "source_status": "OBSERVED_SAMPLES",
+      "production_status": "PRODUCTION_HYPOTHESIS_NOT_RUN"
+    },
+    {
+      "pattern_id": "NV07",
+      "name": "Hai người, cue theo vai trò",
+      "dna_id": "DNA-V214-DENSE01",
+      "video_id": "V214",
+      "source_timestamp": {
+        "sample_points_s": [
+          9.0,
+          9.266667,
+          9.5,
+          9.766667,
+          10.0,
+          10.266667,
+          10.5,
+          10.766667,
+          11.0,
+          11.266667,
+          11.5,
+          11.766667,
+          12.0
+        ],
+        "observed_span_s": [
+          9.0,
+          12.0
+        ],
+        "boundary_status": "SAMPLED_NOT_EXACT"
+      },
+      "observed_summary": "9–12s, hai người mở tay khác độ cao",
+      "source_evidence": [
+        "SOURCE_SNAPSHOT_B013.zip::batch013_evidence/V214_focus.jpg"
+      ],
+      "adaptation_rule": "Mỗi người có ID, product lock, vùng đứng; không hoán đổi tay hoặc mặt.",
+      "source_status": "OBSERVED_SAMPLES",
+      "production_status": "PRODUCTION_HYPOTHESIS_NOT_RUN"
+    },
+    {
+      "pattern_id": "NV08",
+      "name": "Vũ đạo hai người",
+      "dna_id": "DNA-V161-DENSE01",
+      "video_id": "V161",
+      "source_timestamp": {
+        "sample_points_s": [
+          7.0,
+          7.266667,
+          7.5,
+          7.766667,
+          8.0,
+          8.266667,
+          8.5,
+          8.766667,
+          9.0,
+          9.266667,
+          9.5,
+          9.766667,
+          10.0
+        ],
+        "observed_span_s": [
+          7.0,
+          10.0
+        ],
+        "boundary_status": "SAMPLED_NOT_EXACT"
+      },
+      "observed_summary": "7–10s, động tác tương ứng, khác trạng thái",
+      "source_evidence": [
+        "SOURCE_SNAPSHOT_B011.zip::batch011_evidence/V161_focus.jpg"
+      ],
+      "adaptation_rule": "Cue riêng; tương tác chung; không suy beat sync.",
+      "source_status": "OBSERVED_SAMPLES",
+      "production_status": "PRODUCTION_HYPOTHESIS_NOT_RUN"
+    },
+    {
+      "pattern_id": "NV09",
+      "name": "Áo dài lớp trong/ngoài",
+      "dna_id": "DNA-V145-DENSE01",
+      "video_id": "V145",
+      "source_timestamp": {
+        "sample_points_s": [
+          15.0,
+          15.266667,
+          15.5,
+          15.766667,
+          16.0,
+          16.266667,
+          16.5,
+          16.766667,
+          17.0,
+          17.266667,
+          17.5,
+          17.766667,
+          18.0,
+          18.266667,
+          18.5,
+          18.766667,
+          19.0
+        ],
+        "observed_span_s": [
+          15.0,
+          19.0
+        ],
+        "boundary_status": "SAMPLED_NOT_EXACT"
+      },
+      "observed_summary": "15–19s, đổi hướng thân, tà thay đổi",
+      "source_evidence": [
+        "SOURCE_SNAPSHOT_B010.zip::batch010_evidence/V145_focus.jpg"
+      ],
+      "adaptation_rule": "Giữ cấu trúc các lớp, không tự định lượng vật lý.",
+      "source_status": "OBSERVED_SAMPLES",
+      "production_status": "PRODUCTION_HYPOTHESIS_NOT_RUN"
+    },
+    {
+      "pattern_id": "NV10",
+      "name": "Cận sản phẩm không người",
+      "dna_id": "DNA-V303-DENSE01",
+      "video_id": "V303",
+      "source_timestamp": {
+        "sample_points_s": [
+          6.0,
+          6.266667,
+          6.5,
+          6.766667,
+          7.0,
+          7.266667,
+          7.5,
+          7.766667,
+          8.0,
+          8.266667,
+          8.5,
+          8.766667,
+          9.0
+        ],
+        "observed_span_s": [
+          6.0,
+          9.0
+        ],
+        "boundary_status": "SAMPLED_NOT_EXACT"
+      },
+      "observed_summary": "Thao tác lớp váy trên mannequin",
+      "source_evidence": [
+        "SOURCE_SNAPSHOT_B013.zip::batch013_evidence/V303_focus.jpg"
+      ],
+      "adaptation_rule": "Không bắt buộc gán character; tay riêng nếu cần.",
+      "source_status": "OBSERVED_SAMPLES",
+      "production_status": "PRODUCTION_HYPOTHESIS_NOT_RUN"
+    },
+    {
+      "pattern_id": "NV11",
+      "name": "Đổi màu qua vật thể che khuất",
+      "dna_id": "DNA-V246-DENSE01",
+      "video_id": "V246",
+      "source_timestamp": {
+        "sample_points_s": [
+          6.052069,
+          6.260761,
+          6.521626,
+          6.782491,
+          7.043356,
+          7.252048,
+          7.512913,
+          7.773778,
+          8.034643,
+          8.295508,
+          8.5042,
+          8.765065,
+          9.02593
+        ],
+        "observed_span_s": [
+          6.052069,
+          9.02593
+        ],
+        "boundary_status": "SAMPLED_NOT_EXACT"
+      },
+      "observed_summary": "Quạt che vùng ảnh, đổi áo dài",
+      "source_evidence": [
+        "SOURCE_SNAPSHOT_B013.zip::batch013_evidence/V246_focus.jpg"
+      ],
+      "adaptation_rule": "Khóa variant từng shot; transition là thiết kế, không morph liên tục.",
+      "source_status": "OBSERVED_SAMPLES",
+      "production_status": "PRODUCTION_HYPOTHESIS_NOT_RUN"
+    }
+  ],
+  "additional_design_principles": [
+    "Nhịp biểu cảm có chuyển tiếp: trung tính → nhìn → phản ứng → mở lại sản phẩm → kết tự nhiên.",
+    "Mắt, miệng, đầu, vai, tay có cue phối hợp; tránh cười đóng băng, chớp mắt liên tục hoặc khẩu hình giả lời nói.",
+    "Thử nghiệm 0–1s hook, 1–3s giao tiếp, 3–6s mở sản phẩm, kết có thể nối; đây là timeline thiết kế, không phải công thức retention.",
+    "Động tác phải phù hợp sở thích và năng lực nhân vật, không cấm theo tuổi/body.",
+    "Tách cue theo nhạc; không tự khóa BPM nếu chưa có beat map xác minh."
+  ],
+  "validation_plan": {
+    "test": "CHAR-T01",
+    "A": "cùng người, áo, nhạc, khung, chuyển động thân; biểu cảm trung tính",
+    "B": "chỉ thêm cue mắt/mỉm cười/gesture được định nghĩa; nếu muốn cô lập từng thành phần thì chạy các thử nghiệm riêng",
+    "metrics": [
+      "first 2s hold",
+      "average watch time",
+      "completion",
+      "product visibility",
+      "click-through nếu có"
+    ],
+    "status": "NOT_RUN",
+    "confounders": [
+      "tài khoản",
+      "giờ đăng",
+      "SKU",
+      "âm thanh",
+      "chất lượng render",
+      "phân phối"
+    ]
+  }
+}
