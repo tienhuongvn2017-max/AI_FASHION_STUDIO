@@ -1,0 +1,49 @@
+{
+  "current_version": "1.6.0",
+  "parent_version": "1.5.0",
+  "knowledge_version": "B014.1-R001.1-P001.1",
+  "folder_id": "1SGlQA_oKeYBGZE2CHjiC3LgdMNb8YDiH",
+  "folder_url": "https://drive.google.com/drive/folders/1SGlQA_oKeYBGZE2CHjiC3LgdMNb8YDiH",
+  "registry_file_id": "1OKOx_RVaAEeKEpsNtkorpTJb3IVCM6sp",
+  "manifest_file_id": "10br5wPNNK9xHrSF8YgdZziwg2Mcv9xmq",
+  "manifest_sha256_local": "c09fdbf04d44bf1b517c543f3b04a19fee45ce9e0345e32ef6d1a16982ca245c",
+  "master_file_id": "1SdpXsZ7Imd0TuXlFj5mdfoKSqC4zj6LM",
+  "load_instruction": "Locate AI_FASHION_STUDIO by folder name. Read AI_READ_FIRST.txt, MASTER_FASHION, then folder_path/REGISTRY.json and active overlays by names; IDs/URLs are optional connector metadata only. Root motion files are historical V1.0. No runtime execution assumed. For both image planning and video prompt compilation, retrieve original semantic DNA and R004 quantitative companion by parent DNA_ID; consult QUANTITATIVE_COMPILER.txt. Never infer anatomical landmarks from image flow. Load R005.1 common layer before image and video planning; choose compatible common patterns, retrieve actual source cues + parent DNA + QDNA. Do not treat common as causal viral formula.",
+  "status": "UPLOADED_METADATA_VERIFIED",
+  "render_validation": "NOT_RUN",
+  "remote_content_checksum": "NOT_RUN",
+  "character_bridge_file_id": "1MH5MOfnf3M1RE7fmuXZXOEtv9avdz8Rt",
+  "folder_path": "MOTION_ENGINE/V1.6.0_B014",
+  "active_research_overlays": [
+    {
+      "version": "R002.1-R002A.1",
+      "folder_path": "MOTION_ENGINE/R002_FACE_FIRST_INSTANT_HOOK",
+      "compiler_path": "MOTION_ENGINE/R002_FACE_FIRST_INSTANT_HOOK/PERFORMANCE_COMPILER.txt",
+      "library_path": "MOTION_ENGINE/R002_FACE_FIRST_INSTANT_HOOK/PERFORMANCE_LIBRARY.json",
+      "manifest_path": "MOTION_ENGINE/R002_FACE_FIRST_INSTANT_HOOK/MANIFEST.json",
+      "status": "SOURCE_RESEARCH_PARTIAL_PROMPT_DESIGNED_NOT_RENDER_VALIDATED"
+    },
+    {
+      "version": "R004.1",
+      "folder_path": "MOTION_ENGINE/R004_QUANTITATIVE_DNA",
+      "compiler_path": "MOTION_ENGINE/R004_QUANTITATIVE_DNA/QUANTITATIVE_COMPILER.txt",
+      "registry_path": "MOTION_ENGINE/R004_QUANTITATIVE_DNA/QUANTITATIVE_REGISTRY.json",
+      "library_path": "MOTION_ENGINE/R004_QUANTITATIVE_DNA/QUANTITATIVE_MOTION_DNA.json",
+      "manifest_path": "MOTION_ENGINE/R004_QUANTITATIVE_DNA/MANIFEST.json",
+      "manifest_sha256": "d46f0fcafdfb15597a78a92e7e02bf842ce0f456a70348a3d624e27e116faae5",
+      "status": "ALL_345_SOURCE_SIGNALS_MEASURED_476_LINKED_PARTIAL_ANATOMY_NOT_RENDER_VALIDATED"
+    },
+    {
+      "version": "R005.1",
+      "folder_path": "MOTION_ENGINE/R005_COMMON_DNA",
+      "compiler_path": "MOTION_ENGINE/R005_COMMON_DNA/COMMON_COMPILER.txt",
+      "registry_path": "MOTION_ENGINE/R005_COMMON_DNA/COMMON_DNA_REGISTRY.json",
+      "library_path": "MOTION_ENGINE/R005_COMMON_DNA/COMMON_DNA.json",
+      "manifest_path": "MOTION_ENGINE/R005_COMMON_DNA/MANIFEST.json",
+      "manifest_sha256": "dac216fc69137945b70bbde8d0ebf643493a2a0a8c64c6f329abd3231cba55da",
+      "status": "ACTIVE_DESCRIPTIVE_RETRIEVAL_NOT_PERFORMANCE_VALIDATED"
+    }
+  ],
+  "entrypoint_path": "AI_READ_FIRST.txt",
+  "character_registry_path": "CHARACTERS/CHARACTER_REGISTRY.json"
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "path": "AI_READ_FIRST.txt",
+    "bytes": 14296,
+    "sha": "ed48179aa84f82409812771e3ac683a330518581"
+  },
+  {
+    "path": "MOTION_ENGINE/LATEST_VERSION.json",
+    "bytes": 3242,
+    "sha": "65c526b70a7e2b5eb54a29b7df06179b7ab40eed"
+  },
+  {
+    "path": "CHARACTERS/CHARACTER_REGISTRY.json",
+    "bytes": 34936,
+    "sha": "b6502a80e84e5c03f5bad064c7479e52fa6660c1"
+  }
+]
