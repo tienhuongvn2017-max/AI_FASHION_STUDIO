@@ -1,89 +1,97 @@
 {
   "id": "MODEL_007",
-  "name": "Bảo Vy",
-  "age": "30–42",
+  "name": null,
+  "age": "20–28 (sheet design only)",
   "gender": "female",
-  "body": "plus_size",
-  "look": "Tóc bob đen ngang vai, da tông ấm, mặt tròn mềm, bắp tay và bụng/hông đầy đặn tự nhiên; không ép eo.",
-  "style": "Vui vẻ, gần gũi, chic",
+  "body": "slim_balanced_visual",
+  "look": "Mặt oval, cằm thuôn mềm, mắt nâu dáng hạnh nhân, lông mày cong nhẹ, mũi thon, môi san hô, tóc nâu chocolate dài gợn sóng, ngôi gần giữa, da sáng trong ảnh.",
+  "style": "Nữ tính, trẻ trung, thời trang đời thường",
   "products": [
-    "plus_size",
     "top",
-    "bottom",
-    "wrap_dress",
-    "office",
+    "knitwear",
     "casual",
+    "office",
+    "dress",
     "set"
   ],
-  "motion": [
-    "NV01",
-    "NV03",
-    "NV04",
-    "NV05"
-  ],
-  "energy": "adjustable",
+  "motion": [],
+  "energy": "high_at_opening_if_dance",
   "accessories": [
-    "small studs",
-    "simple bag only if needed"
+    "small floral stud earrings (source outfit; optional)"
   ],
-  "status": "CASTING_CANDIDATE_NEEDS_FULL_SHEET",
-  "design": "Fictional adult Vietnamese woman around 36, clearly plus-size with naturally full upper arms, abdomen and hips, broad soft silhouette retained in front side and back, distinct dark bob, warm approachable smile, plain opaque light tee and straight dark trousers. No waist cinching, no slimming between views.",
-  "version": "2.1.0",
+  "status": "IDENTITY_CONFLICT_HOLD",
+  "production_eligible": false,
+  "version": "1.0.0-source-replacement-candidate",
   "age_is_design_not_inferred_age": true,
-  "size_and_measurements": "UNKNOWN — verify SKU size chart and actual fit reference; do not assign kg/cm from image",
+  "size_and_measurements": "UNKNOWN; 163–168 cm printed on generated sheet is not measurement.",
   "identity_lock": [
     "face structure",
-    "skin appearance",
-    "body silhouette/proportions",
-    "age appearance",
+    "eye shape",
+    "hair color and baseline silhouette",
+    "body proportions visible in original",
     "reference ID"
   ],
   "flex": [
-    "hair only within approved variants",
-    "makeup",
     "wardrobe",
+    "makeup",
     "expression",
-    "accessory state",
+    "approved hair variants",
+    "accessories",
     "camera",
     "motion"
   ],
   "framing": {
-    "top": "knee-up / waist-up, enough neckline and hem; show arms",
-    "bottom": "waist-to-shoes / full body; keep waistband, inseam silhouette and feet visible",
-    "bodycon": "3/4 to full, front/side/back as separate shots, no body morph",
-    "face_hook": "brief close then return to product"
+    "top": "show neckline, hem and print; keep hands and hair clear of product",
+    "bottom": "waist to feet or full body; verify actual fit",
+    "face_hook": "direct gaze and purposeful expression at frame zero; return attention to garment"
   },
-  "motion_policy": "Energy, amplitude and pace adjustable to ability and garment; no assumption age or size prevents dancing. Source motions are suggestions not verified for this identity.",
-  "motion_source_dna": [
-    "DNA-V107-DENSE01",
-    "DNA-V171-DENSE01",
-    "DNA-V131-DENSE02",
-    "DNA-V132-DENSE02"
-  ],
+  "motion_policy": "Frame zero already performing: engaging gaze, natural facial expression, coordinated shoulder/head/hand groove, no slow energy ramp or prep pause. Use exact verified motion DNA only after retrieval. Preserve fabric/hair inertia and foot contact; no performance or beat-sync claims without test.",
   "expression_profile": {
-    "neutral": "relaxed face, gaze camera",
-    "warm": "soft smile then natural open smile",
-    "interest": "slight eyebrow raise and head tilt",
-    "playful": "optional brief wink or gesture only if personality fits",
-    "ending": "return to natural product-visible stance",
+    "neutral": "relaxed eyes and mouth; neutral reference not available",
+    "warm": "soft smile or natural open smile",
+    "interest": "subtle eyebrow lift and gaze engagement",
+    "playful": "brief wink or head tilt only if appropriate",
     "status": "DESIGNED_NOT_RENDER_TESTED"
   },
-  "accessory_default": "NONE in identity refs; optional after product lock; per-shot ID state",
+  "accessory_default": "Optional floral earrings; remove when product requires; preserve per-shot state.",
+  "reference_prompt": "MODEL_007: Use ORIGINAL.webp as primary identity reference. Preserve oval face, softly tapered chin, brown almond-shaped eyes, softly arched eyebrows, small straight nose, coral lips, long dark chocolate-brown loose waves with near-center part and balanced slim silhouette. Create a clean independent photorealistic sheet with front portrait, front/three-quarter/side/rear full body, neutral and natural expressive portraits, consistent lighting. Do not infer measurements or change identity. Wardrobe is replaceable; product reference controls garment. No invented accessories, no facial reshaping.",
+  "reference_priority": [
+    "ORIGINAL.webp",
+    "FACE_REFERENCE.png",
+    "CHARACTER_SHEET.png",
+    "BODY_FRONT_REFERENCE.png"
+  ],
+  "source_outfit": "Brown fitted turtleneck, two heart motif with lettering and pearl-like accents, black trousers. Replaceable, not identity lock.",
   "validation": {
-    "still_visual_review": false,
+    "still_visual_review": true,
     "identity_consistency_quantified": false,
     "render_tested": false,
-    "commercial_validated": false
+    "commercial_validated": false,
+    "neutral_face_verified": false
   },
-  "reference_prompt": "Fictional adult Vietnamese woman around 36, clearly plus-size with naturally full upper arms, abdomen and hips, broad soft silhouette retained in front side and back, distinct dark bob, warm approachable smile, plain opaque light tee and straight dark trousers. No waist cinching, no slimming between views. Single independent photorealistic character sheet, neutral studio background, one large unobstructed portrait and four full-body views front, 3/4, side, rear. Five closeups neutral, soft smile, genuine joyful smile, surprised, playful. Hands relaxed, both feet shown. Same facial identity, body size, hairstyle, clothing and lighting throughout. No infographic, no unrelated people, no accessories, no measurement claims. Label MODEL_007.",
-  "casting": {
-    "board": "CASTING_BOARD_B001.png",
-    "card": "MODEL_007/CASTING_CARD.png",
-    "face_crop": "MODEL_007/CASTING_FACE_CROP.png",
-    "appearance_observed": "Mặt tròn, tóc bob đen, má đầy, nụ cười rộng",
-    "design_age": "30–42",
-    "body_target": "plus_size",
-    "image_review": "PASS_CASTING_ONLY",
-    "limitations": "Single generated composite, small full-body view, identity across views not verified; not canonical reference; no render test."
+  "registry_conflict": {
+    "previous_registry": "CHARACTER_REGISTRY_V3_0.json",
+    "previous_name": "Bảo Vy",
+    "previous_age_design": "30–42",
+    "previous_body_design": "plus_size",
+    "resolution": "User-selected new sheet differs materially; do not merge old casting attributes. Await explicit identity replacement approval and registry reconciliation before automatic selection."
+  },
+  "references": {
+    "ORIGINAL.webp": {
+      "sha256": "5b6e8d403d5c44d782c9b94bc3ce689d5772059a69182ebbd5bb0dcee2252cac",
+      "kind": "user_supplied_primary"
+    },
+    "CHARACTER_SHEET.png": {
+      "sha256": "384149774de2ea2b5acc0b5d08b4baba210e081ee4ef94e530e0407f79a4728b",
+      "kind": "generated_sheet"
+    },
+    "FACE_REFERENCE.png": {
+      "sha256": "b4ae394b2c6a60e7135ba823c5fca0fd64509e137e77c1ab055f8be625b11532",
+      "kind": "crop_of_original_non_neutral"
+    },
+    "BODY_FRONT_REFERENCE.png": {
+      "sha256": "b91a5d1fa0322c0be5729aec6fd38667fce2744ba6926ba6037720e7c3720c6b",
+      "kind": "low_resolution_generated_sheet_crop"
+    }
   }
 }
