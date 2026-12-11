@@ -1,0 +1,35 @@
+{
+  "schema": "ai-fashion-studio.retrieval-manifest.v1",
+  "version": "R001.0",
+  "status": "PILOT_NOT_ACTIVE_ON_MAIN",
+  "source_repository": "tienhuongvn2017-max/AI_FASHION_STUDIO",
+  "source_branch": "main",
+  "source_commit": "58329ba6e614ec62ba99bea3cb2fbbf580a162b7",
+  "isolation": {
+    "target_branch": "feature/ai-retrieval-by-id-r001",
+    "main_modified": false,
+    "existing_files_modified": false,
+    "existing_files_deleted": false,
+    "merge_performed": false,
+    "connected_clients_using_main_unaffected": true
+  },
+  "retrieval_model": "small immutable JSON bundles grouped by source video; exact ID index routes to the bundle",
+  "exported_records": {
+    "common_dna": 1,
+    "motion_dna": 2,
+    "quantitative_dna": 2,
+    "total": 5
+  },
+  "files": [
+    "AI_RETRIEVAL/v1/README.md",
+    "AI_RETRIEVAL/v1/manifest.json",
+    "AI_RETRIEVAL/v1/index.json",
+    "AI_RETRIEVAL/v1/records/by-source-video/V321.json"
+  ],
+  "limits": [
+    "Pilot exports only the listed five records; it is not a complete export of any DNA library.",
+    "No original DNA library, registry, manifest, image, video, or source evidence was changed.",
+    "A future exporter must copy source records verbatim and record the source commit and blob SHAs.",
+    "Do not treat source-level coarse observations as exact cue timestamps; preserve UNKNOWN and NOT_MEASURED fields."
+  ]
+}
