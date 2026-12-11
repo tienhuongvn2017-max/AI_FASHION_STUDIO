@@ -1,0 +1,13 @@
+{
+  "schema": "ai-fashion-studio.retrieval-index.v1",
+  "generated_from_commit": "58329ba6e614ec62ba99bea3cb2fbbf580a162b7",
+  "branch_only": true,
+  "resolution": "Exact ID lookup; open the listed small bundle and select the matching ID. If absent, report NOT_EXPORTED and do not infer.",
+  "ids": {
+    "CDNA-R005-001": "AI_RETRIEVAL/v1/records/by-source-video/V321.json",
+    "DNA-V321-SAMPLE01": "AI_RETRIEVAL/v1/records/by-source-video/V321.json",
+    "DNA-V321-DENSE01": "AI_RETRIEVAL/v1/records/by-source-video/V321.json",
+    "Q-DNA-V321-SAMPLE01": "AI_RETRIEVAL/v1/records/by-source-video/V321.json",
+    "Q-DNA-V321-DENSE01": "AI_RETRIEVAL/v1/records/by-source-video/V321.json"
+  }
+}
