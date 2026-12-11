@@ -13,7 +13,7 @@
     "merge_performed": false,
     "connected_clients_using_main_unaffected": true
   },
-  "retrieval_model": "small immutable JSON bundles grouped by source video; exact ID index routes to the bundle",
+  "retrieval_model": "exact ID -> small single-record JSON file; grouped source-video bundle retained as convenience",
   "exported_records": {
     "common_dna": 1,
     "motion_dna": 2,
@@ -24,6 +24,11 @@
     "AI_RETRIEVAL/v1/README.md",
     "AI_RETRIEVAL/v1/manifest.json",
     "AI_RETRIEVAL/v1/index.json",
+    "AI_RETRIEVAL/v1/records/by-id/CDNA-R005-001.json",
+    "AI_RETRIEVAL/v1/records/by-id/DNA-V321-SAMPLE01.json",
+    "AI_RETRIEVAL/v1/records/by-id/DNA-V321-DENSE01.json",
+    "AI_RETRIEVAL/v1/records/by-id/Q-DNA-V321-SAMPLE01.json",
+    "AI_RETRIEVAL/v1/records/by-id/Q-DNA-V321-DENSE01.json",
     "AI_RETRIEVAL/v1/records/by-source-video/V321.json"
   ],
   "limits": [
@@ -31,5 +36,6 @@
     "No original DNA library, registry, manifest, image, video, or source evidence was changed.",
     "A future exporter must copy source records verbatim and record the source commit and blob SHAs.",
     "Do not treat source-level coarse observations as exact cue timestamps; preserve UNKNOWN and NOT_MEASURED fields."
-  ]
+  ],
+  "max_single_record_chars": 56238
 }
