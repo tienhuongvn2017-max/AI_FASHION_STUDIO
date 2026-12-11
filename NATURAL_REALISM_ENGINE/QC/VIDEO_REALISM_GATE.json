@@ -1,0 +1,24 @@
+{
+  "gate": "VIDEO_REALISM_GATE",
+  "version": "R001",
+  "input_required": ["actual rendered video", "verified start image", "audio stream if present"],
+  "sampling": {
+    "minimum_review": ["first frame", "last frame", "opening 2 seconds", "each cut/join", "high-motion intervals", "all suspected artifact intervals"],
+    "rule": "Sparse samples cannot prove absence of flicker. Inspect consecutive frames around suspected temporal defects; record exact PTS/time and sample interval."
+  },
+  "checks": [
+    {"id":"VID-001","area":"identity_temporal","severity":"S0","test":"Identity/face/body proportions remain stable through time; no face swap or identity drift."},
+    {"id":"VID-002","area":"product_temporal","severity":"S0","test":"SKU, colour, print, logos, garment construction and accessories do not mutate."},
+    {"id":"VID-003","area":"anatomy_topology","severity":"S0","test":"No extra/missing/fused digits, limb morphing, joint breaks or body topology changes."},
+    {"id":"VID-004","area":"contact_occlusion","severity":"S1","test":"Hands/object/body contact, occlusion order, object permanence and foot-ground contact are plausible."},
+    {"id":"VID-005","area":"kinematics","severity":"S1","test":"Acceleration, deceleration, balance, weight transfer and motion cadence are physically plausible."},
+    {"id":"VID-006","area":"cloth_hair","severity":"S1","test":"Fabric and hair respond with plausible inertia, gravity, collision and material-specific drape."},
+    {"id":"VID-007","area":"temporal_artifacts","severity":"S1","test":"No flicker, texture crawling, ghosting, warping, morphing, duplicated frames or interpolation smear."},
+    {"id":"VID-008","area":"camera_scene","severity":"S1","test":"Camera, scale, horizon, perspective, lighting, shadows and background remain coherent."},
+    {"id":"VID-009","area":"expression_gaze","severity":"S1","test":"Expression, eyes, mouth and gaze do not freeze, jitter or change without motivated action."},
+    {"id":"VID-010","area":"continuity","severity":"S0","test":"No teleportation, jump discontinuity, unexplained pose reset or broken clip join."},
+    {"id":"VID-011","area":"commercial_visibility","severity":"S0","test":"Critical product areas remain visible and unchanged during key actions."},
+    {"id":"VID-012","area":"export_integrity","severity":"S0","test":"Decode succeeds; duration, frame rate, dimensions, audio stream and file integrity match intended export."}
+  ],
+  "decision": "Any S0/S1 FAIL blocks release. No render means NOT_TESTABLE/PASS_DESIGN only. Flow/camera proxies do not establish anatomy, identity or 3D physical truth."
+}
