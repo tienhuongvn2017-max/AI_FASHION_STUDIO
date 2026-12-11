@@ -1,0 +1,907 @@
+{
+  "schema": "ai-fashion-studio.meta-record-export.v1",
+  "record_id": "CDNA-R005-015",
+  "record_type": "common",
+  "generated_from_commit": "58329ba6e614ec62ba99bea3cb2fbbf580a162b7",
+  "source_path": "MOTION_ENGINE/R005_COMMON_DNA/COMMON_DNA.json",
+  "source_blob_sha": "9b887cc8b9ff68d06c7134084c89eb94826cb91d",
+  "record_is_exact_source_object": true,
+  "export_is_cache_not_canonical": true,
+  "record": {
+    "COMMON_DNA_ID": "CDNA-R005-015",
+    "NAME": "FACE-FIRST: tay + mặt/hướng nhìn cùng mốc",
+    "TYPE": "COORDINATION",
+    "PRIORITY": "HIGH",
+    "EVIDENCE_STATUS": "SOURCE_DESCRIPTIVE_NOT_PERFORMANCE_VALIDATED",
+    "SOURCE_VIDEO_IDS": [
+      "V003",
+      "V037",
+      "V052",
+      "V076",
+      "V092",
+      "V104",
+      "V107",
+      "V112",
+      "V122",
+      "V124",
+      "V126",
+      "V128",
+      "V131",
+      "V137",
+      "V149",
+      "V158",
+      "V171",
+      "V172",
+      "V316",
+      "V321",
+      "V340"
+    ],
+    "SOURCE_COUNT": 21,
+    "INDEPENDENT_SOURCE_COUNT": null,
+    "EVIDENCE": {
+      "dense_source_count": 21,
+      "denominator": 23,
+      "note": "Đồng hiện ở ít nhất một mốc ghi nhận, không chứng minh tương quan động học liên tục."
+    },
+    "EXACT_OBSERVED_CUES": [
+      {
+        "video_id": "V003",
+        "dna": "DNA-V003-DENSE01",
+        "t": 1.5,
+        "cue": "tay một bên hông, tay kia nâng, cười"
+      },
+      {
+        "video_id": "V003",
+        "dna": "DNA-V003-DENSE01",
+        "t": 2,
+        "cue": "một lòng bàn tay mở cạnh mặt, cười"
+      },
+      {
+        "video_id": "V003",
+        "dna": "DNA-V003-DENSE01",
+        "t": 2.5,
+        "cue": "giữ lòng bàn tay mở, môi tròn"
+      },
+      {
+        "video_id": "V003",
+        "dna": "DNA-V003-DENSE01",
+        "t": 3,
+        "cue": "hai tay hạ gần hông, mắt nhìn xuống"
+      },
+      {
+        "video_id": "V003",
+        "dna": "DNA-V003-DENSE01",
+        "t": 3.5,
+        "cue": "một nắm tay cạnh vai, môi tròn"
+      },
+      {
+        "video_id": "V003",
+        "dna": "DNA-V003-DENSE01",
+        "t": 4.5,
+        "cue": "hai bàn tay gần ngực, cười"
+      },
+      {
+        "video_id": "V003",
+        "dna": "DNA-V003-DENSE01",
+        "t": 5.5,
+        "cue": "hai nắm tay gần má, cười"
+      },
+      {
+        "video_id": "V037",
+        "dna": "DNA-V037-DENSE01",
+        "t": 0,
+        "cue": "thân nghiêng, tay mở, môi tròn"
+      },
+      {
+        "video_id": "V037",
+        "dna": "DNA-V037-DENSE01",
+        "t": 0.5,
+        "cue": "khung gần, một tay đưa ra trước, cười nhẹ"
+      },
+      {
+        "video_id": "V037",
+        "dna": "DNA-V037-DENSE01",
+        "t": 1,
+        "cue": "tay gần hông, cười, mắt khép một bên"
+      },
+      {
+        "video_id": "V037",
+        "dna": "DNA-V037-DENSE01",
+        "t": 3,
+        "cue": "chính diện, hai tay thấp, cười nhẹ"
+      },
+      {
+        "video_id": "V037",
+        "dna": "DNA-V037-DENSE01",
+        "t": 4.5,
+        "cue": "hai tay gần má, miệng mở"
+      },
+      {
+        "video_id": "V052",
+        "dna": "DNA-V052-DENSE01",
+        "t": 1,
+        "cue": "hai tay thấp, cười nhẹ"
+      },
+      {
+        "video_id": "V052",
+        "dna": "DNA-V052-DENSE01",
+        "t": 3.5,
+        "cue": "một tay ngang trước ngực và một tay dựng gần mặt, mắt khép"
+      },
+      {
+        "video_id": "V052",
+        "dna": "DNA-V052-DENSE01",
+        "t": 4.5,
+        "cue": "hai tay vẫn tạo khung quanh mặt, cười"
+      },
+      {
+        "video_id": "V052",
+        "dna": "DNA-V052-DENSE01",
+        "t": 5.5,
+        "cue": "hai lòng bàn tay chắp cạnh ngực, mắt khép"
+      },
+      {
+        "video_id": "V076",
+        "dna": "DNA-V076-DENSE01",
+        "t": 0,
+        "cue": "tay thấp, đầu hướng lệch, môi tròn"
+      },
+      {
+        "video_id": "V076",
+        "dna": "DNA-V076-DENSE01",
+        "t": 1,
+        "cue": "tay bắt đầu nâng gần eo, cười nhẹ"
+      },
+      {
+        "video_id": "V076",
+        "dna": "DNA-V076-DENSE01",
+        "t": 2,
+        "cue": "giữ chắp tay, nhìn xuống"
+      },
+      {
+        "video_id": "V076",
+        "dna": "DNA-V076-DENSE01",
+        "t": 4.5,
+        "cue": "tay chéo thấp hơn, nhìn xuống"
+      },
+      {
+        "video_id": "V092",
+        "dna": "DNA-V092-DENSE01",
+        "t": 0.5,
+        "cue": "một nắm tay hướng trước, tay kia mở gần eo, cười"
+      },
+      {
+        "video_id": "V092",
+        "dna": "DNA-V092-DENSE01",
+        "t": 1,
+        "cue": "giữ tay trước ngực/eo, cười"
+      },
+      {
+        "video_id": "V092",
+        "dna": "DNA-V092-DENSE01",
+        "t": 3,
+        "cue": "hai bàn tay mở trước ngực, môi tròn"
+      },
+      {
+        "video_id": "V092",
+        "dna": "DNA-V092-DENSE01",
+        "t": 3.5,
+        "cue": "hai tay tạo cử chỉ ngón, nhìn máy"
+      },
+      {
+        "video_id": "V092",
+        "dna": "DNA-V092-DENSE01",
+        "t": 4,
+        "cue": "hai tay chỉ ngón ở ngang ngực, miệng mở"
+      },
+      {
+        "video_id": "V092",
+        "dna": "DNA-V092-DENSE01",
+        "t": 5,
+        "cue": "tay hạ lệch về eo, cười nhẹ"
+      },
+      {
+        "video_id": "V092",
+        "dna": "DNA-V092-DENSE01",
+        "t": 5.5,
+        "cue": "hai tay gần eo, cười"
+      },
+      {
+        "video_id": "V104",
+        "dna": "DNA-V104-DENSE01",
+        "t": 0.5,
+        "cue": "hai tay hông, mắt khép, môi tròn"
+      },
+      {
+        "video_id": "V104",
+        "dna": "DNA-V104-DENSE01",
+        "t": 1,
+        "cue": "hai tay hông, nhìn máy"
+      },
+      {
+        "video_id": "V104",
+        "dna": "DNA-V104-DENSE01",
+        "t": 3,
+        "cue": "đổi cử chỉ ngón tay, nhìn máy"
+      },
+      {
+        "video_id": "V104",
+        "dna": "DNA-V104-DENSE01",
+        "t": 3.5,
+        "cue": "hai tay mở ra, miệng mở"
+      },
+      {
+        "video_id": "V104",
+        "dna": "DNA-V104-DENSE01",
+        "t": 4,
+        "cue": "hai tay tạo tim trước ngực, cười"
+      },
+      {
+        "video_id": "V104",
+        "dna": "DNA-V104-DENSE01",
+        "t": 5,
+        "cue": "hai tay tách, miệng mở"
+      },
+      {
+        "video_id": "V107",
+        "dna": "DNA-V107-DENSE01",
+        "t": 0.5,
+        "cue": "ngón tay gần môi, môi tròn"
+      },
+      {
+        "video_id": "V107",
+        "dna": "DNA-V107-DENSE01",
+        "t": 1,
+        "cue": "hai tay dựng gần má, nhìn máy"
+      },
+      {
+        "video_id": "V107",
+        "dna": "DNA-V107-DENSE01",
+        "t": 1.5,
+        "cue": "một lòng bàn tay mở cạnh mặt, một tay ngang ngực, cười"
+      },
+      {
+        "video_id": "V107",
+        "dna": "DNA-V107-DENSE01",
+        "t": 2.5,
+        "cue": "hai ngón trỏ giơ cạnh má, cười"
+      },
+      {
+        "video_id": "V107",
+        "dna": "DNA-V107-DENSE01",
+        "t": 3,
+        "cue": "một lòng bàn tay ngang, một bàn tay dựng, mắt khép"
+      },
+      {
+        "video_id": "V107",
+        "dna": "DNA-V107-DENSE01",
+        "t": 3.5,
+        "cue": "một lòng bàn tay ngang đỡ tay dựng, cười"
+      },
+      {
+        "video_id": "V107",
+        "dna": "DNA-V107-DENSE01",
+        "t": 4,
+        "cue": "hai tay chỉ về má, miệng mở"
+      },
+      {
+        "video_id": "V107",
+        "dna": "DNA-V107-DENSE01",
+        "t": 5,
+        "cue": "hai tay tạo hình tròn gần ngực, mắt khép"
+      },
+      {
+        "video_id": "V112",
+        "dna": "DNA-V112-DENSE01",
+        "t": 0.5,
+        "cue": "ngón tay gần môi, môi tròn"
+      },
+      {
+        "video_id": "V112",
+        "dna": "DNA-V112-DENSE01",
+        "t": 1,
+        "cue": "hai tay dựng gần má, nhìn máy"
+      },
+      {
+        "video_id": "V112",
+        "dna": "DNA-V112-DENSE01",
+        "t": 1.5,
+        "cue": "một lòng bàn tay mở cạnh mặt, một tay ngang ngực, cười"
+      },
+      {
+        "video_id": "V112",
+        "dna": "DNA-V112-DENSE01",
+        "t": 2.5,
+        "cue": "hai ngón trỏ giơ cạnh má, cười"
+      },
+      {
+        "video_id": "V112",
+        "dna": "DNA-V112-DENSE01",
+        "t": 3,
+        "cue": "một lòng bàn tay ngang, một bàn tay dựng, mắt khép"
+      },
+      {
+        "video_id": "V112",
+        "dna": "DNA-V112-DENSE01",
+        "t": 3.5,
+        "cue": "một lòng bàn tay ngang đỡ tay dựng, cười"
+      },
+      {
+        "video_id": "V112",
+        "dna": "DNA-V112-DENSE01",
+        "t": 4,
+        "cue": "hai tay chỉ về má, miệng mở"
+      },
+      {
+        "video_id": "V112",
+        "dna": "DNA-V112-DENSE01",
+        "t": 5,
+        "cue": "hai tay tạo hình tròn gần ngực, mắt khép"
+      },
+      {
+        "video_id": "V122",
+        "dna": "DNA-V122-DENSE01",
+        "t": 3,
+        "cue": "giữ ngón cạnh đầu, mắt nhìn xuống"
+      },
+      {
+        "video_id": "V122",
+        "dna": "DNA-V122-DENSE01",
+        "t": 3.5,
+        "cue": "một tay cạnh đầu, miệng mở"
+      },
+      {
+        "video_id": "V122",
+        "dna": "DNA-V122-DENSE01",
+        "t": 5.5,
+        "cue": "hai lòng bàn tay mở ra bên, cười nhẹ"
+      },
+      {
+        "video_id": "V126",
+        "dna": "DNA-V126-DENSE01",
+        "t": 8.5,
+        "cue": "hai tay ở eo/hông, cười"
+      },
+      {
+        "video_id": "V126",
+        "dna": "DNA-V126-DENSE01",
+        "t": 9,
+        "cue": "tay mở gần eo, đầu lệch, miệng mở"
+      },
+      {
+        "video_id": "V126",
+        "dna": "DNA-V126-DENSE01",
+        "t": 11.5,
+        "cue": "một tay mở, tay kia ngang trên, nhìn máy"
+      },
+      {
+        "video_id": "V124",
+        "dna": "DNA-V124-DENSE01",
+        "t": 0,
+        "cue": "tay thấp, thân nghiêng nhẹ, miệng mở"
+      },
+      {
+        "video_id": "V124",
+        "dna": "DNA-V124-DENSE01",
+        "t": 2.5,
+        "cue": "hai tay chéo trước thân, cười"
+      },
+      {
+        "video_id": "V124",
+        "dna": "DNA-V124-DENSE01",
+        "t": 3.5,
+        "cue": "tay chéo, mắt khép/cười"
+      },
+      {
+        "video_id": "V124",
+        "dna": "DNA-V124-DENSE01",
+        "t": 4.5,
+        "cue": "hai tay mở cạnh hông, miệng mở"
+      },
+      {
+        "video_id": "V124",
+        "dna": "DNA-V124-DENSE01",
+        "t": 5.5,
+        "cue": "hai tay tạo khung ngón bất đối xứng, cười"
+      },
+      {
+        "video_id": "V128",
+        "dna": "DNA-V128-DENSE01",
+        "t": 3,
+        "cue": "hai tay hông, nhìn máy"
+      },
+      {
+        "video_id": "V128",
+        "dna": "DNA-V128-DENSE01",
+        "t": 6.5,
+        "cue": "tay mở thấp trước thân, nhìn máy"
+      },
+      {
+        "video_id": "V128",
+        "dna": "DNA-V128-DENSE01",
+        "t": 8.5,
+        "cue": "hai lòng bàn tay mở trước ngực, mắt khép"
+      },
+      {
+        "video_id": "V131",
+        "dna": "DNA-V131-DENSE01",
+        "t": 1.5,
+        "cue": "hai tay nắm nhẹ hai bên vải, cười"
+      },
+      {
+        "video_id": "V131",
+        "dna": "DNA-V131-DENSE01",
+        "t": 2.5,
+        "cue": "chính diện, hai tay thấp, cười"
+      },
+      {
+        "video_id": "V131",
+        "dna": "DNA-V131-DENSE02",
+        "t": 4,
+        "cue": "một tay ngang ngực, nhìn máy"
+      },
+      {
+        "video_id": "V137",
+        "dna": "DNA-V137-DENSE01",
+        "t": 1.266667,
+        "cue": "tay thả thấp, nhìn trước"
+      },
+      {
+        "video_id": "V137",
+        "dna": "DNA-V137-DENSE01",
+        "t": 1.5,
+        "cue": "nâng hai tay, miệng mở"
+      },
+      {
+        "video_id": "V137",
+        "dna": "DNA-V137-DENSE01",
+        "t": 3.266667,
+        "cue": "một tay gần má, cười"
+      },
+      {
+        "video_id": "V137",
+        "dna": "DNA-V137-DENSE01",
+        "t": 4,
+        "cue": "hai tay trước ngực, cười"
+      },
+      {
+        "video_id": "V149",
+        "dna": "DNA-V149-DENSE01",
+        "t": 3.266667,
+        "cue": "hai nắm tay cao, nhìn xuống"
+      },
+      {
+        "video_id": "V149",
+        "dna": "DNA-V149-DENSE01",
+        "t": 5.5,
+        "cue": "hai tay ngang ngực, nhìn xuống"
+      },
+      {
+        "video_id": "V158",
+        "dna": "DNA-V158-DENSE01",
+        "t": 4.5,
+        "cue": "hai tay thấp, miệng mở"
+      },
+      {
+        "video_id": "V158",
+        "dna": "DNA-V158-DENSE01",
+        "t": 5.5,
+        "cue": "hai cẳng tay ngang, miệng mở"
+      },
+      {
+        "video_id": "V158",
+        "dna": "DNA-V158-DENSE01",
+        "t": 5.766667,
+        "cue": "hai cẳng tay ngang, cười"
+      },
+      {
+        "video_id": "V171",
+        "dna": "DNA-V171-DENSE01",
+        "t": 5,
+        "cue": "nắm tay cạnh má, mắt nhắm"
+      },
+      {
+        "video_id": "V171",
+        "dna": "DNA-V171-DENSE01",
+        "t": 5.266667,
+        "cue": "nắm tay cạnh má, miệng mở"
+      },
+      {
+        "video_id": "V171",
+        "dna": "DNA-V171-DENSE01",
+        "t": 5.5,
+        "cue": "nắm tay cạnh má, nhìn trước"
+      },
+      {
+        "video_id": "V171",
+        "dna": "DNA-V171-DENSE01",
+        "t": 6,
+        "cue": "tay cạnh má, miệng mở"
+      },
+      {
+        "video_id": "V171",
+        "dna": "DNA-V171-DENSE01",
+        "t": 6.266667,
+        "cue": "ngón trỏ tiến sát ống kính, cười"
+      },
+      {
+        "video_id": "V171",
+        "dna": "DNA-V171-DENSE01",
+        "t": 6.766667,
+        "cue": "thu tay về vai, cười"
+      },
+      {
+        "video_id": "V171",
+        "dna": "DNA-V171-DENSE01",
+        "t": 7,
+        "cue": "hai tay gần tóc và thân, cười"
+      },
+      {
+        "video_id": "V171",
+        "dna": "DNA-V171-DENSE01",
+        "t": 7.5,
+        "cue": "tay trước thân, miệng mở"
+      },
+      {
+        "video_id": "V172",
+        "dna": "DNA-V172-DENSE01",
+        "t": 5.266667,
+        "cue": "đổi vị trí cổ tay, nhìn xuống"
+      },
+      {
+        "video_id": "V316",
+        "dna": "DNA-V316-DENSE01",
+        "t": 9,
+        "cue": "hai người tay trước thân, người đen nhìn camera"
+      },
+      {
+        "video_id": "V321",
+        "dna": "DNA-V321-DENSE01",
+        "t": 5,
+        "cue": "hai tay gần vai, miệng cười nhẹ"
+      },
+      {
+        "video_id": "V321",
+        "dna": "DNA-V321-DENSE01",
+        "t": 5.266667,
+        "cue": "hai tay ngang vai, mắt nhìn xuống, miệng mở"
+      },
+      {
+        "video_id": "V321",
+        "dna": "DNA-V321-DENSE01",
+        "t": 5.5,
+        "cue": "hai tay ngang vai, mắt khép, miệng mở"
+      },
+      {
+        "video_id": "V321",
+        "dna": "DNA-V321-DENSE01",
+        "t": 5.766667,
+        "cue": "tay ngang vai, mắt mở, miệng mở"
+      },
+      {
+        "video_id": "V321",
+        "dna": "DNA-V321-DENSE01",
+        "t": 6,
+        "cue": "hai tay hạ và mở, nhìn trước"
+      },
+      {
+        "video_id": "V321",
+        "dna": "DNA-V321-DENSE01",
+        "t": 6.266667,
+        "cue": "tay nâng lại, cười nhẹ"
+      },
+      {
+        "video_id": "V321",
+        "dna": "DNA-V321-DENSE01",
+        "t": 6.5,
+        "cue": "hai ngón trỏ hướng má, cười"
+      },
+      {
+        "video_id": "V321",
+        "dna": "DNA-V321-DENSE01",
+        "t": 6.766667,
+        "cue": "hai ngón trỏ dựng cạnh má, nhắm một mắt"
+      },
+      {
+        "video_id": "V321",
+        "dna": "DNA-V321-DENSE01",
+        "t": 7,
+        "cue": "hai ngón trỏ hướng má, cười"
+      },
+      {
+        "video_id": "V321",
+        "dna": "DNA-V321-DENSE01",
+        "t": 7.266667,
+        "cue": "hai ngón trỏ dựng cạnh má, cười"
+      },
+      {
+        "video_id": "V321",
+        "dna": "DNA-V321-DENSE01",
+        "t": 7.5,
+        "cue": "hai ngón trỏ hướng vùng miệng, cười"
+      },
+      {
+        "video_id": "V321",
+        "dna": "DNA-V321-DENSE01",
+        "t": 7.766667,
+        "cue": "hai ngón trỏ cạnh má, miệng mở"
+      },
+      {
+        "video_id": "V321",
+        "dna": "DNA-V321-DENSE01",
+        "t": 8,
+        "cue": "hai ngón trỏ hướng má, chu môi"
+      },
+      {
+        "video_id": "V340",
+        "dna": "DNA-V340-DENSE01",
+        "t": 4,
+        "cue": "hai tim ngón, cười"
+      },
+      {
+        "video_id": "V340",
+        "dna": "DNA-V340-DENSE01",
+        "t": 4.766667,
+        "cue": "tay đổi cao thấp, môi chúm"
+      },
+      {
+        "video_id": "V340",
+        "dna": "DNA-V340-DENSE01",
+        "t": 5,
+        "cue": "hai tim ngón, cười nhẹ"
+      }
+    ],
+    "RETRIEVAL_CANDIDATES": [
+      {
+        "QDNA_ID": "Q-DNA-V003-DENSE01",
+        "parent": "DNA-V003-DENSE01",
+        "video_id": "V003",
+        "span_s": [
+          0,
+          5.5
+        ],
+        "file": "QDNA_V001_V035.json",
+        "record_kind": "SOURCE_SEQUENCE_REFINED"
+      },
+      {
+        "QDNA_ID": "Q-DNA-V037-DENSE01",
+        "parent": "DNA-V037-DENSE01",
+        "video_id": "V037",
+        "span_s": [
+          0,
+          5.5
+        ],
+        "file": "QDNA_V036_V070.json",
+        "record_kind": "SOURCE_SEQUENCE_REFINED"
+      },
+      {
+        "QDNA_ID": "Q-DNA-V052-DENSE01",
+        "parent": "DNA-V052-DENSE01",
+        "video_id": "V052",
+        "span_s": [
+          0,
+          5.5
+        ],
+        "file": "QDNA_V036_V070.json",
+        "record_kind": "SOURCE_SEQUENCE_REFINED"
+      },
+      {
+        "QDNA_ID": "Q-DNA-V076-DENSE01",
+        "parent": "DNA-V076-DENSE01",
+        "video_id": "V076",
+        "span_s": [
+          0,
+          5.5
+        ],
+        "file": "QDNA_V071_V105.json",
+        "record_kind": "SOURCE_SEQUENCE_REFINED"
+      },
+      {
+        "QDNA_ID": "Q-DNA-V092-DENSE01",
+        "parent": "DNA-V092-DENSE01",
+        "video_id": "V092",
+        "span_s": [
+          0,
+          5.5
+        ],
+        "file": "QDNA_V071_V105.json",
+        "record_kind": "SOURCE_SEQUENCE_REFINED"
+      },
+      {
+        "QDNA_ID": "Q-DNA-V104-DENSE01",
+        "parent": "DNA-V104-DENSE01",
+        "video_id": "V104",
+        "span_s": [
+          0,
+          5.5
+        ],
+        "file": "QDNA_V071_V105.json",
+        "record_kind": "SOURCE_SEQUENCE_REFINED"
+      },
+      {
+        "QDNA_ID": "Q-DNA-V107-DENSE01",
+        "parent": "DNA-V107-DENSE01",
+        "video_id": "V107",
+        "span_s": [
+          0,
+          5.5
+        ],
+        "file": "QDNA_V106_V140.json",
+        "record_kind": "SOURCE_SEQUENCE_REFINED"
+      },
+      {
+        "QDNA_ID": "Q-DNA-V112-DENSE01",
+        "parent": "DNA-V112-DENSE01",
+        "video_id": "V112",
+        "span_s": [
+          0,
+          5.5
+        ],
+        "file": "QDNA_V106_V140.json",
+        "record_kind": "SOURCE_SEQUENCE_REFINED"
+      },
+      {
+        "QDNA_ID": "Q-DNA-V122-DENSE01",
+        "parent": "DNA-V122-DENSE01",
+        "video_id": "V122",
+        "span_s": [
+          0,
+          5.5
+        ],
+        "file": "QDNA_V106_V140.json",
+        "record_kind": "SOURCE_SEQUENCE_REFINED"
+      },
+      {
+        "QDNA_ID": "Q-DNA-V126-DENSE01",
+        "parent": "DNA-V126-DENSE01",
+        "video_id": "V126",
+        "span_s": [
+          6,
+          11.5
+        ],
+        "file": "QDNA_V106_V140.json",
+        "record_kind": "SOURCE_SEQUENCE_REFINED"
+      },
+      {
+        "QDNA_ID": "Q-DNA-V124-DENSE01",
+        "parent": "DNA-V124-DENSE01",
+        "video_id": "V124",
+        "span_s": [
+          0,
+          5.5
+        ],
+        "file": "QDNA_V106_V140.json",
+        "record_kind": "SOURCE_SEQUENCE_REFINED"
+      },
+      {
+        "QDNA_ID": "Q-DNA-V128-DENSE01",
+        "parent": "DNA-V128-DENSE01",
+        "video_id": "V128",
+        "span_s": [
+          3,
+          8.5
+        ],
+        "file": "QDNA_V106_V140.json",
+        "record_kind": "SOURCE_SEQUENCE_REFINED"
+      },
+      {
+        "QDNA_ID": "Q-DNA-V131-DENSE01",
+        "parent": "DNA-V131-DENSE01",
+        "video_id": "V131",
+        "span_s": [
+          0,
+          3.5
+        ],
+        "file": "QDNA_V106_V140.json",
+        "record_kind": "SOURCE_SEQUENCE_REFINED"
+      },
+      {
+        "QDNA_ID": "Q-DNA-V131-DENSE02",
+        "parent": "DNA-V131-DENSE02",
+        "video_id": "V131",
+        "span_s": [
+          4,
+          6.5
+        ],
+        "file": "QDNA_V106_V140.json",
+        "record_kind": "SOURCE_SEQUENCE_REFINED"
+      },
+      {
+        "QDNA_ID": "Q-DNA-V137-DENSE01",
+        "parent": "DNA-V137-DENSE01",
+        "video_id": "V137",
+        "span_s": [
+          1,
+          4
+        ],
+        "file": "QDNA_V106_V140.json",
+        "record_kind": "SOURCE_SEQUENCE_REFINED"
+      },
+      {
+        "QDNA_ID": "Q-DNA-V149-DENSE01",
+        "parent": "DNA-V149-DENSE01",
+        "video_id": "V149",
+        "span_s": [
+          3,
+          6
+        ],
+        "file": "QDNA_V141_V175.json",
+        "record_kind": "SOURCE_SEQUENCE_REFINED"
+      },
+      {
+        "QDNA_ID": "Q-DNA-V158-DENSE01",
+        "parent": "DNA-V158-DENSE01",
+        "video_id": "V158",
+        "span_s": [
+          3,
+          6
+        ],
+        "file": "QDNA_V141_V175.json",
+        "record_kind": "SOURCE_SEQUENCE_REFINED"
+      },
+      {
+        "QDNA_ID": "Q-DNA-V171-DENSE01",
+        "parent": "DNA-V171-DENSE01",
+        "video_id": "V171",
+        "span_s": [
+          5,
+          8
+        ],
+        "file": "QDNA_V141_V175.json",
+        "record_kind": "SOURCE_SEQUENCE_REFINED"
+      },
+      {
+        "QDNA_ID": "Q-DNA-V172-DENSE01",
+        "parent": "DNA-V172-DENSE01",
+        "video_id": "V172",
+        "span_s": [
+          4,
+          7
+        ],
+        "file": "QDNA_V141_V175.json",
+        "record_kind": "SOURCE_SEQUENCE_REFINED"
+      },
+      {
+        "QDNA_ID": "Q-DNA-V316-DENSE01",
+        "parent": "DNA-V316-DENSE01",
+        "video_id": "V316",
+        "span_s": [
+          6,
+          9
+        ],
+        "file": "QDNA_V316_V345.json",
+        "record_kind": "SOURCE_SEQUENCE_REFINED"
+      },
+      {
+        "QDNA_ID": "Q-DNA-V321-DENSE01",
+        "parent": "DNA-V321-DENSE01",
+        "video_id": "V321",
+        "span_s": [
+          5,
+          8
+        ],
+        "file": "QDNA_V316_V345.json",
+        "record_kind": "SOURCE_SEQUENCE_REFINED"
+      },
+      {
+        "QDNA_ID": "Q-DNA-V340-DENSE01",
+        "parent": "DNA-V340-DENSE01",
+        "video_id": "V340",
+        "span_s": [
+          3,
+          6
+        ],
+        "file": "QDNA_V316_V345.json",
+        "record_kind": "SOURCE_SEQUENCE_REFINED"
+      }
+    ],
+    "PRODUCTION_STATUS": "PROMPT_DESIGNED_NOT_RENDER_TESTED",
+    "PRODUCTION_RULE": "Lấy một cue đồng thời cụ thể từ nguồn; thiết kế ảnh ở pose đó hoặc pose liền trước hợp lệ. Khi animate, duy trì cảm xúc trên mặt trong lúc tay diễn đạt, đổi sắc thái theo chuỗi cue đã chọn.",
+    "APPLICABILITY": "Dance/gesture thấy mặt và tay.",
+    "AVOID": "Không ép lip sync, không xem tốc độ là charisma.",
+    "QUALITY_GATE": "Kiểm tra 0–2s mặt/tay đồng bộ ý đồ; đối chứng với biểu cảm trung tính.",
+    "VALIDATION_STATUS": "NOT_RUN",
+    "PERFORMANCE_STATUS": "UNVERIFIED",
+    "RETRIEVAL_NOTE": "RETRIEVAL_CANDIDATES are source-linked candidates; inspect actual record and span before use. EXACT_OBSERVED_CUES are sampled annotations, not tracked trajectories. Shared footage/creator not resolved."
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "schema": "ai-fashion-studio.meta-record-export.v1",
+  "record_id": "EXP-V321-DENSE01",
+  "record_type": "expression",
+  "generated_from_commit": "58329ba6e614ec62ba99bea3cb2fbbf580a162b7",
+  "source_path": "MOTION_ENGINE/V1.6.0_B014/EXPRESSION_DNA.json",
+  "source_blob_sha": "924810a14db8a72bb961c48ccf7084ec762e9768",
+  "record_is_exact_source_object": true,
+  "export_is_cache_not_canonical": true,
+  "record": {
+    "EXPRESSION_ID": "EXP-V321-DENSE01",
+    "DNA_ID": "DNA-V321-DENSE01",
+    "source_video_id": "V321",
+    "timestamp": {
+      "sample_points_s": [
+        5,
+        5.266667,
+        5.5,
+        5.766667,
+        6,
+        6.266667,
+        6.5,
+        6.766667,
+        7,
+        7.266667,
+        7.5,
+        7.766667,
+        8
+      ],
+      "observed_span_s": [
+        5,
+        8
+      ],
+      "boundary_status": "CAP_PROP_POS_MSEC_SAMPLE_POINTS"
+    },
+    "face": {
+      "value": "See timeline where visible; no internal emotion inference.",
+      "status": "OBSERVED"
+    },
+    "head": {
+      "value": "See timeline where visible; otherwise UNKNOWN.",
+      "status": "OBSERVED"
+    },
+    "gaze": {
+      "value": null,
+      "status": "UNKNOWN"
+    },
+    "coordination": {
+      "type": "OBSERVED_POINT_SEQUENCE",
+      "sample_interval_target_s": 0.25,
+      "poses": [
+        {
+          "timestamp_s": 5,
+          "observed_pose_and_coordination": "Hai tay gần vai, miệng cười nhẹ",
+          "status": "OBSERVED"
+        },
+        {
+          "timestamp_s": 5.266667,
+          "observed_pose_and_coordination": "Hai tay ngang vai, mắt nhìn xuống, miệng mở",
+          "status": "OBSERVED"
+        },
+        {
+          "timestamp_s": 5.5,
+          "observed_pose_and_coordination": "Hai tay ngang vai, mắt khép, miệng mở",
+          "status": "OBSERVED"
+        },
+        {
+          "timestamp_s": 5.766667,
+          "observed_pose_and_coordination": "Tay ngang vai, mắt mở, miệng mở",
+          "status": "OBSERVED"
+        },
+        {
+          "timestamp_s": 6,
+          "observed_pose_and_coordination": "Hai tay hạ và mở, nhìn trước",
+          "status": "OBSERVED"
+        },
+        {
+          "timestamp_s": 6.266667,
+          "observed_pose_and_coordination": "Tay nâng lại, cười nhẹ",
+          "status": "OBSERVED"
+        },
+        {
+          "timestamp_s": 6.5,
+          "observed_pose_and_coordination": "Hai ngón trỏ hướng má, cười",
+          "status": "OBSERVED"
+        },
+        {
+          "timestamp_s": 6.766667,
+          "observed_pose_and_coordination": "Hai ngón trỏ dựng cạnh má, nhắm một mắt",
+          "status": "OBSERVED"
+        },
+        {
+          "timestamp_s": 7,
+          "observed_pose_and_coordination": "Hai ngón trỏ hướng má, cười",
+          "status": "OBSERVED"
+        },
+        {
+          "timestamp_s": 7.266667,
+          "observed_pose_and_coordination": "Hai ngón trỏ dựng cạnh má, cười",
+          "status": "OBSERVED"
+        },
+        {
+          "timestamp_s": 7.5,
+          "observed_pose_and_coordination": "Hai ngón trỏ hướng vùng miệng, cười",
+          "status": "OBSERVED"
+        },
+        {
+          "timestamp_s": 7.766667,
+          "observed_pose_and_coordination": "Hai ngón trỏ cạnh má, miệng mở",
+          "status": "OBSERVED"
+        },
+        {
+          "timestamp_s": 8,
+          "observed_pose_and_coordination": "Hai ngón trỏ hướng má, chu môi",
+          "status": "OBSERVED"
+        }
+      ],
+      "source_duration_s": 19.920998,
+      "interpolation": "NOT_MEASURED"
+    },
+    "status": "OBSERVED",
+    "evidence_refs": [
+      "SOURCE_SNAPSHOT_B014.zip::batch014_evidence/V321_focus.jpg"
+    ],
+    "notes": "Frame observations only; no landmark tracking."
+  }
+}

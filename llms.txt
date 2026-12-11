@@ -36,3 +36,10 @@ Rules:
 - COMMON DNA is considered before motion selection.
 - Never invent IDs, evidence, timestamps, measured values or validation.
 - If GitHub retrieval fails, report KNOWLEDGE_BASE_UNAVAILABLE; if partial, report LIMITED_RETRIEVAL.
+
+
+Fallback for AI browsers that block raw/API outlinks:
+- Open GitHub-rendered file pages directly: https://github.com/tienhuongvn2017-max/AI_FASHION_STUDIO/blob/<COMMIT_SHA>/<PATH>?plain=1
+- Pin <COMMIT_SHA> to the current main head. Open each required file URL directly if link-following is blocked.
+- For images, open the GitHub blob page first; use ?raw=1 or pinned raw binary only if needed. A page open is not visual inspection: image pixels must reach the actual vision input.
+- Smoke-test image paths at commit 58329ba6e614ec62ba99bea3cb2fbbf580a162b7: CHARACTERS/MODEL_023/CONCEPT_FACE.png (59ae4e7d30b7368e764cfac29e5afae33df817ee), CHARACTERS/MODEL_002/ORIGINAL.jpg (d89cf0e20849cfcffe148a6ecf35e1861aa8e45c), BACKGROUNDS/BG_001.png (1b4fa306d2e2af83cf4d4ab0edf9080114ccb277).

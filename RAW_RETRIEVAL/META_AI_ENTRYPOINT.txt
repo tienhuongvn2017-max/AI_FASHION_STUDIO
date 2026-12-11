@@ -1,5 +1,17 @@
-META AI RAW LINK FOLLOW TEST — v0.1
-This file tests whether Meta AI can open an absolute URL found inside a fetched document, without the user separately pasting it. This is a pilot, not the full knowledge base.
-Open the exact URL below using your retrieval capability; do not construct, rewrite, or substitute it. Do not merely repeat this link.
-https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RAW_RETRIEVAL/PILOT_FACE_FIRST_V321.txt
-From the target file ONLY, return verification_token, source_commit, common.id, motion.id, qdna.id, qdna.actual_sample_span_s, qdna.samples, and the middle row of qdna.flow_norm_per_s_p50_p90_quantiles_over_time. State whether target content was actually retrieved, and whether it was complete or partial. If unavailable, report FAIL and the actual error; do not guess. Do not create a video prompt in this test.
+META AI DIRECT ACCESS ROUTER — v1.1
+
+Canonical repository: https://github.com/tienhuongvn2017-max/AI_FASHION_STUDIO
+Adapter branch: feature/meta-github-html-access-fallback
+
+FIRST ACTION — paste this single URL directly into Meta AI:
+https://github.com/tienhuongvn2017-max/AI_FASHION_STUDIO/blob/feature/meta-github-html-access-fallback/META_AI_EXPORT/v1/RECORD_BUNDLE.json?plain=1
+
+This one JSON body contains all six V321 exact-record exports with provenance. Do not derive six URLs from the index; that procedure failed with NO_STORED_COPY. Verify all six record bodies and provenance inside the bundle.
+
+Index (secondary):
+https://github.com/tienhuongvn2017-max/AI_FASHION_STUDIO/blob/feature/meta-github-html-access-fallback/META_AI_EXPORT/v1/INDEX.json?plain=1
+
+Image test — paste this raw binary URL directly:
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/58329ba6e614ec62ba99bea3cb2fbbf580a162b7/BACKGROUNDS/BG_001.png
+
+Only report PIXELS_REACHED_VISION if actual pixels reached vision input. A page, filename, preview or Base64 text is not visual inspection. The bundle remains a transport cache; canonical knowledge remains on main. This is a six-record pilot, not a full-library mirror.
