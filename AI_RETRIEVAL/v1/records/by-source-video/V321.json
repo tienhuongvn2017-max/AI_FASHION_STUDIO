@@ -1,0 +1,5863 @@
+{
+  "retrieval_schema": "ai-fashion-studio.record-bundle.v1",
+  "bundle_id": "SOURCE_VIDEO_V321",
+  "generated_from_commit": "58329ba6e614ec62ba99bea3cb2fbbf580a162b7",
+  "immutable_source_snapshot": true,
+  "records": {
+    "common_dna": [
+      {
+        "COMMON_DNA_ID": "CDNA-R005-001",
+        "NAME": "tay gần mặt/đầu",
+        "TYPE": "MOTIF",
+        "PRIORITY": "HIGH",
+        "EVIDENCE_STATUS": "SOURCE_DESCRIPTIVE_NOT_PERFORMANCE_VALIDATED",
+        "SOURCE_VIDEO_IDS": [
+          "V003",
+          "V009",
+          "V014",
+          "V015",
+          "V028",
+          "V035",
+          "V037",
+          "V044",
+          "V048",
+          "V052",
+          "V063",
+          "V075",
+          "V089",
+          "V093",
+          "V104",
+          "V107",
+          "V111",
+          "V112",
+          "V121",
+          "V122",
+          "V126",
+          "V131",
+          "V133",
+          "V135",
+          "V137",
+          "V138",
+          "V140",
+          "V142",
+          "V144",
+          "V146",
+          "V147",
+          "V148",
+          "V149",
+          "V151",
+          "V158",
+          "V161",
+          "V164",
+          "V168",
+          "V169",
+          "V170",
+          "V171",
+          "V175",
+          "V312",
+          "V315",
+          "V321",
+          "V323",
+          "V324",
+          "V331"
+        ],
+        "SOURCE_COUNT": 48,
+        "INDEPENDENT_SOURCE_COUNT": null,
+        "EVIDENCE": {
+          "mention_count_123": 48,
+          "mention_count_23_dense": 15,
+          "denominators": [
+            123,
+            23
+          ],
+          "method": "Case-insensitive regex mentions in actual source description and MOTION_TIMELINE observed descriptions/cues; union by video ID. No claim that unmentioned features absent. Dense subset selected historically, not random. Same-cue regex is a separate check.",
+          "regex": "(?:tay|ngón|nắm tay|bàn tay|lòng bàn tay)[^;,.]{0,20}(?:gần|cạnh|quanh|trước|chỉ về|chỉ vào|chỉ)[^;,.]{0,12}(?:mặt|má|cằm|môi|miệng|mắt|trán|tai|đầu)|chỉ má|chỉ cằm|chỉ môi|tay quanh mặt"
+        },
+        "EXACT_OBSERVED_CUES": [
+          {
+            "video_id": "V003",
+            "dna_id": "DNA-V003-DENSE01",
+            "timestamp_s": 2,
+            "observed": "Một lòng bàn tay mở cạnh mặt, cười"
+          },
+          {
+            "video_id": "V003",
+            "dna_id": "DNA-V003-DENSE01",
+            "timestamp_s": 5.5,
+            "observed": "Hai nắm tay gần má, cười"
+          },
+          {
+            "video_id": "V003",
+            "dna_id": "DNA-V003-M02",
+            "timestamp_s": 2,
+            "observed": "Một lòng bàn tay mở cạnh mặt, cười"
+          },
+          {
+            "video_id": "V003",
+            "dna_id": "DNA-V003-M03",
+            "timestamp_s": 5.5,
+            "observed": "Hai nắm tay gần má, cười"
+          },
+          {
+            "video_id": "V037",
+            "dna_id": "DNA-V037-DENSE01",
+            "timestamp_s": 4,
+            "observed": "Tạo tim bằng hai tay gần miệng"
+          },
+          {
+            "video_id": "V037",
+            "dna_id": "DNA-V037-DENSE01",
+            "timestamp_s": 4.5,
+            "observed": "Hai tay gần má, miệng mở"
+          },
+          {
+            "video_id": "V037",
+            "dna_id": "DNA-V037-DENSE01",
+            "timestamp_s": 5,
+            "observed": "Cử chỉ ngón tay gần má, môi mở"
+          },
+          {
+            "video_id": "V037",
+            "dna_id": "DNA-V037-DENSE01",
+            "timestamp_s": 5.5,
+            "observed": "Hai lòng bàn tay mở trước ngực/mặt"
+          },
+          {
+            "video_id": "V037",
+            "dna_id": "DNA-V037-M03",
+            "timestamp_s": 4,
+            "observed": "Tạo tim bằng hai tay gần miệng"
+          },
+          {
+            "video_id": "V037",
+            "dna_id": "DNA-V037-M03",
+            "timestamp_s": 4.5,
+            "observed": "Hai tay gần má, miệng mở"
+          },
+          {
+            "video_id": "V037",
+            "dna_id": "DNA-V037-M03",
+            "timestamp_s": 5,
+            "observed": "Cử chỉ ngón tay gần má, môi mở"
+          },
+          {
+            "video_id": "V037",
+            "dna_id": "DNA-V037-M03",
+            "timestamp_s": 5.5,
+            "observed": "Hai lòng bàn tay mở trước ngực/mặt"
+          },
+          {
+            "video_id": "V052",
+            "dna_id": "DNA-V052-DENSE01",
+            "timestamp_s": 3.5,
+            "observed": "Một tay ngang trước ngực và một tay dựng gần mặt, mắt khép"
+          },
+          {
+            "video_id": "V052",
+            "dna_id": "DNA-V052-DENSE01",
+            "timestamp_s": 4.5,
+            "observed": "Hai tay vẫn tạo khung quanh mặt, cười"
+          },
+          {
+            "video_id": "V052",
+            "dna_id": "DNA-V052-M02",
+            "timestamp_s": 3.5,
+            "observed": "Một tay ngang trước ngực và một tay dựng gần mặt, mắt khép"
+          },
+          {
+            "video_id": "V052",
+            "dna_id": "DNA-V052-M03",
+            "timestamp_s": 4.5,
+            "observed": "Hai tay vẫn tạo khung quanh mặt, cười"
+          },
+          {
+            "video_id": "V104",
+            "dna_id": "DNA-V104-DENSE01",
+            "timestamp_s": 2,
+            "observed": "Một ngón gần cằm, một tay chỉ trước"
+          },
+          {
+            "video_id": "V104",
+            "dna_id": "DNA-V104-DENSE01",
+            "timestamp_s": 4.5,
+            "observed": "Hai tay tạo khung tam giác gần miệng"
+          },
+          {
+            "video_id": "V104",
+            "dna_id": "DNA-V104-M02",
+            "timestamp_s": 2,
+            "observed": "Một ngón gần cằm, một tay chỉ trước"
+          },
+          {
+            "video_id": "V104",
+            "dna_id": "DNA-V104-M03",
+            "timestamp_s": 4.5,
+            "observed": "Hai tay tạo khung tam giác gần miệng"
+          },
+          {
+            "video_id": "V107",
+            "dna_id": "DNA-V107-DENSE01",
+            "timestamp_s": 0,
+            "observed": "Hai tay tạo hình ngón gần miệng, đầu lệch"
+          },
+          {
+            "video_id": "V107",
+            "dna_id": "DNA-V107-DENSE01",
+            "timestamp_s": 0.5,
+            "observed": "Ngón tay gần môi, môi tròn"
+          },
+          {
+            "video_id": "V107",
+            "dna_id": "DNA-V107-DENSE01",
+            "timestamp_s": 1,
+            "observed": "Hai tay dựng gần má, nhìn máy"
+          },
+          {
+            "video_id": "V107",
+            "dna_id": "DNA-V107-DENSE01",
+            "timestamp_s": 1.5,
+            "observed": "Một lòng bàn tay mở cạnh mặt, một tay ngang ngực, cười"
+          },
+          {
+            "video_id": "V107",
+            "dna_id": "DNA-V107-DENSE01",
+            "timestamp_s": 2.5,
+            "observed": "Hai ngón trỏ giơ cạnh má, cười"
+          },
+          {
+            "video_id": "V107",
+            "dna_id": "DNA-V107-DENSE01",
+            "timestamp_s": 4,
+            "observed": "Hai tay chỉ về má, miệng mở"
+          },
+          {
+            "video_id": "V107",
+            "dna_id": "DNA-V107-DENSE01",
+            "timestamp_s": 4.5,
+            "observed": "Giữ chỉ má, nhìn máy"
+          },
+          {
+            "video_id": "V107",
+            "dna_id": "DNA-V107-DENSE01",
+            "timestamp_s": 5.5,
+            "observed": "Hai bàn tay mở gần mặt, một tay dựng"
+          },
+          {
+            "video_id": "V107",
+            "dna_id": "DNA-V107-M01",
+            "timestamp_s": 0,
+            "observed": "Hai tay tạo hình ngón gần miệng, đầu lệch"
+          },
+          {
+            "video_id": "V107",
+            "dna_id": "DNA-V107-M01",
+            "timestamp_s": 0.5,
+            "observed": "Ngón tay gần môi, môi tròn"
+          },
+          {
+            "video_id": "V107",
+            "dna_id": "DNA-V107-M01",
+            "timestamp_s": 1,
+            "observed": "Hai tay dựng gần má, nhìn máy"
+          },
+          {
+            "video_id": "V107",
+            "dna_id": "DNA-V107-M01",
+            "timestamp_s": 1.5,
+            "observed": "Một lòng bàn tay mở cạnh mặt, một tay ngang ngực, cười"
+          },
+          {
+            "video_id": "V107",
+            "dna_id": "DNA-V107-M02",
+            "timestamp_s": 2.5,
+            "observed": "Hai ngón trỏ giơ cạnh má, cười"
+          },
+          {
+            "video_id": "V107",
+            "dna_id": "DNA-V107-M03",
+            "timestamp_s": 4,
+            "observed": "Hai tay chỉ về má, miệng mở"
+          },
+          {
+            "video_id": "V107",
+            "dna_id": "DNA-V107-M03",
+            "timestamp_s": 4.5,
+            "observed": "Giữ chỉ má, nhìn máy"
+          },
+          {
+            "video_id": "V107",
+            "dna_id": "DNA-V107-M03",
+            "timestamp_s": 5.5,
+            "observed": "Hai bàn tay mở gần mặt, một tay dựng"
+          },
+          {
+            "video_id": "V112",
+            "dna_id": "DNA-V112-DENSE01",
+            "timestamp_s": 0,
+            "observed": "Hai tay tạo hình ngón gần miệng, đầu lệch"
+          },
+          {
+            "video_id": "V112",
+            "dna_id": "DNA-V112-DENSE01",
+            "timestamp_s": 0.5,
+            "observed": "Ngón tay gần môi, môi tròn"
+          },
+          {
+            "video_id": "V112",
+            "dna_id": "DNA-V112-DENSE01",
+            "timestamp_s": 1,
+            "observed": "Hai tay dựng gần má, nhìn máy"
+          },
+          {
+            "video_id": "V112",
+            "dna_id": "DNA-V112-DENSE01",
+            "timestamp_s": 1.5,
+            "observed": "Một lòng bàn tay mở cạnh mặt, một tay ngang ngực, cười"
+          },
+          {
+            "video_id": "V112",
+            "dna_id": "DNA-V112-DENSE01",
+            "timestamp_s": 2.5,
+            "observed": "Hai ngón trỏ giơ cạnh má, cười"
+          },
+          {
+            "video_id": "V112",
+            "dna_id": "DNA-V112-DENSE01",
+            "timestamp_s": 4,
+            "observed": "Hai tay chỉ về má, miệng mở"
+          },
+          {
+            "video_id": "V112",
+            "dna_id": "DNA-V112-DENSE01",
+            "timestamp_s": 4.5,
+            "observed": "Giữ chỉ má, nhìn máy"
+          },
+          {
+            "video_id": "V112",
+            "dna_id": "DNA-V112-DENSE01",
+            "timestamp_s": 5.5,
+            "observed": "Hai bàn tay mở gần mặt, một tay dựng"
+          },
+          {
+            "video_id": "V112",
+            "dna_id": "DNA-V112-M01",
+            "timestamp_s": 0,
+            "observed": "Hai tay tạo hình ngón gần miệng, đầu lệch"
+          },
+          {
+            "video_id": "V112",
+            "dna_id": "DNA-V112-M01",
+            "timestamp_s": 0.5,
+            "observed": "Ngón tay gần môi, môi tròn"
+          },
+          {
+            "video_id": "V112",
+            "dna_id": "DNA-V112-M01",
+            "timestamp_s": 1,
+            "observed": "Hai tay dựng gần má, nhìn máy"
+          },
+          {
+            "video_id": "V112",
+            "dna_id": "DNA-V112-M01",
+            "timestamp_s": 1.5,
+            "observed": "Một lòng bàn tay mở cạnh mặt, một tay ngang ngực, cười"
+          },
+          {
+            "video_id": "V112",
+            "dna_id": "DNA-V112-M02",
+            "timestamp_s": 2.5,
+            "observed": "Hai ngón trỏ giơ cạnh má, cười"
+          },
+          {
+            "video_id": "V112",
+            "dna_id": "DNA-V112-M03",
+            "timestamp_s": 4,
+            "observed": "Hai tay chỉ về má, miệng mở"
+          },
+          {
+            "video_id": "V112",
+            "dna_id": "DNA-V112-M03",
+            "timestamp_s": 4.5,
+            "observed": "Giữ chỉ má, nhìn máy"
+          },
+          {
+            "video_id": "V112",
+            "dna_id": "DNA-V112-M03",
+            "timestamp_s": 5.5,
+            "observed": "Hai bàn tay mở gần mặt, một tay dựng"
+          },
+          {
+            "video_id": "V122",
+            "dna_id": "DNA-V122-DENSE01",
+            "timestamp_s": 2.5,
+            "observed": "Một tay tạo cử chỉ ngón cạnh đầu, tay kia thấp"
+          },
+          {
+            "video_id": "V122",
+            "dna_id": "DNA-V122-DENSE01",
+            "timestamp_s": 3,
+            "observed": "Giữ ngón cạnh đầu, mắt nhìn xuống"
+          },
+          {
+            "video_id": "V122",
+            "dna_id": "DNA-V122-DENSE01",
+            "timestamp_s": 3.5,
+            "observed": "Một tay cạnh đầu, miệng mở"
+          },
+          {
+            "video_id": "V122",
+            "dna_id": "DNA-V122-DENSE01",
+            "timestamp_s": 4.5,
+            "observed": "Hai lòng bàn tay mở gần mặt"
+          },
+          {
+            "video_id": "V122",
+            "dna_id": "DNA-V122-M02",
+            "timestamp_s": 2.5,
+            "observed": "Một tay tạo cử chỉ ngón cạnh đầu, tay kia thấp"
+          },
+          {
+            "video_id": "V122",
+            "dna_id": "DNA-V122-M02",
+            "timestamp_s": 3,
+            "observed": "Giữ ngón cạnh đầu, mắt nhìn xuống"
+          },
+          {
+            "video_id": "V122",
+            "dna_id": "DNA-V122-M02",
+            "timestamp_s": 3.5,
+            "observed": "Một tay cạnh đầu, miệng mở"
+          },
+          {
+            "video_id": "V122",
+            "dna_id": "DNA-V122-M03",
+            "timestamp_s": 4.5,
+            "observed": "Hai lòng bàn tay mở gần mặt"
+          },
+          {
+            "video_id": "V126",
+            "dna_id": "DNA-V126-DENSE01",
+            "timestamp_s": 7,
+            "observed": "Một tay chỉ ra trước, một ngón gần môi"
+          },
+          {
+            "video_id": "V126",
+            "dna_id": "DNA-V126-DENSE01",
+            "timestamp_s": 10.5,
+            "observed": "Hai tay nâng cạnh đầu, cử chỉ ngón cái"
+          },
+          {
+            "video_id": "V126",
+            "dna_id": "DNA-V126-M01",
+            "timestamp_s": 7,
+            "observed": "Một tay chỉ ra trước, một ngón gần môi"
+          },
+          {
+            "video_id": "V126",
+            "dna_id": "DNA-V126-M03",
+            "timestamp_s": 10.5,
+            "observed": "Hai tay nâng cạnh đầu, cử chỉ ngón cái"
+          },
+          {
+            "video_id": "V131",
+            "dna_id": "DNA-V131-DENSE03",
+            "timestamp_s": 8,
+            "observed": "Tay cao gần trán, tay kia ngang eo, thân nghiêng"
+          },
+          {
+            "video_id": "V131",
+            "dna_id": "DNA-V131-M02",
+            "timestamp_s": 8,
+            "observed": "Tay cao gần trán, tay kia ngang eo, thân nghiêng"
+          },
+          {
+            "video_id": "V133",
+            "dna_id": "DNA-V133-SAMPLE01",
+            "timestamp_s": 6.266667,
+            "observed": "Ngón gần má"
+          },
+          {
+            "video_id": "V133",
+            "dna_id": "DNA-V133-SAMPLE01",
+            "timestamp_s": 7.5,
+            "observed": "Lòng bàn tay cạnh má"
+          },
+          {
+            "video_id": "V135",
+            "dna_id": "DNA-V135-SAMPLE01",
+            "timestamp_s": 6.666667,
+            "observed": "Một tay gần má, tay kia thấp"
+          },
+          {
+            "video_id": "V135",
+            "dna_id": "DNA-V135-SAMPLE01",
+            "timestamp_s": 10,
+            "observed": "Tay cạnh cằm, tay kia qua eo"
+          },
+          {
+            "video_id": "V135",
+            "dna_id": "DNA-V135-SAMPLE01",
+            "timestamp_s": 18.333333,
+            "observed": "Tay gần môi và ngực"
+          },
+          {
+            "video_id": "V137",
+            "dna_id": "DNA-V137-SAMPLE01",
+            "timestamp_s": 1.666667,
+            "observed": "Hai tay gần môi"
+          },
+          {
+            "video_id": "V137",
+            "dna_id": "DNA-V137-SAMPLE01",
+            "timestamp_s": 3.333333,
+            "observed": "Một ngón gần má"
+          },
+          {
+            "video_id": "V137",
+            "dna_id": "DNA-V137-SAMPLE01",
+            "timestamp_s": 7.466667,
+            "observed": "Hai tay gần cằm"
+          },
+          {
+            "video_id": "V137",
+            "dna_id": "DNA-V137-DENSE01",
+            "timestamp_s": 1.766667,
+            "observed": "Hai tay gần môi"
+          },
+          {
+            "video_id": "V137",
+            "dna_id": "DNA-V137-DENSE01",
+            "timestamp_s": 2,
+            "observed": "Hai tay gần môi"
+          },
+          {
+            "video_id": "V137",
+            "dna_id": "DNA-V137-DENSE01",
+            "timestamp_s": 2.5,
+            "observed": "Hai lòng bàn tay mở cạnh mặt"
+          },
+          {
+            "video_id": "V137",
+            "dna_id": "DNA-V137-DENSE01",
+            "timestamp_s": 3.266667,
+            "observed": "Một tay gần má, cười"
+          },
+          {
+            "video_id": "V137",
+            "dna_id": "DNA-V137-DENSE01",
+            "timestamp_s": 3.766667,
+            "observed": "Hai tay gần miệng và ngực"
+          },
+          {
+            "video_id": "V137",
+            "dna_id": "DNA-V137-M01",
+            "timestamp_s": 1.766667,
+            "observed": "Hai tay gần môi"
+          },
+          {
+            "video_id": "V137",
+            "dna_id": "DNA-V137-M01",
+            "timestamp_s": 2,
+            "observed": "Hai tay gần môi"
+          },
+          {
+            "video_id": "V137",
+            "dna_id": "DNA-V137-M01",
+            "timestamp_s": 2.5,
+            "observed": "Hai lòng bàn tay mở cạnh mặt"
+          },
+          {
+            "video_id": "V137",
+            "dna_id": "DNA-V137-M02",
+            "timestamp_s": 2.5,
+            "observed": "Hai lòng bàn tay mở cạnh mặt"
+          },
+          {
+            "video_id": "V137",
+            "dna_id": "DNA-V137-M02",
+            "timestamp_s": 3.266667,
+            "observed": "Một tay gần má, cười"
+          },
+          {
+            "video_id": "V137",
+            "dna_id": "DNA-V137-M02",
+            "timestamp_s": 3.766667,
+            "observed": "Hai tay gần miệng và ngực"
+          },
+          {
+            "video_id": "V138",
+            "dna_id": "DNA-V138-SAMPLE01",
+            "timestamp_s": 14.933333,
+            "observed": "Ngón gần môi, tay kia thấp"
+          },
+          {
+            "video_id": "V140",
+            "dna_id": "DNA-V140-SAMPLE01",
+            "timestamp_s": 3.366667,
+            "observed": "Tay gần trán"
+          },
+          {
+            "video_id": "V142",
+            "dna_id": "DNA-V142-SAMPLE01",
+            "timestamp_s": 4.133333,
+            "observed": "Nắm tay cạnh má"
+          },
+          {
+            "video_id": "V142",
+            "dna_id": "DNA-V142-SAMPLE01",
+            "timestamp_s": 5.8,
+            "observed": "Hai tay nâng gần mặt"
+          },
+          {
+            "video_id": "V144",
+            "dna_id": "DNA-V144-SAMPLE01",
+            "timestamp_s": 13.633333,
+            "observed": "Một tay cạnh má"
+          },
+          {
+            "video_id": "V146",
+            "dna_id": "DNA-V146-SAMPLE01",
+            "timestamp_s": 1.666667,
+            "observed": "Hai ngón gần đầu"
+          },
+          {
+            "video_id": "V146",
+            "dna_id": "DNA-V146-SAMPLE01",
+            "timestamp_s": 3.3,
+            "observed": "Tay mở cạnh trán"
+          },
+          {
+            "video_id": "V146",
+            "dna_id": "DNA-V146-SAMPLE01",
+            "timestamp_s": 4.1,
+            "observed": "Ngón cạnh mắt"
+          },
+          {
+            "video_id": "V146",
+            "dna_id": "DNA-V146-SAMPLE01",
+            "timestamp_s": 4.933333,
+            "observed": "Một bàn tay mở trước đầu"
+          },
+          {
+            "video_id": "V146",
+            "dna_id": "DNA-V146-SAMPLE01",
+            "timestamp_s": 5.766667,
+            "observed": "Tay nâng cạnh đầu"
+          },
+          {
+            "video_id": "V146",
+            "dna_id": "DNA-V146-SAMPLE01",
+            "timestamp_s": 6.566667,
+            "observed": "Lòng bàn tay gần tai"
+          },
+          {
+            "video_id": "V147",
+            "dna_id": "DNA-V147-SAMPLE01",
+            "timestamp_s": 0.766667,
+            "observed": "Tay hông, ngón gần má"
+          },
+          {
+            "video_id": "V147",
+            "dna_id": "DNA-V147-SAMPLE01",
+            "timestamp_s": 6.8,
+            "observed": "Hai ngón chỉ đầu"
+          },
+          {
+            "video_id": "V148",
+            "dna_id": "DNA-V148-SAMPLE01",
+            "timestamp_s": 4.133333,
+            "observed": "Hai tay cạnh mặt"
+          },
+          {
+            "video_id": "V148",
+            "dna_id": "DNA-V148-SAMPLE01",
+            "timestamp_s": 4.966667,
+            "observed": "Hai ngón gần má"
+          },
+          {
+            "video_id": "V148",
+            "dna_id": "DNA-V148-SAMPLE01",
+            "timestamp_s": 5.8,
+            "observed": "Hai bàn tay trước môi"
+          },
+          {
+            "video_id": "V149",
+            "dna_id": "DNA-V149-SAMPLE01",
+            "timestamp_s": 9.033333,
+            "observed": "Nghiêng đầu, một tay gần cằm"
+          },
+          {
+            "video_id": "V151",
+            "dna_id": "DNA-V151-SAMPLE01",
+            "timestamp_s": 8.166667,
+            "observed": "Hai ngón chỉ cạnh đầu, mắt nhắm"
+          },
+          {
+            "video_id": "V151",
+            "dna_id": "DNA-V151-SAMPLE01",
+            "timestamp_s": 12.816667,
+            "observed": "Hai tay cạnh mặt"
+          },
+          {
+            "video_id": "V158",
+            "dna_id": "DNA-V158-SAMPLE01",
+            "timestamp_s": 8.666667,
+            "observed": "Một tay gần trán"
+          },
+          {
+            "video_id": "V161",
+            "dna_id": "DNA-V161-SAMPLE01",
+            "timestamp_s": 6.3,
+            "observed": "Tay gần cằm"
+          },
+          {
+            "video_id": "V161",
+            "dna_id": "DNA-V161-SAMPLE01",
+            "timestamp_s": 7.533333,
+            "observed": "Tay gần cằm"
+          },
+          {
+            "video_id": "V161",
+            "dna_id": "DNA-V161-DENSE01",
+            "timestamp_s": 7,
+            "observed": "Cả hai tay gần cằm, tay kia thấp"
+          },
+          {
+            "video_id": "V161",
+            "dna_id": "DNA-V161-DENSE01",
+            "timestamp_s": 7.5,
+            "observed": "Cả hai giữ tay gần cằm"
+          },
+          {
+            "video_id": "V161",
+            "dna_id": "DNA-V161-DENSE01",
+            "timestamp_s": 7.766667,
+            "observed": "Trước mở tay cạnh má, sau tay thấp"
+          },
+          {
+            "video_id": "V161",
+            "dna_id": "DNA-V161-DENSE01",
+            "timestamp_s": 8,
+            "observed": "Trước tay cạnh má, sau tay thấp"
+          },
+          {
+            "video_id": "V161",
+            "dna_id": "DNA-V161-DENSE01",
+            "timestamp_s": 9.266667,
+            "observed": "Cả hai tay gần cằm"
+          },
+          {
+            "video_id": "V161",
+            "dna_id": "DNA-V161-DENSE01",
+            "timestamp_s": 10,
+            "observed": "Trước tay gần mặt, sau hai tay nâng"
+          },
+          {
+            "video_id": "V161",
+            "dna_id": "DNA-V161-M01",
+            "timestamp_s": 7,
+            "observed": "Cả hai tay gần cằm, tay kia thấp"
+          },
+          {
+            "video_id": "V161",
+            "dna_id": "DNA-V161-M01",
+            "timestamp_s": 7.5,
+            "observed": "Cả hai giữ tay gần cằm"
+          },
+          {
+            "video_id": "V161",
+            "dna_id": "DNA-V161-M01",
+            "timestamp_s": 7.766667,
+            "observed": "Trước mở tay cạnh má, sau tay thấp"
+          },
+          {
+            "video_id": "V161",
+            "dna_id": "DNA-V161-M01",
+            "timestamp_s": 8,
+            "observed": "Trước tay cạnh má, sau tay thấp"
+          },
+          {
+            "video_id": "V161",
+            "dna_id": "DNA-V161-M02",
+            "timestamp_s": 9.266667,
+            "observed": "Cả hai tay gần cằm"
+          },
+          {
+            "video_id": "V161",
+            "dna_id": "DNA-V161-M02",
+            "timestamp_s": 10,
+            "observed": "Trước tay gần mặt, sau hai tay nâng"
+          },
+          {
+            "video_id": "V164",
+            "dna_id": "DNA-V164-SAMPLE01",
+            "timestamp_s": 14.533333,
+            "observed": "Ngón gần cằm"
+          },
+          {
+            "video_id": "V164",
+            "dna_id": "DNA-V164-SAMPLE01",
+            "timestamp_s": 16.133333,
+            "observed": "Nháy mắt, ngón gần cằm"
+          },
+          {
+            "video_id": "V164",
+            "dna_id": "DNA-V164-SAMPLE01",
+            "timestamp_s": 17.733333,
+            "observed": "Cười, ngón gần cằm"
+          },
+          {
+            "video_id": "V168",
+            "dna_id": "DNA-V168-SAMPLE01",
+            "timestamp_s": 1.266667,
+            "observed": "Hai nắm tay gần cằm, nháy mắt"
+          },
+          {
+            "video_id": "V168",
+            "dna_id": "DNA-V168-SAMPLE01",
+            "timestamp_s": 2.5,
+            "observed": "Một tay cạnh má, mắt nhắm"
+          },
+          {
+            "video_id": "V168",
+            "dna_id": "DNA-V168-SAMPLE01",
+            "timestamp_s": 11.266667,
+            "observed": "Hai nắm tay cạnh mặt, mắt nhắm"
+          },
+          {
+            "video_id": "V169",
+            "dna_id": "DNA-V169-SAMPLE01",
+            "timestamp_s": 4.133333,
+            "observed": "Một tay nâng cạnh đầu"
+          },
+          {
+            "video_id": "V170",
+            "dna_id": "DNA-V170-SAMPLE01",
+            "timestamp_s": 0.833333,
+            "observed": "Một tay gần mắt"
+          },
+          {
+            "video_id": "V171",
+            "dna_id": "DNA-V171-SAMPLE01",
+            "timestamp_s": 0,
+            "observed": "Hai nắm tay gần má, mắt nhắm"
+          },
+          {
+            "video_id": "V171",
+            "dna_id": "DNA-V171-SAMPLE01",
+            "timestamp_s": 1.266667,
+            "observed": "Hai nắm tay gần má, miệng mở"
+          },
+          {
+            "video_id": "V171",
+            "dna_id": "DNA-V171-SAMPLE01",
+            "timestamp_s": 2.5,
+            "observed": "Hai tay gần má, cười"
+          },
+          {
+            "video_id": "V171",
+            "dna_id": "DNA-V171-SAMPLE01",
+            "timestamp_s": 3.733333,
+            "observed": "Một tay gần má, miệng mở"
+          },
+          {
+            "video_id": "V171",
+            "dna_id": "DNA-V171-SAMPLE01",
+            "timestamp_s": 4.966667,
+            "observed": "Một nắm tay gần má, mắt nhắm"
+          },
+          {
+            "video_id": "V171",
+            "dna_id": "DNA-V171-SAMPLE01",
+            "timestamp_s": 12.433333,
+            "observed": "Một tay gần mặt, cười"
+          },
+          {
+            "video_id": "V171",
+            "dna_id": "DNA-V171-DENSE01",
+            "timestamp_s": 5,
+            "observed": "Nắm tay cạnh má, mắt nhắm"
+          },
+          {
+            "video_id": "V171",
+            "dna_id": "DNA-V171-DENSE01",
+            "timestamp_s": 5.266667,
+            "observed": "Nắm tay cạnh má, miệng mở"
+          },
+          {
+            "video_id": "V171",
+            "dna_id": "DNA-V171-DENSE01",
+            "timestamp_s": 5.5,
+            "observed": "Nắm tay cạnh má, nhìn trước"
+          },
+          {
+            "video_id": "V171",
+            "dna_id": "DNA-V171-DENSE01",
+            "timestamp_s": 5.766667,
+            "observed": "Nắm tay cạnh má, mắt nheo"
+          },
+          {
+            "video_id": "V171",
+            "dna_id": "DNA-V171-DENSE01",
+            "timestamp_s": 6,
+            "observed": "Tay cạnh má, miệng mở"
+          },
+          {
+            "video_id": "V171",
+            "dna_id": "DNA-V171-M01",
+            "timestamp_s": 5,
+            "observed": "Nắm tay cạnh má, mắt nhắm"
+          },
+          {
+            "video_id": "V171",
+            "dna_id": "DNA-V171-M01",
+            "timestamp_s": 5.266667,
+            "observed": "Nắm tay cạnh má, miệng mở"
+          },
+          {
+            "video_id": "V171",
+            "dna_id": "DNA-V171-M01",
+            "timestamp_s": 5.5,
+            "observed": "Nắm tay cạnh má, nhìn trước"
+          },
+          {
+            "video_id": "V171",
+            "dna_id": "DNA-V171-M01",
+            "timestamp_s": 5.766667,
+            "observed": "Nắm tay cạnh má, mắt nheo"
+          },
+          {
+            "video_id": "V171",
+            "dna_id": "DNA-V171-M01",
+            "timestamp_s": 6,
+            "observed": "Tay cạnh má, miệng mở"
+          },
+          {
+            "video_id": "V175",
+            "dna_id": "DNA-V175-SAMPLE01",
+            "timestamp_s": 3.333333,
+            "observed": "Hai bàn tay dựng cạnh đầu"
+          },
+          {
+            "video_id": "V312",
+            "dna_id": "DNA-V312-SAMPLE01",
+            "timestamp_s": null,
+            "observed": "Tay ở hông, tay gần cằm"
+          },
+          {
+            "video_id": "V312",
+            "dna_id": "DNA-V312-SAMPLE01",
+            "timestamp_s": null,
+            "observed": "tay gần trán"
+          },
+          {
+            "video_id": "V312",
+            "dna_id": "DNA-V312-SAMPLE01",
+            "timestamp_s": null,
+            "observed": "mở tay gần mặt"
+          },
+          {
+            "video_id": "V315",
+            "dna_id": "DNA-V315-SAMPLE01",
+            "timestamp_s": null,
+            "observed": "tay gần miệng và tay hướng trước"
+          },
+          {
+            "video_id": "V321",
+            "dna_id": "DNA-V321-SAMPLE01",
+            "timestamp_s": null,
+            "observed": "tay cạnh đầu"
+          },
+          {
+            "video_id": "V321",
+            "dna_id": "DNA-V321-DENSE01",
+            "timestamp_s": 6.766667,
+            "observed": "Hai ngón trỏ dựng cạnh má, nhắm một mắt"
+          },
+          {
+            "video_id": "V321",
+            "dna_id": "DNA-V321-DENSE01",
+            "timestamp_s": 7.266667,
+            "observed": "Hai ngón trỏ dựng cạnh má, cười"
+          },
+          {
+            "video_id": "V321",
+            "dna_id": "DNA-V321-DENSE01",
+            "timestamp_s": 7.766667,
+            "observed": "Hai ngón trỏ cạnh má, miệng mở"
+          },
+          {
+            "video_id": "V323",
+            "dna_id": "DNA-V323-SAMPLE01",
+            "timestamp_s": null,
+            "observed": "tay cạnh đầu"
+          },
+          {
+            "video_id": "V324",
+            "dna_id": "DNA-V324-SAMPLE01",
+            "timestamp_s": null,
+            "observed": "tay gần đầu"
+          },
+          {
+            "video_id": "V331",
+            "dna_id": "DNA-V331-SAMPLE01",
+            "timestamp_s": null,
+            "observed": "Tay chống hông và gần cằm"
+          },
+          {
+            "video_id": "V331",
+            "dna_id": "DNA-V331-SAMPLE01",
+            "timestamp_s": null,
+            "observed": "tay nâng gần trán"
+          }
+        ],
+        "RETRIEVAL_CANDIDATES": [
+          {
+            "QDNA_ID": "Q-DNA-V003-E01",
+            "parent": "DNA-V003-E01",
+            "video_id": "V003",
+            "span_s": [
+              0,
+              14
+            ],
+            "file": "QDNA_V001_V035.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V003-DENSE01",
+            "parent": "DNA-V003-DENSE01",
+            "video_id": "V003",
+            "span_s": [
+              0,
+              5.5
+            ],
+            "file": "QDNA_V001_V035.json",
+            "record_kind": "SOURCE_SEQUENCE_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V003-M01",
+            "parent": "DNA-V003-M01",
+            "video_id": "V003",
+            "span_s": [
+              0,
+              1.5
+            ],
+            "file": "QDNA_V001_V035.json",
+            "record_kind": "SOURCE_MOTIF_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V003-M02",
+            "parent": "DNA-V003-M02",
+            "video_id": "V003",
+            "span_s": [
+              2,
+              3.5
+            ],
+            "file": "QDNA_V001_V035.json",
+            "record_kind": "SOURCE_MOTIF_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V003-M03",
+            "parent": "DNA-V003-M03",
+            "video_id": "V003",
+            "span_s": [
+              4,
+              5.5
+            ],
+            "file": "QDNA_V001_V035.json",
+            "record_kind": "SOURCE_MOTIF_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V009-E01",
+            "parent": "DNA-V009-E01",
+            "video_id": "V009",
+            "span_s": [
+              0,
+              15
+            ],
+            "file": "QDNA_V001_V035.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V014-E01",
+            "parent": "DNA-V014-E01",
+            "video_id": "V014",
+            "span_s": [
+              0,
+              14.5
+            ],
+            "file": "QDNA_V001_V035.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V015-E01",
+            "parent": "DNA-V015-E01",
+            "video_id": "V015",
+            "span_s": [
+              0,
+              14.5
+            ],
+            "file": "QDNA_V001_V035.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V028-E01",
+            "parent": "DNA-V028-E01",
+            "video_id": "V028",
+            "span_s": [
+              0,
+              4.2667
+            ],
+            "file": "QDNA_V001_V035.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V028-E02",
+            "parent": "DNA-V028-E02",
+            "video_id": "V028",
+            "span_s": [
+              5.6,
+              7.2
+            ],
+            "file": "QDNA_V001_V035.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V028-E03",
+            "parent": "DNA-V028-E03",
+            "video_id": "V028",
+            "span_s": [
+              8.5333,
+              12.8
+            ],
+            "file": "QDNA_V001_V035.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V035-E01",
+            "parent": "DNA-V035-E01",
+            "video_id": "V035",
+            "span_s": [
+              0,
+              6.1333
+            ],
+            "file": "QDNA_V001_V035.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V035-E02",
+            "parent": "DNA-V035-E02",
+            "video_id": "V035",
+            "span_s": [
+              8,
+              12
+            ],
+            "file": "QDNA_V001_V035.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V035-E03",
+            "parent": "DNA-V035-E03",
+            "video_id": "V035",
+            "span_s": [
+              14.1333,
+              18.1333
+            ],
+            "file": "QDNA_V001_V035.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V037-E01",
+            "parent": "DNA-V037-E01",
+            "video_id": "V037",
+            "span_s": [
+              0,
+              14.6667
+            ],
+            "file": "QDNA_V036_V070.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V037-DENSE01",
+            "parent": "DNA-V037-DENSE01",
+            "video_id": "V037",
+            "span_s": [
+              0,
+              5.5
+            ],
+            "file": "QDNA_V036_V070.json",
+            "record_kind": "SOURCE_SEQUENCE_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V037-M01",
+            "parent": "DNA-V037-M01",
+            "video_id": "V037",
+            "span_s": [
+              0,
+              1.5
+            ],
+            "file": "QDNA_V036_V070.json",
+            "record_kind": "SOURCE_MOTIF_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V037-M02",
+            "parent": "DNA-V037-M02",
+            "video_id": "V037",
+            "span_s": [
+              2,
+              3.5
+            ],
+            "file": "QDNA_V036_V070.json",
+            "record_kind": "SOURCE_MOTIF_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V037-M03",
+            "parent": "DNA-V037-M03",
+            "video_id": "V037",
+            "span_s": [
+              4,
+              5.5
+            ],
+            "file": "QDNA_V036_V070.json",
+            "record_kind": "SOURCE_MOTIF_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V044-E01",
+            "parent": "DNA-V044-E01",
+            "video_id": "V044",
+            "span_s": [
+              0,
+              9.8667
+            ],
+            "file": "QDNA_V036_V070.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V048-E01",
+            "parent": "DNA-V048-E01",
+            "video_id": "V048",
+            "span_s": [
+              0,
+              14.9333
+            ],
+            "file": "QDNA_V036_V070.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V052-E01",
+            "parent": "DNA-V052-E01",
+            "video_id": "V052",
+            "span_s": [
+              0,
+              14.9333
+            ],
+            "file": "QDNA_V036_V070.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V052-DENSE01",
+            "parent": "DNA-V052-DENSE01",
+            "video_id": "V052",
+            "span_s": [
+              0,
+              5.5
+            ],
+            "file": "QDNA_V036_V070.json",
+            "record_kind": "SOURCE_SEQUENCE_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V052-M01",
+            "parent": "DNA-V052-M01",
+            "video_id": "V052",
+            "span_s": [
+              0,
+              1.5
+            ],
+            "file": "QDNA_V036_V070.json",
+            "record_kind": "SOURCE_MOTIF_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V052-M02",
+            "parent": "DNA-V052-M02",
+            "video_id": "V052",
+            "span_s": [
+              2,
+              3.5
+            ],
+            "file": "QDNA_V036_V070.json",
+            "record_kind": "SOURCE_MOTIF_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V052-M03",
+            "parent": "DNA-V052-M03",
+            "video_id": "V052",
+            "span_s": [
+              4,
+              5.5
+            ],
+            "file": "QDNA_V036_V070.json",
+            "record_kind": "SOURCE_MOTIF_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V063-E01",
+            "parent": "DNA-V063-E01",
+            "video_id": "V063",
+            "span_s": [
+              0,
+              19.7333
+            ],
+            "file": "QDNA_V036_V070.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V075-E01",
+            "parent": "DNA-V075-E01",
+            "video_id": "V075",
+            "span_s": [
+              0,
+              19.875
+            ],
+            "file": "QDNA_V071_V105.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V089-E01",
+            "parent": "DNA-V089-E01",
+            "video_id": "V089",
+            "span_s": [
+              0,
+              14.9
+            ],
+            "file": "QDNA_V071_V105.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V093-E01",
+            "parent": "DNA-V093-E01",
+            "video_id": "V093",
+            "span_s": [
+              0,
+              19.83333
+            ],
+            "file": "QDNA_V071_V105.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V104-E01",
+            "parent": "DNA-V104-E01",
+            "video_id": "V104",
+            "span_s": [
+              0,
+              14.9333
+            ],
+            "file": "QDNA_V071_V105.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V104-DENSE01",
+            "parent": "DNA-V104-DENSE01",
+            "video_id": "V104",
+            "span_s": [
+              0,
+              5.5
+            ],
+            "file": "QDNA_V071_V105.json",
+            "record_kind": "SOURCE_SEQUENCE_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V104-M01",
+            "parent": "DNA-V104-M01",
+            "video_id": "V104",
+            "span_s": [
+              0,
+              1.5
+            ],
+            "file": "QDNA_V071_V105.json",
+            "record_kind": "SOURCE_MOTIF_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V104-M02",
+            "parent": "DNA-V104-M02",
+            "video_id": "V104",
+            "span_s": [
+              2,
+              3.5
+            ],
+            "file": "QDNA_V071_V105.json",
+            "record_kind": "SOURCE_MOTIF_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V104-M03",
+            "parent": "DNA-V104-M03",
+            "video_id": "V104",
+            "span_s": [
+              4,
+              5.5
+            ],
+            "file": "QDNA_V071_V105.json",
+            "record_kind": "SOURCE_MOTIF_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V107-E01",
+            "parent": "DNA-V107-E01",
+            "video_id": "V107",
+            "span_s": [
+              0,
+              19.8667
+            ],
+            "file": "QDNA_V106_V140.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V107-E02",
+            "parent": "DNA-V107-E02",
+            "video_id": "V107",
+            "span_s": [
+              0,
+              5.5
+            ],
+            "file": "QDNA_V106_V140.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V107-DENSE01",
+            "parent": "DNA-V107-DENSE01",
+            "video_id": "V107",
+            "span_s": [
+              0,
+              5.5
+            ],
+            "file": "QDNA_V106_V140.json",
+            "record_kind": "SOURCE_SEQUENCE_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V107-M01",
+            "parent": "DNA-V107-M01",
+            "video_id": "V107",
+            "span_s": [
+              0,
+              1.5
+            ],
+            "file": "QDNA_V106_V140.json",
+            "record_kind": "SOURCE_MOTIF_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V107-M02",
+            "parent": "DNA-V107-M02",
+            "video_id": "V107",
+            "span_s": [
+              2,
+              3.5
+            ],
+            "file": "QDNA_V106_V140.json",
+            "record_kind": "SOURCE_MOTIF_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V107-M03",
+            "parent": "DNA-V107-M03",
+            "video_id": "V107",
+            "span_s": [
+              4,
+              5.5
+            ],
+            "file": "QDNA_V106_V140.json",
+            "record_kind": "SOURCE_MOTIF_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V111-E01",
+            "parent": "DNA-V111-E01",
+            "video_id": "V111",
+            "span_s": [
+              0,
+              19.8667
+            ],
+            "file": "QDNA_V106_V140.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V112-E01",
+            "parent": "DNA-V112-E01",
+            "video_id": "V112",
+            "span_s": [
+              0,
+              19.8667
+            ],
+            "file": "QDNA_V106_V140.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V112-E02",
+            "parent": "DNA-V112-E02",
+            "video_id": "V112",
+            "span_s": [
+              0,
+              5.5
+            ],
+            "file": "QDNA_V106_V140.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V112-DENSE01",
+            "parent": "DNA-V112-DENSE01",
+            "video_id": "V112",
+            "span_s": [
+              0,
+              5.5
+            ],
+            "file": "QDNA_V106_V140.json",
+            "record_kind": "SOURCE_SEQUENCE_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V112-M01",
+            "parent": "DNA-V112-M01",
+            "video_id": "V112",
+            "span_s": [
+              0,
+              1.5
+            ],
+            "file": "QDNA_V106_V140.json",
+            "record_kind": "SOURCE_MOTIF_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V112-M02",
+            "parent": "DNA-V112-M02",
+            "video_id": "V112",
+            "span_s": [
+              2,
+              3.5
+            ],
+            "file": "QDNA_V106_V140.json",
+            "record_kind": "SOURCE_MOTIF_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V112-M03",
+            "parent": "DNA-V112-M03",
+            "video_id": "V112",
+            "span_s": [
+              4,
+              5.5
+            ],
+            "file": "QDNA_V106_V140.json",
+            "record_kind": "SOURCE_MOTIF_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V121-E01",
+            "parent": "DNA-V121-E01",
+            "video_id": "V121",
+            "span_s": [
+              0,
+              9.866667
+            ],
+            "file": "QDNA_V106_V140.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V122-E01",
+            "parent": "DNA-V122-E01",
+            "video_id": "V122",
+            "span_s": [
+              0,
+              9.866667
+            ],
+            "file": "QDNA_V106_V140.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V122-DENSE01",
+            "parent": "DNA-V122-DENSE01",
+            "video_id": "V122",
+            "span_s": [
+              0,
+              5.5
+            ],
+            "file": "QDNA_V106_V140.json",
+            "record_kind": "SOURCE_SEQUENCE_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V122-M01",
+            "parent": "DNA-V122-M01",
+            "video_id": "V122",
+            "span_s": [
+              0,
+              1.5
+            ],
+            "file": "QDNA_V106_V140.json",
+            "record_kind": "SOURCE_MOTIF_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V122-M02",
+            "parent": "DNA-V122-M02",
+            "video_id": "V122",
+            "span_s": [
+              2,
+              3.5
+            ],
+            "file": "QDNA_V106_V140.json",
+            "record_kind": "SOURCE_MOTIF_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V122-M03",
+            "parent": "DNA-V122-M03",
+            "video_id": "V122",
+            "span_s": [
+              4,
+              5.5
+            ],
+            "file": "QDNA_V106_V140.json",
+            "record_kind": "SOURCE_MOTIF_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V126-E01",
+            "parent": "DNA-V126-E01",
+            "video_id": "V126",
+            "span_s": [
+              0,
+              15.033333
+            ],
+            "file": "QDNA_V106_V140.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V126-E02",
+            "parent": "DNA-V126-E02",
+            "video_id": "V126",
+            "span_s": [
+              6,
+              7.2
+            ],
+            "file": "QDNA_V106_V140.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V126-DENSE01",
+            "parent": "DNA-V126-DENSE01",
+            "video_id": "V126",
+            "span_s": [
+              6,
+              11.5
+            ],
+            "file": "QDNA_V106_V140.json",
+            "record_kind": "SOURCE_SEQUENCE_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V126-M01",
+            "parent": "DNA-V126-M01",
+            "video_id": "V126",
+            "span_s": [
+              6,
+              7.5
+            ],
+            "file": "QDNA_V106_V140.json",
+            "record_kind": "SOURCE_MOTIF_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V126-M02",
+            "parent": "DNA-V126-M02",
+            "video_id": "V126",
+            "span_s": [
+              8,
+              9.5
+            ],
+            "file": "QDNA_V106_V140.json",
+            "record_kind": "SOURCE_MOTIF_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V126-M03",
+            "parent": "DNA-V126-M03",
+            "video_id": "V126",
+            "span_s": [
+              10,
+              11.5
+            ],
+            "file": "QDNA_V106_V140.json",
+            "record_kind": "SOURCE_MOTIF_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V131-DENSE01",
+            "parent": "DNA-V131-DENSE01",
+            "video_id": "V131",
+            "span_s": [
+              0,
+              3.5
+            ],
+            "file": "QDNA_V106_V140.json",
+            "record_kind": "SOURCE_SEQUENCE_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V131-DENSE02",
+            "parent": "DNA-V131-DENSE02",
+            "video_id": "V131",
+            "span_s": [
+              4,
+              6.5
+            ],
+            "file": "QDNA_V106_V140.json",
+            "record_kind": "SOURCE_SEQUENCE_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V131-DENSE03",
+            "parent": "DNA-V131-DENSE03",
+            "video_id": "V131",
+            "span_s": [
+              7,
+              9.5
+            ],
+            "file": "QDNA_V106_V140.json",
+            "record_kind": "SOURCE_SEQUENCE_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V131-M01",
+            "parent": "DNA-V131-M01",
+            "video_id": "V131",
+            "span_s": [
+              4,
+              5.5
+            ],
+            "file": "QDNA_V106_V140.json",
+            "record_kind": "SOURCE_MOTIF_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V131-M02",
+            "parent": "DNA-V131-M02",
+            "video_id": "V131",
+            "span_s": [
+              7,
+              8.5
+            ],
+            "file": "QDNA_V106_V140.json",
+            "record_kind": "SOURCE_MOTIF_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V133-SAMPLE01",
+            "parent": "DNA-V133-SAMPLE01",
+            "video_id": "V133",
+            "span_s": [
+              0,
+              13.766667
+            ],
+            "file": "QDNA_V106_V140.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V135-SAMPLE01",
+            "parent": "DNA-V135-SAMPLE01",
+            "video_id": "V135",
+            "span_s": [
+              0,
+              18.333333
+            ],
+            "file": "QDNA_V106_V140.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V137-SAMPLE01",
+            "parent": "DNA-V137-SAMPLE01",
+            "video_id": "V137",
+            "span_s": [
+              0,
+              9.1
+            ],
+            "file": "QDNA_V106_V140.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V137-DENSE01",
+            "parent": "DNA-V137-DENSE01",
+            "video_id": "V137",
+            "span_s": [
+              1,
+              4
+            ],
+            "file": "QDNA_V106_V140.json",
+            "record_kind": "SOURCE_SEQUENCE_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V137-M01",
+            "parent": "DNA-V137-M01",
+            "video_id": "V137",
+            "span_s": [
+              1,
+              2.5
+            ],
+            "file": "QDNA_V106_V140.json",
+            "record_kind": "SOURCE_MOTIF_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V137-M02",
+            "parent": "DNA-V137-M02",
+            "video_id": "V137",
+            "span_s": [
+              2.5,
+              4
+            ],
+            "file": "QDNA_V106_V140.json",
+            "record_kind": "SOURCE_MOTIF_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V138-SAMPLE01",
+            "parent": "DNA-V138-SAMPLE01",
+            "video_id": "V138",
+            "span_s": [
+              0,
+              18.266667
+            ],
+            "file": "QDNA_V106_V140.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V140-SAMPLE01",
+            "parent": "DNA-V140-SAMPLE01",
+            "video_id": "V140",
+            "span_s": [
+              0,
+              9.2
+            ],
+            "file": "QDNA_V106_V140.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V142-SAMPLE01",
+            "parent": "DNA-V142-SAMPLE01",
+            "video_id": "V142",
+            "span_s": [
+              0,
+              9.1
+            ],
+            "file": "QDNA_V141_V175.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V144-SAMPLE01",
+            "parent": "DNA-V144-SAMPLE01",
+            "video_id": "V144",
+            "span_s": [
+              0,
+              16.666667
+            ],
+            "file": "QDNA_V141_V175.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V146-SAMPLE01",
+            "parent": "DNA-V146-SAMPLE01",
+            "video_id": "V146",
+            "span_s": [
+              0,
+              9.033333
+            ],
+            "file": "QDNA_V141_V175.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V147-SAMPLE01",
+            "parent": "DNA-V147-SAMPLE01",
+            "video_id": "V147",
+            "span_s": [
+              0,
+              8.333333
+            ],
+            "file": "QDNA_V141_V175.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V148-SAMPLE01",
+            "parent": "DNA-V148-SAMPLE01",
+            "video_id": "V148",
+            "span_s": [
+              0,
+              9.1
+            ],
+            "file": "QDNA_V141_V175.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V149-SAMPLE01",
+            "parent": "DNA-V149-SAMPLE01",
+            "video_id": "V149",
+            "span_s": [
+              0,
+              9.033333
+            ],
+            "file": "QDNA_V141_V175.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V149-DENSE01",
+            "parent": "DNA-V149-DENSE01",
+            "video_id": "V149",
+            "span_s": [
+              3,
+              6
+            ],
+            "file": "QDNA_V141_V175.json",
+            "record_kind": "SOURCE_SEQUENCE_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V149-M01",
+            "parent": "DNA-V149-M01",
+            "video_id": "V149",
+            "span_s": [
+              3,
+              4.5
+            ],
+            "file": "QDNA_V141_V175.json",
+            "record_kind": "SOURCE_MOTIF_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V149-M02",
+            "parent": "DNA-V149-M02",
+            "video_id": "V149",
+            "span_s": [
+              4.5,
+              6
+            ],
+            "file": "QDNA_V141_V175.json",
+            "record_kind": "SOURCE_MOTIF_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V151-SAMPLE01",
+            "parent": "DNA-V151-SAMPLE01",
+            "video_id": "V151",
+            "span_s": [
+              0,
+              12.816667
+            ],
+            "file": "QDNA_V141_V175.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V158-SAMPLE01",
+            "parent": "DNA-V158-SAMPLE01",
+            "video_id": "V158",
+            "span_s": [
+              0,
+              13.6
+            ],
+            "file": "QDNA_V141_V175.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V158-DENSE01",
+            "parent": "DNA-V158-DENSE01",
+            "video_id": "V158",
+            "span_s": [
+              3,
+              6
+            ],
+            "file": "QDNA_V141_V175.json",
+            "record_kind": "SOURCE_SEQUENCE_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V158-M01",
+            "parent": "DNA-V158-M01",
+            "video_id": "V158",
+            "span_s": [
+              3,
+              4.5
+            ],
+            "file": "QDNA_V141_V175.json",
+            "record_kind": "SOURCE_MOTIF_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V158-M02",
+            "parent": "DNA-V158-M02",
+            "video_id": "V158",
+            "span_s": [
+              4.5,
+              6
+            ],
+            "file": "QDNA_V141_V175.json",
+            "record_kind": "SOURCE_MOTIF_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V161-SAMPLE01",
+            "parent": "DNA-V161-SAMPLE01",
+            "video_id": "V161",
+            "span_s": [
+              0,
+              13.8
+            ],
+            "file": "QDNA_V141_V175.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V161-DENSE01",
+            "parent": "DNA-V161-DENSE01",
+            "video_id": "V161",
+            "span_s": [
+              7,
+              10
+            ],
+            "file": "QDNA_V141_V175.json",
+            "record_kind": "SOURCE_SEQUENCE_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V161-M01",
+            "parent": "DNA-V161-M01",
+            "video_id": "V161",
+            "span_s": [
+              7,
+              8.5
+            ],
+            "file": "QDNA_V141_V175.json",
+            "record_kind": "SOURCE_MOTIF_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V161-M02",
+            "parent": "DNA-V161-M02",
+            "video_id": "V161",
+            "span_s": [
+              8.5,
+              10
+            ],
+            "file": "QDNA_V141_V175.json",
+            "record_kind": "SOURCE_MOTIF_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V164-SAMPLE01",
+            "parent": "DNA-V164-SAMPLE01",
+            "video_id": "V164",
+            "span_s": [
+              0,
+              17.733333
+            ],
+            "file": "QDNA_V141_V175.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V168-SAMPLE01",
+            "parent": "DNA-V168-SAMPLE01",
+            "video_id": "V168",
+            "span_s": [
+              0,
+              13.766667
+            ],
+            "file": "QDNA_V141_V175.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V169-SAMPLE01",
+            "parent": "DNA-V169-SAMPLE01",
+            "video_id": "V169",
+            "span_s": [
+              0,
+              9.1
+            ],
+            "file": "QDNA_V141_V175.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V170-SAMPLE01",
+            "parent": "DNA-V170-SAMPLE01",
+            "video_id": "V170",
+            "span_s": [
+              0,
+              9.1
+            ],
+            "file": "QDNA_V141_V175.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V171-SAMPLE01",
+            "parent": "DNA-V171-SAMPLE01",
+            "video_id": "V171",
+            "span_s": [
+              0,
+              13.666667
+            ],
+            "file": "QDNA_V141_V175.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V171-DENSE01",
+            "parent": "DNA-V171-DENSE01",
+            "video_id": "V171",
+            "span_s": [
+              5,
+              8
+            ],
+            "file": "QDNA_V141_V175.json",
+            "record_kind": "SOURCE_SEQUENCE_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V171-M01",
+            "parent": "DNA-V171-M01",
+            "video_id": "V171",
+            "span_s": [
+              5,
+              6.5
+            ],
+            "file": "QDNA_V141_V175.json",
+            "record_kind": "SOURCE_MOTIF_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V171-M02",
+            "parent": "DNA-V171-M02",
+            "video_id": "V171",
+            "span_s": [
+              6.5,
+              8
+            ],
+            "file": "QDNA_V141_V175.json",
+            "record_kind": "SOURCE_MOTIF_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V175-SAMPLE01",
+            "parent": "DNA-V175-SAMPLE01",
+            "video_id": "V175",
+            "span_s": [
+              0,
+              18.266667
+            ],
+            "file": "QDNA_V141_V175.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V312-SAMPLE01",
+            "parent": "DNA-V312-SAMPLE01",
+            "video_id": "V312",
+            "span_s": [
+              0,
+              14.75
+            ],
+            "file": "QDNA_V281_V315.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V315-SAMPLE01",
+            "parent": "DNA-V315-SAMPLE01",
+            "video_id": "V315",
+            "span_s": [
+              0,
+              14.25
+            ],
+            "file": "QDNA_V281_V315.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V321-SAMPLE01",
+            "parent": "DNA-V321-SAMPLE01",
+            "video_id": "V321",
+            "span_s": [
+              0,
+              19.75
+            ],
+            "file": "QDNA_V316_V345.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V321-DENSE01",
+            "parent": "DNA-V321-DENSE01",
+            "video_id": "V321",
+            "span_s": [
+              5,
+              8
+            ],
+            "file": "QDNA_V316_V345.json",
+            "record_kind": "SOURCE_SEQUENCE_REFINED"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V323-SAMPLE01",
+            "parent": "DNA-V323-SAMPLE01",
+            "video_id": "V323",
+            "span_s": [
+              0,
+              16.5
+            ],
+            "file": "QDNA_V316_V345.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V324-SAMPLE01",
+            "parent": "DNA-V324-SAMPLE01",
+            "video_id": "V324",
+            "span_s": [
+              0,
+              9.5
+            ],
+            "file": "QDNA_V316_V345.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          },
+          {
+            "QDNA_ID": "Q-DNA-V331-SAMPLE01",
+            "parent": "DNA-V331-SAMPLE01",
+            "video_id": "V331",
+            "span_s": [
+              0,
+              9.75
+            ],
+            "file": "QDNA_V316_V345.json",
+            "record_kind": "SOURCE_EVENT_COARSE"
+          }
+        ],
+        "PRODUCTION_STATUS": "PROMPT_DESIGNED_NOT_RENDER_TESTED",
+        "PRODUCTION_RULE": "Giữ tay gần má/cằm/đầu ở ngoài đường viền mặt, đổi bên hoặc hạ tay để lộ cổ áo; bắt đầu từ pose phù hợp.",
+        "APPLICABILITY": "Mặt/tay nhìn thấy, áo không bị che.",
+        "AVOID": "Che mắt hoặc họa tiết; đưa cả hai tay sát mặt nếu thiếu không gian.",
+        "QUALITY_GATE": "Mặt và sản phẩm đọc được, ngón không dính.",
+        "VALIDATION_STATUS": "NOT_RUN",
+        "PERFORMANCE_STATUS": "UNVERIFIED",
+        "RETRIEVAL_NOTE": "RETRIEVAL_CANDIDATES are source-linked candidates; inspect actual record and span before use. EXACT_OBSERVED_CUES are sampled annotations, not tracked trajectories. Shared footage/creator not resolved."
+      }
+    ],
+    "motion_dna": [
+      {
+        "DNA_ID": "DNA-V321-SAMPLE01",
+        "DNA_NAME": "Áo trễ vai bèo trắng, váy tầng trắng — SAMPLE01",
+        "SOURCE_VIDEO_ID": "V321",
+        "SOURCE_VIDEO_FILENAME": "oMDgxGfERAfAnTQwiIFfGtAlEBQzF4ROD2vrYf.mp4",
+        "SOURCE_TIMESTAMP": {
+          "sample_points_s": [
+            0,
+            2.75,
+            5.75,
+            8.5,
+            11.25,
+            14,
+            17,
+            19.75
+          ],
+          "observed_span_s": [
+            0,
+            19.75
+          ],
+          "boundary_status": "APPROXIMATE_4HZ_GRID; ORDERED OBSERVATIONS, NO EXACT CUE TIME"
+        },
+        "FASHION_CATEGORY": [
+          "set"
+        ],
+        "OUTFIT_COMPATIBILITY": {
+          "value": "Áo trễ vai bèo trắng, váy tầng trắng",
+          "status": "OBSERVED",
+          "transfer_rule": "Match verified SKU and body fit; no identity copying."
+        },
+        "CHARACTER_COMPATIBILITY": {
+          "value": "Match individual movement, fit and persona; no fixed age stereotype",
+          "status": "ANALYZED"
+        },
+        "INITIAL_POSE_REQUIREMENTS": {
+          "value": "Nghiêng đầu",
+          "status": "OBSERVED_COARSE"
+        },
+        "FRAMING_REQUIREMENTS": {
+          "value": "Mẫu đại diện, khung thân/trang phục; xem evidence",
+          "status": "OBSERVED"
+        },
+        "BACKGROUND_REQUIREMENTS": {
+          "value": "phòng trong nhà",
+          "status": "OBSERVED"
+        },
+        "BODY_MOTION": {
+          "value": [
+            "Nghiêng đầu",
+            "tay ở hông",
+            "hai tay cạnh vai",
+            "tay cạnh đầu",
+            "một lòng bàn tay mở",
+            "cười",
+            "tay ngang thân"
+          ],
+          "status": "OBSERVED"
+        },
+        "HAND_MOTION": {
+          "value": "See timeline; no tracked joints.",
+          "status": "OBSERVED"
+        },
+        "HEAD_MOTION": {
+          "value": "See timeline where visible; otherwise UNKNOWN.",
+          "status": "OBSERVED"
+        },
+        "FACIAL_EXPRESSION": {
+          "value": "See timeline where visible; no internal emotion inference.",
+          "status": "OBSERVED"
+        },
+        "EYE_CONTACT": {
+          "value": null,
+          "status": "UNKNOWN"
+        },
+        "ENERGY_LEVEL": {
+          "value": "UNKNOWN",
+          "status": "UNKNOWN"
+        },
+        "HAIR_PHYSICS": {
+          "observation": "Not isolated",
+          "status": "UNKNOWN",
+          "lag_s": null
+        },
+        "FABRIC_PHYSICS": {
+          "observation": "Not isolated",
+          "status": "UNKNOWN",
+          "lag_s": null
+        },
+        "MOTION_TIMELINE": {
+          "type": "OBSERVED_ORDERED_SUMMARY",
+          "sample_interval_target_s": null,
+          "poses": [
+            {
+              "observed_pose_and_coordination": "Nghiêng đầu",
+              "status": "OBSERVED_ORDERED_NOT_EXACT_CUE"
+            },
+            {
+              "observed_pose_and_coordination": "tay ở hông",
+              "status": "OBSERVED_ORDERED_NOT_EXACT_CUE"
+            },
+            {
+              "observed_pose_and_coordination": "hai tay cạnh vai",
+              "status": "OBSERVED_ORDERED_NOT_EXACT_CUE"
+            },
+            {
+              "observed_pose_and_coordination": "tay cạnh đầu",
+              "status": "OBSERVED_ORDERED_NOT_EXACT_CUE"
+            },
+            {
+              "observed_pose_and_coordination": "một lòng bàn tay mở",
+              "status": "OBSERVED_ORDERED_NOT_EXACT_CUE"
+            },
+            {
+              "observed_pose_and_coordination": "cười",
+              "status": "OBSERVED_ORDERED_NOT_EXACT_CUE"
+            },
+            {
+              "observed_pose_and_coordination": "tay ngang thân",
+              "status": "OBSERVED_ORDERED_NOT_EXACT_CUE"
+            }
+          ],
+          "source_duration_s": 19.920998,
+          "interpolation": "NOT_MEASURED"
+        },
+        "MOTION_TRANSITIONS": {
+          "value": "Do not interpolate across cut/occlusion",
+          "status": "ANALYZED"
+        },
+        "MOTION_SPEED": {
+          "value": null,
+          "status": "UNKNOWN"
+        },
+        "MOTION_AMPLITUDE": {
+          "value": "Qualitative only",
+          "status": "ANALYZED"
+        },
+        "RHYTHM": {
+          "status": "UNKNOWN",
+          "audio_ref": "AUD-V321"
+        },
+        "CAMERA_MOVEMENT": {
+          "observation": "Mẫu đại diện, khung thân/trang phục; xem evidence",
+          "status": "OBSERVED_FRAMING_NOT_CAMERA_TRAJECTORY"
+        },
+        "AUDIO_SYNC": {
+          "status": "UNKNOWN",
+          "audio_ref": "AUD-V321",
+          "offset_ms": null
+        },
+        "HOOK_TYPE": {
+          "value": null,
+          "status": "UNKNOWN",
+          "retention": "NOT_VALIDATED"
+        },
+        "PRODUCT_SHOWCASE": {
+          "value": "Áo trễ vai bèo trắng, váy tầng trắng",
+          "status": "OBSERVED",
+          "formats": [
+            "GESTURE_DANCE"
+          ]
+        },
+        "ENDING_POSE": {
+          "value": "tay ngang thân",
+          "status": "OBSERVED_COARSE"
+        },
+        "LOOP_COMPATIBILITY": {
+          "value": "Not tested",
+          "status": "INFERRED"
+        },
+        "VEO_COMPATIBILITY": {
+          "state": "PRODUCTION_HYPOTHESIS",
+          "render_status": "NOT_RUN",
+          "tool_version": null,
+          "validated": false,
+          "compiler": "MASTER_MOTION_FASHION"
+        },
+        "KNOWN_FAILURES": {
+          "source_limitations": "No pose, segmentation, verified beat, SKU or camera trajectory.",
+          "event_notes": "Do not infer continuity through cut/occlusion.",
+          "render_failures": [],
+          "risk_ids": []
+        },
+        "ADAPTATION_RULES": [
+          "Lock approved identity and verified SKU; adapt body and movement.",
+          "Keep garment visible, simplify hands if holding prop.",
+          "Verify audio before beat cue."
+        ],
+        "NEGATIVE_PROMPT": "No identity drift, extra limbs, fused fingers, product redesign, foot sliding, unplanned accessory changes.",
+        "EVIDENCE_STATUS": "OBSERVED",
+        "RECORD_KIND": "SOURCE_EVENT_COARSE",
+        "SOURCE_EVENT_ID": "V321-E01",
+        "EVIDENCE_REFS": [
+          "SOURCE_SNAPSHOT_B014.zip::batch014_evidence/V321.jpg"
+        ],
+        "KNOWLEDGE_IDS": [
+          "K-B014-001",
+          "K-B014-004"
+        ],
+        "MODULE_IDS": [
+          "PM-B014-001",
+          "PM-B014-004"
+        ],
+        "SOURCE_CONTEXT": "Áo trễ vai bèo trắng, váy tầng trắng",
+        "SOURCE_RECORD_STATUS": "OBSERVED",
+        "ADVERTISING_PURPOSE": [
+          "GESTURE_DANCE"
+        ],
+        "version": "1.6.0",
+        "source_cluster_status": "UNVERIFIED",
+        "OVERLAPS_DNA_IDS": [],
+        "PARENT_DNA_ID": null
+      },
+      {
+        "DNA_ID": "DNA-V321-DENSE01",
+        "DNA_NAME": "Áo trễ vai bèo trắng, váy tầng trắng — DENSE01",
+        "SOURCE_VIDEO_ID": "V321",
+        "SOURCE_VIDEO_FILENAME": "oMDgxGfERAfAnTQwiIFfGtAlEBQzF4ROD2vrYf.mp4",
+        "SOURCE_TIMESTAMP": {
+          "sample_points_s": [
+            5,
+            5.266667,
+            5.5,
+            5.766667,
+            6,
+            6.266667,
+            6.5,
+            6.766667,
+            7,
+            7.266667,
+            7.5,
+            7.766667,
+            8
+          ],
+          "observed_span_s": [
+            5,
+            8
+          ],
+          "boundary_status": "CAP_PROP_POS_MSEC_SAMPLE_POINTS"
+        },
+        "FASHION_CATEGORY": [
+          "set"
+        ],
+        "OUTFIT_COMPATIBILITY": {
+          "value": "Áo trễ vai bèo trắng, váy tầng trắng",
+          "status": "OBSERVED",
+          "transfer_rule": "Match verified SKU and body fit; no identity copying."
+        },
+        "CHARACTER_COMPATIBILITY": {
+          "value": "Match individual movement, fit and persona; no fixed age stereotype",
+          "status": "ANALYZED"
+        },
+        "INITIAL_POSE_REQUIREMENTS": {
+          "value": "Hai tay gần vai, miệng cười nhẹ",
+          "status": "OBSERVED"
+        },
+        "FRAMING_REQUIREMENTS": {
+          "value": "Mẫu đại diện, khung thân/trang phục; xem evidence",
+          "status": "OBSERVED"
+        },
+        "BACKGROUND_REQUIREMENTS": {
+          "value": "phòng trong nhà",
+          "status": "OBSERVED"
+        },
+        "BODY_MOTION": {
+          "value": [
+            "Hai tay gần vai, miệng cười nhẹ",
+            "Hai tay ngang vai, mắt nhìn xuống, miệng mở",
+            "Hai tay ngang vai, mắt khép, miệng mở",
+            "Tay ngang vai, mắt mở, miệng mở",
+            "Hai tay hạ và mở, nhìn trước",
+            "Tay nâng lại, cười nhẹ",
+            "Hai ngón trỏ hướng má, cười",
+            "Hai ngón trỏ dựng cạnh má, nhắm một mắt",
+            "Hai ngón trỏ hướng má, cười",
+            "Hai ngón trỏ dựng cạnh má, cười",
+            "Hai ngón trỏ hướng vùng miệng, cười",
+            "Hai ngón trỏ cạnh má, miệng mở",
+            "Hai ngón trỏ hướng má, chu môi"
+          ],
+          "status": "OBSERVED"
+        },
+        "HAND_MOTION": {
+          "value": "See timeline; no tracked joints.",
+          "status": "OBSERVED"
+        },
+        "HEAD_MOTION": {
+          "value": "See timeline where visible; otherwise UNKNOWN.",
+          "status": "OBSERVED"
+        },
+        "FACIAL_EXPRESSION": {
+          "value": "See timeline where visible; no internal emotion inference.",
+          "status": "OBSERVED"
+        },
+        "EYE_CONTACT": {
+          "value": null,
+          "status": "UNKNOWN"
+        },
+        "ENERGY_LEVEL": {
+          "value": "UNKNOWN",
+          "status": "UNKNOWN"
+        },
+        "HAIR_PHYSICS": {
+          "observation": "Not isolated",
+          "status": "UNKNOWN",
+          "lag_s": null
+        },
+        "FABRIC_PHYSICS": {
+          "observation": "Not isolated",
+          "status": "UNKNOWN",
+          "lag_s": null
+        },
+        "MOTION_TIMELINE": {
+          "type": "OBSERVED_POINT_SEQUENCE",
+          "sample_interval_target_s": 0.25,
+          "poses": [
+            {
+              "timestamp_s": 5,
+              "observed_pose_and_coordination": "Hai tay gần vai, miệng cười nhẹ",
+              "status": "OBSERVED"
+            },
+            {
+              "timestamp_s": 5.266667,
+              "observed_pose_and_coordination": "Hai tay ngang vai, mắt nhìn xuống, miệng mở",
+              "status": "OBSERVED"
+            },
+            {
+              "timestamp_s": 5.5,
+              "observed_pose_and_coordination": "Hai tay ngang vai, mắt khép, miệng mở",
+              "status": "OBSERVED"
+            },
+            {
+              "timestamp_s": 5.766667,
+              "observed_pose_and_coordination": "Tay ngang vai, mắt mở, miệng mở",
+              "status": "OBSERVED"
+            },
+            {
+              "timestamp_s": 6,
+              "observed_pose_and_coordination": "Hai tay hạ và mở, nhìn trước",
+              "status": "OBSERVED"
+            },
+            {
+              "timestamp_s": 6.266667,
+              "observed_pose_and_coordination": "Tay nâng lại, cười nhẹ",
+              "status": "OBSERVED"
+            },
+            {
+              "timestamp_s": 6.5,
+              "observed_pose_and_coordination": "Hai ngón trỏ hướng má, cười",
+              "status": "OBSERVED"
+            },
+            {
+              "timestamp_s": 6.766667,
+              "observed_pose_and_coordination": "Hai ngón trỏ dựng cạnh má, nhắm một mắt",
+              "status": "OBSERVED"
+            },
+            {
+              "timestamp_s": 7,
+              "observed_pose_and_coordination": "Hai ngón trỏ hướng má, cười",
+              "status": "OBSERVED"
+            },
+            {
+              "timestamp_s": 7.266667,
+              "observed_pose_and_coordination": "Hai ngón trỏ dựng cạnh má, cười",
+              "status": "OBSERVED"
+            },
+            {
+              "timestamp_s": 7.5,
+              "observed_pose_and_coordination": "Hai ngón trỏ hướng vùng miệng, cười",
+              "status": "OBSERVED"
+            },
+            {
+              "timestamp_s": 7.766667,
+              "observed_pose_and_coordination": "Hai ngón trỏ cạnh má, miệng mở",
+              "status": "OBSERVED"
+            },
+            {
+              "timestamp_s": 8,
+              "observed_pose_and_coordination": "Hai ngón trỏ hướng má, chu môi",
+              "status": "OBSERVED"
+            }
+          ],
+          "source_duration_s": 19.920998,
+          "interpolation": "NOT_MEASURED"
+        },
+        "MOTION_TRANSITIONS": {
+          "value": "Do not interpolate across cut/occlusion",
+          "status": "ANALYZED"
+        },
+        "MOTION_SPEED": {
+          "value": null,
+          "status": "UNKNOWN"
+        },
+        "MOTION_AMPLITUDE": {
+          "value": "Qualitative only",
+          "status": "ANALYZED"
+        },
+        "RHYTHM": {
+          "status": "UNKNOWN",
+          "audio_ref": "AUD-V321"
+        },
+        "CAMERA_MOVEMENT": {
+          "observation": "Mẫu đại diện, khung thân/trang phục; xem evidence",
+          "status": "OBSERVED_FRAMING_NOT_CAMERA_TRAJECTORY"
+        },
+        "AUDIO_SYNC": {
+          "status": "UNKNOWN",
+          "audio_ref": "AUD-V321",
+          "offset_ms": null
+        },
+        "HOOK_TYPE": {
+          "value": null,
+          "status": "UNKNOWN",
+          "retention": "NOT_VALIDATED"
+        },
+        "PRODUCT_SHOWCASE": {
+          "value": "Áo trễ vai bèo trắng, váy tầng trắng",
+          "status": "OBSERVED",
+          "formats": [
+            "GESTURE_DANCE"
+          ]
+        },
+        "ENDING_POSE": {
+          "value": "Hai ngón trỏ hướng má, chu môi",
+          "status": "OBSERVED"
+        },
+        "LOOP_COMPATIBILITY": {
+          "value": "Not tested",
+          "status": "INFERRED"
+        },
+        "VEO_COMPATIBILITY": {
+          "state": "PRODUCTION_HYPOTHESIS",
+          "render_status": "NOT_RUN",
+          "tool_version": null,
+          "validated": false,
+          "compiler": "MASTER_MOTION_FASHION"
+        },
+        "KNOWN_FAILURES": {
+          "source_limitations": "No pose, segmentation, verified beat, SKU or camera trajectory.",
+          "event_notes": "Do not infer continuity through cut/occlusion.",
+          "render_failures": [],
+          "risk_ids": []
+        },
+        "ADAPTATION_RULES": [
+          "Lock approved identity and verified SKU; adapt body and movement.",
+          "Keep garment visible, simplify hands if holding prop.",
+          "Verify audio before beat cue."
+        ],
+        "NEGATIVE_PROMPT": "No identity drift, extra limbs, fused fingers, product redesign, foot sliding, unplanned accessory changes.",
+        "EVIDENCE_STATUS": "OBSERVED",
+        "RECORD_KIND": "SOURCE_SEQUENCE_REFINED",
+        "SOURCE_EVENT_ID": "V321-E02",
+        "EVIDENCE_REFS": [
+          "SOURCE_SNAPSHOT_B014.zip::batch014_evidence/V321_focus.jpg"
+        ],
+        "KNOWLEDGE_IDS": [
+          "K-B014-001",
+          "K-B014-004"
+        ],
+        "MODULE_IDS": [
+          "PM-B014-001",
+          "PM-B014-004"
+        ],
+        "SOURCE_CONTEXT": "Áo trễ vai bèo trắng, váy tầng trắng",
+        "SOURCE_RECORD_STATUS": "OBSERVED",
+        "ADVERTISING_PURPOSE": [
+          "GESTURE_DANCE"
+        ],
+        "version": "1.6.0",
+        "source_cluster_status": "UNVERIFIED",
+        "OVERLAPS_DNA_IDS": [
+          "DNA-V321-SAMPLE01"
+        ],
+        "PARENT_DNA_ID": "DNA-V321-SAMPLE01"
+      }
+    ],
+    "quantitative_dna": [
+      {
+        "QDNA_ID": "Q-DNA-V321-SAMPLE01",
+        "PARENT_DNA_ID": "DNA-V321-SAMPLE01",
+        "SOURCE_VIDEO_ID": "V321",
+        "SOURCE_VIDEO_FILENAME": "oMDgxGfERAfAnTQwiIFfGtAlEBQzF4ROD2vrYf.mp4",
+        "SOURCE_TIMESTAMP_ORIGINAL": {
+          "sample_points_s": [
+            0,
+            2.75,
+            5.75,
+            8.5,
+            11.25,
+            14,
+            17,
+            19.75
+          ],
+          "observed_span_s": [
+            0,
+            19.75
+          ],
+          "boundary_status": "APPROXIMATE_4HZ_GRID; ORDERED OBSERVATIONS, NO EXACT CUE TIME"
+        },
+        "SOURCE_RECORD_KIND": "SOURCE_EVENT_COARSE",
+        "FASHION_CATEGORY": [
+          "set"
+        ],
+        "ADVERTISING_PURPOSE": [
+          "GESTURE_DANCE"
+        ],
+        "FRAMING_REQUIREMENTS": {
+          "value": "Mẫu đại diện, khung thân/trang phục; xem evidence",
+          "status": "OBSERVED"
+        },
+        "SOURCE_OBSERVED_TIMELINE": {
+          "type": "OBSERVED_ORDERED_SUMMARY",
+          "sample_interval_target_s": null,
+          "poses": [
+            {
+              "observed_pose_and_coordination": "Nghiêng đầu",
+              "status": "OBSERVED_ORDERED_NOT_EXACT_CUE"
+            },
+            {
+              "observed_pose_and_coordination": "tay ở hông",
+              "status": "OBSERVED_ORDERED_NOT_EXACT_CUE"
+            },
+            {
+              "observed_pose_and_coordination": "hai tay cạnh vai",
+              "status": "OBSERVED_ORDERED_NOT_EXACT_CUE"
+            },
+            {
+              "observed_pose_and_coordination": "tay cạnh đầu",
+              "status": "OBSERVED_ORDERED_NOT_EXACT_CUE"
+            },
+            {
+              "observed_pose_and_coordination": "một lòng bàn tay mở",
+              "status": "OBSERVED_ORDERED_NOT_EXACT_CUE"
+            },
+            {
+              "observed_pose_and_coordination": "cười",
+              "status": "OBSERVED_ORDERED_NOT_EXACT_CUE"
+            },
+            {
+              "observed_pose_and_coordination": "tay ngang thân",
+              "status": "OBSERVED_ORDERED_NOT_EXACT_CUE"
+            }
+          ],
+          "source_duration_s": 19.920998,
+          "interpolation": "NOT_MEASURED"
+        },
+        "SOURCE_EVIDENCE_REFS": [
+          "SOURCE_SNAPSHOT_B014.zip::batch014_evidence/V321.jpg"
+        ],
+        "SOURCE_SHA256": "c1da8a9a3d508221feec9c557dbd3ed7179dc1f1f89cccb9428bc918d870680d",
+        "render_status": "NOT_RUN",
+        "performance_status": "NOT_RUN",
+        "anatomy_fields_unmeasured": {
+          "pose_landmarks_2d": null,
+          "pose_3d": null,
+          "hand_landmarks": null,
+          "face_landmarks": null,
+          "gaze_direction": null,
+          "foot_contact": null,
+          "hair_cloth_segmentation": null,
+          "physical_units": null,
+          "verified_beat_map": null,
+          "motion_beat_error": null
+        },
+        "MEASUREMENTS": {
+          "status": "MEASURED_IMAGE_SIGNAL_PARTIAL_ANATOMY",
+          "requested_span_s": [
+            0,
+            19.75
+          ],
+          "actual_sample_span_s": [
+            0,
+            19.733333
+          ],
+          "boundary_nearest_error_s": [
+            0,
+            -0.01667
+          ],
+          "samples": 149,
+          "actual_sample_interval_s_quantiles": [
+            0.13333,
+            0.13333,
+            0.13333
+          ],
+          "valid_flow_intervals": 148,
+          "cut_candidate_times_s": [],
+          "flow_norm_per_s_p50_p90_quantiles_over_time": [
+            [
+              0.03145,
+              0.14671
+            ],
+            [
+              0.06688,
+              0.21855
+            ],
+            [
+              0.11134,
+              0.30557
+            ]
+          ],
+          "grid_raw_flow_quantiles_over_time": [
+            [
+              [
+                -0.00007,
+                -0.00007,
+                0.00518
+              ],
+              [
+                -0.00055,
+                -0.00046,
+                0.06415
+              ],
+              [
+                -0.00013,
+                -0.00003,
+                0.00664
+              ],
+              [
+                -0.12227,
+                -0.11072,
+                0.14708
+              ],
+              [
+                -0.14822,
+                -0.10876,
+                0.13076
+              ],
+              [
+                -0.05909,
+                -0.01815,
+                0.10846
+              ],
+              [
+                -0.14837,
+                -0.0555,
+                0.12204
+              ],
+              [
+                -0.11706,
+                -0.10609,
+                0.10636
+              ],
+              [
+                -0.01891,
+                -0.00173,
+                0.06599
+              ]
+            ],
+            [
+              [
+                0,
+                0,
+                0.06108
+              ],
+              [
+                -0.00001,
+                0,
+                0.12335
+              ],
+              [
+                0,
+                0,
+                0.01188
+              ],
+              [
+                0.00138,
+                0.00014,
+                0.26352
+              ],
+              [
+                -0.00031,
+                -0.0065,
+                0.21266
+              ],
+              [
+                -0.00002,
+                0.00002,
+                0.24595
+              ],
+              [
+                -0.00556,
+                0.00016,
+                0.26654
+              ],
+              [
+                -0.01075,
+                -0.00536,
+                0.19082
+              ],
+              [
+                -0.00002,
+                0,
+                0.21971
+              ]
+            ],
+            [
+              [
+                0.00013,
+                0.00006,
+                0.17041
+              ],
+              [
+                0.00085,
+                0.00114,
+                0.21501
+              ],
+              [
+                0.00012,
+                0.00003,
+                0.07959
+              ],
+              [
+                0.15884,
+                0.105,
+                0.36468
+              ],
+              [
+                0.13729,
+                0.12126,
+                0.31442
+              ],
+              [
+                0.01321,
+                0.03726,
+                0.43758
+              ],
+              [
+                0.13035,
+                0.0675,
+                0.45972
+              ],
+              [
+                0.12048,
+                0.1265,
+                0.29911
+              ],
+              [
+                0.00168,
+                0.00074,
+                0.38011
+              ]
+            ]
+          ],
+          "grid_affine_residual_quantiles_over_time": [
+            [
+              [
+                -0.07718,
+                0.03993,
+                0.07068
+              ],
+              [
+                -0.09542,
+                0.03398,
+                0.07531
+              ],
+              [
+                -0.12886,
+                0.02369,
+                0.08588
+              ],
+              [
+                -0.01895,
+                0.00128,
+                0.04041
+              ],
+              [
+                -0.03818,
+                -0.00536,
+                0.03769
+              ],
+              [
+                -0.06715,
+                0.00886,
+                0.06299
+              ],
+              [
+                -0.02859,
+                -0.02348,
+                0.04746
+              ],
+              [
+                -0.03918,
+                -0.026,
+                0.04548
+              ],
+              [
+                -0.07662,
+                -0.00079,
+                0.04402
+              ]
+            ],
+            [
+              [
+                -0.03553,
+                0.08519,
+                0.12089
+              ],
+              [
+                -0.02078,
+                0.071,
+                0.12007
+              ],
+              [
+                -0.0657,
+                0.06386,
+                0.12354
+              ],
+              [
+                -0.00495,
+                0.0028,
+                0.09104
+              ],
+              [
+                -0.02284,
+                -0.00097,
+                0.05035
+              ],
+              [
+                -0.02381,
+                0.01511,
+                0.10463
+              ],
+              [
+                0.00419,
+                -0.00678,
+                0.07242
+              ],
+              [
+                -0.01861,
+                -0.02094,
+                0.05362
+              ],
+              [
+                -0.03854,
+                0.00475,
+                0.09166
+              ]
+            ],
+            [
+              [
+                0.00826,
+                0.10522,
+                0.13779
+              ],
+              [
+                -0.00796,
+                0.10376,
+                0.14762
+              ],
+              [
+                -0.03129,
+                0.10316,
+                0.16508
+              ],
+              [
+                0.00538,
+                0.00631,
+                0.09533
+              ],
+              [
+                -0.02201,
+                0.01365,
+                0.07825
+              ],
+              [
+                -0.02122,
+                0.02409,
+                0.12709
+              ],
+              [
+                0.01869,
+                -0.00187,
+                0.07874
+              ],
+              [
+                -0.00374,
+                0.00108,
+                0.0899
+              ],
+              [
+                0.00286,
+                0.0543,
+                0.10072
+              ]
+            ]
+          ],
+          "peripheral_affine_proxy_count": 3,
+          "peripheral_affine_center_dx_dy_rotation_scale_quantiles": [
+            [
+              0.00159,
+              -0.01102,
+              -0.00464,
+              1.0054
+            ],
+            [
+              0.00414,
+              -0.00642,
+              0.254,
+              1.00813
+            ],
+            [
+              0.00971,
+              -0.00215,
+              0.3804,
+              1.00983
+            ]
+          ],
+          "face_detector_samples": 38,
+          "face_detected_samples": 29,
+          "multi_face_detector_samples": 0,
+          "single_face_box_center_xy_width_height_top_left_quantiles": [
+            [
+              0.43413,
+              0.31652,
+              0.19841,
+              0.11161,
+              0.32381,
+              0.25268
+            ],
+            [
+              0.47619,
+              0.33036,
+              0.20635,
+              0.11607,
+              0.36508,
+              0.27232
+            ],
+            [
+              0.51746,
+              0.35268,
+              0.23492,
+              0.13214,
+              0.4127,
+              0.29464
+            ]
+          ],
+          "face_box_observations": [
+            {
+              "t": 0,
+              "boxes": [
+                [
+                  0.31746,
+                  0.24554,
+                  0.2619,
+                  0.14732
+                ]
+              ]
+            },
+            {
+              "t": 0.533333,
+              "boxes": []
+            },
+            {
+              "t": 1.066667,
+              "boxes": []
+            },
+            {
+              "t": 1.6,
+              "boxes": []
+            },
+            {
+              "t": 2.133333,
+              "boxes": [
+                [
+                  0.42063,
+                  0.30804,
+                  0.20635,
+                  0.11607
+                ]
+              ]
+            },
+            {
+              "t": 2.666667,
+              "boxes": [
+                [
+                  0.4127,
+                  0.27232,
+                  0.19841,
+                  0.11161
+                ]
+              ]
+            },
+            {
+              "t": 3.2,
+              "boxes": []
+            },
+            {
+              "t": 3.733333,
+              "boxes": [
+                [
+                  0.4127,
+                  0.29464,
+                  0.20635,
+                  0.11607
+                ]
+              ]
+            },
+            {
+              "t": 4.266667,
+              "boxes": [
+                [
+                  0.40476,
+                  0.29911,
+                  0.20635,
+                  0.11607
+                ]
+              ]
+            },
+            {
+              "t": 4.8,
+              "boxes": []
+            },
+            {
+              "t": 5.333333,
+              "boxes": [
+                [
+                  0.36508,
+                  0.28125,
+                  0.20635,
+                  0.11607
+                ]
+              ]
+            },
+            {
+              "t": 5.866667,
+              "boxes": [
+                [
+                  0.43651,
+                  0.28571,
+                  0.21429,
+                  0.12054
+                ]
+              ]
+            },
+            {
+              "t": 6.4,
+              "boxes": [
+                [
+                  0.37302,
+                  0.28125,
+                  0.19841,
+                  0.11161
+                ]
+              ]
+            },
+            {
+              "t": 6.933333,
+              "boxes": [
+                [
+                  0.3254,
+                  0.28125,
+                  0.19841,
+                  0.11161
+                ]
+              ]
+            },
+            {
+              "t": 7.466667,
+              "boxes": [
+                [
+                  0.38095,
+                  0.28571,
+                  0.19841,
+                  0.11161
+                ]
+              ]
+            },
+            {
+              "t": 8,
+              "boxes": [
+                [
+                  0.36508,
+                  0.29464,
+                  0.20635,
+                  0.11607
+                ]
+              ]
+            },
+            {
+              "t": 8.533333,
+              "boxes": [
+                [
+                  0.33333,
+                  0.29018,
+                  0.20635,
+                  0.11607
+                ]
+              ]
+            },
+            {
+              "t": 9.066667,
+              "boxes": [
+                [
+                  0.34921,
+                  0.27232,
+                  0.20635,
+                  0.11607
+                ]
+              ]
+            },
+            {
+              "t": 9.6,
+              "boxes": [
+                [
+                  0.33333,
+                  0.26339,
+                  0.23016,
+                  0.12946
+                ]
+              ]
+            },
+            {
+              "t": 10.133333,
+              "boxes": [
+                [
+                  0.37302,
+                  0.27679,
+                  0.21429,
+                  0.12054
+                ]
+              ]
+            },
+            {
+              "t": 10.666667,
+              "boxes": [
+                [
+                  0.38889,
+                  0.27232,
+                  0.21429,
+                  0.12054
+                ]
+              ]
+            },
+            {
+              "t": 11.2,
+              "boxes": []
+            },
+            {
+              "t": 11.733333,
+              "boxes": []
+            },
+            {
+              "t": 12.266667,
+              "boxes": [
+                [
+                  0.38889,
+                  0.28571,
+                  0.19841,
+                  0.11161
+                ]
+              ]
+            },
+            {
+              "t": 12.8,
+              "boxes": [
+                [
+                  0.34921,
+                  0.27679,
+                  0.20635,
+                  0.11607
+                ]
+              ]
+            },
+            {
+              "t": 13.333333,
+              "boxes": [
+                [
+                  0.33333,
+                  0.25893,
+                  0.20635,
+                  0.11607
+                ]
+              ]
+            },
+            {
+              "t": 13.866667,
+              "boxes": [
+                [
+                  0.35714,
+                  0.24107,
+                  0.2619,
+                  0.14732
+                ]
+              ]
+            },
+            {
+              "t": 14.4,
+              "boxes": [
+                [
+                  0.38095,
+                  0.26786,
+                  0.21429,
+                  0.12054
+                ]
+              ]
+            },
+            {
+              "t": 14.933333,
+              "boxes": []
+            },
+            {
+              "t": 15.466667,
+              "boxes": [
+                [
+                  0.36508,
+                  0.25893,
+                  0.22222,
+                  0.125
+                ]
+              ]
+            },
+            {
+              "t": 16,
+              "boxes": [
+                [
+                  0.39683,
+                  0.25893,
+                  0.25397,
+                  0.14286
+                ]
+              ]
+            },
+            {
+              "t": 16.533333,
+              "boxes": [
+                [
+                  0.39683,
+                  0.26786,
+                  0.21429,
+                  0.12054
+                ]
+              ]
+            },
+            {
+              "t": 17.066667,
+              "boxes": []
+            },
+            {
+              "t": 17.6,
+              "boxes": [
+                [
+                  0.36508,
+                  0.25446,
+                  0.21429,
+                  0.12054
+                ]
+              ]
+            },
+            {
+              "t": 18.133333,
+              "boxes": [
+                [
+                  0.39683,
+                  0.26339,
+                  0.22222,
+                  0.125
+                ]
+              ]
+            },
+            {
+              "t": 18.666667,
+              "boxes": [
+                [
+                  0.30159,
+                  0.27232,
+                  0.19841,
+                  0.11161
+                ]
+              ]
+            },
+            {
+              "t": 19.2,
+              "boxes": [
+                [
+                  0.23016,
+                  0.25446,
+                  0.23016,
+                  0.12946
+                ]
+              ]
+            },
+            {
+              "t": 19.733333,
+              "boxes": [
+                [
+                  0.34127,
+                  0.24554,
+                  0.21429,
+                  0.12054
+                ]
+              ]
+            }
+          ],
+          "luma_quantiles_over_time": [
+            124.1486,
+            127.385,
+            130.5948
+          ],
+          "rgb_mean_quantiles_over_time": [
+            [
+              133.486,
+              121.68,
+              112.306
+            ],
+            [
+              136.94,
+              125,
+              115.11
+            ],
+            [
+              140.678,
+              128.116,
+              118.118
+            ]
+          ],
+          "luma_grid_quantiles_over_time": [
+            [
+              118.712,
+              93.448,
+              100.898,
+              144.796,
+              135.312,
+              83.774,
+              123.958,
+              176.842,
+              80.416
+            ],
+            [
+              122.33,
+              99.07,
+              104.63,
+              150.47,
+              145.2,
+              97.51,
+              149.5,
+              186.47,
+              91.99
+            ],
+            [
+              127.322,
+              105.312,
+              108.55,
+              158.61,
+              156.144,
+              110.956,
+              162.048,
+              194.574,
+              112.512
+            ]
+          ],
+          "onset_candidates_source_t_s": [
+            0.136,
+            0.256,
+            0.376,
+            0.606,
+            0.846,
+            1.076,
+            1.276,
+            1.546,
+            1.666,
+            1.786,
+            1.926,
+            2.016,
+            2.136,
+            2.256,
+            2.386,
+            2.486,
+            2.576,
+            2.716,
+            2.846,
+            2.986,
+            3.096,
+            3.176,
+            3.426,
+            3.656,
+            3.776,
+            4.116,
+            4.366,
+            4.456,
+            4.596,
+            4.866,
+            5.046,
+            5.216,
+            5.296,
+            5.436,
+            5.536,
+            5.766,
+            5.986,
+            6.196,
+            6.426,
+            6.546,
+            6.746,
+            6.836,
+            6.926,
+            7.156,
+            7.236,
+            7.406,
+            7.496,
+            7.616,
+            7.696,
+            7.796,
+            7.876,
+            8.066,
+            8.296,
+            8.576,
+            8.676,
+            8.796,
+            9.046,
+            9.226,
+            9.506,
+            9.736,
+            9.816,
+            9.976,
+            10.126,
+            10.216,
+            10.296,
+            10.446,
+            10.546,
+            10.676,
+            10.916,
+            11.146,
+            11.296,
+            11.406,
+            11.616,
+            11.856,
+            12.076,
+            12.326,
+            12.556,
+            12.776,
+            12.986,
+            13.066,
+            13.146,
+            13.266,
+            13.376,
+            13.486,
+            13.626,
+            13.736,
+            13.856,
+            13.976,
+            14.166,
+            14.316,
+            14.426,
+            14.606,
+            14.866,
+            15.066,
+            15.206,
+            15.366,
+            15.446,
+            15.566,
+            15.726,
+            15.846,
+            16.056,
+            16.246,
+            16.476,
+            16.726,
+            16.896,
+            17.026,
+            17.156,
+            17.256,
+            17.366,
+            17.466,
+            17.716,
+            17.836,
+            17.946,
+            18.086,
+            18.176,
+            18.296,
+            18.426,
+            18.656,
+            18.886,
+            18.996,
+            19.116,
+            19.356,
+            19.476,
+            19.596,
+            19.686
+          ],
+          "audio_time_offset_stream_metadata_s": 0,
+          "audio_tempo_candidates_full_video": [
+            {
+              "bpm": 63.83,
+              "lag_s": 0.94,
+              "normalized_autocorrelation": 0.42541
+            },
+            {
+              "bpm": 127.66,
+              "lag_s": 0.47,
+              "normalized_autocorrelation": 0.32308
+            },
+            {
+              "bpm": 85.714,
+              "lag_s": 0.7,
+              "normalized_autocorrelation": 0.22761
+            },
+            {
+              "bpm": 171.429,
+              "lag_s": 0.35,
+              "normalized_autocorrelation": -0.10111
+            },
+            {
+              "bpm": 101.695,
+              "lag_s": 0.59,
+              "normalized_autocorrelation": -0.10207
+            }
+          ],
+          "timeline": [
+            {
+              "source_t": 0,
+              "relative_t": 0,
+              "motion_p50_p90": null,
+              "grid_motion": null,
+              "residual_grid_motion": null,
+              "face_boxes": [
+                [
+                  0.31746,
+                  0.24554,
+                  0.2619,
+                  0.14732
+                ]
+              ],
+              "luma": 123.298,
+              "cut_candidate": null
+            },
+            {
+              "source_t": 1.733333,
+              "relative_t": 1.73333,
+              "motion_p50_p90": [
+                0.07934,
+                0.2597
+              ],
+              "grid_motion": [
+                [
+                  0.00013000000035390258,
+                  -0.000009999999747378752,
+                  0.010219999589025974
+                ],
+                [
+                  0.00009999999747378752,
+                  -0.000750000006519258,
+                  0.10778000205755234
+                ],
+                [
+                  0.00004999999873689376,
+                  -0.000029999999242136255,
+                  0.012620000168681145
+                ],
+                [
+                  0.006430000066757202,
+                  -0.04772999882698059,
+                  0.2486799955368042
+                ],
+                [
+                  0.0002099999983329326,
+                  -0.12570999562740326,
+                  0.22991999983787537
+                ],
+                [
+                  0.00011999999696854502,
+                  -0.00014000000373926014,
+                  0.25870999693870544
+                ],
+                [
+                  0.05217999964952469,
+                  -0.03773999959230423,
+                  0.27865999937057495
+                ],
+                [
+                  0.014949999749660492,
+                  -0.11999999731779099,
+                  0.2966099977493286
+                ],
+                [
+                  0.000039999998989515007,
+                  -0.0009399999980814755,
+                  0.49167999625205994
+                ]
+              ],
+              "residual_grid_motion": null,
+              "face_boxes": null,
+              "luma": 125.457,
+              "cut_candidate": false
+            },
+            {
+              "source_t": 3.466667,
+              "relative_t": 3.46667,
+              "motion_p50_p90": [
+                0.07009,
+                0.25509
+              ],
+              "grid_motion": [
+                [
+                  -0.000019999999494757503,
+                  -0.000029999999242136255,
+                  0.12351000308990479
+                ],
+                [
+                  0.0006000000284984708,
+                  -0.00033999999868683517,
+                  0.17177000641822815
+                ],
+                [
+                  -0.0001500000071246177,
+                  0.000019999999494757503,
+                  0.026799999177455902
+                ],
+                [
+                  0.2416200041770935,
+                  -0.13862000405788422,
+                  0.35506001114845276
+                ],
+                [
+                  0.13784000277519226,
+                  -0.09907999634742737,
+                  0.24988000094890594
+                ],
+                [
+                  -0.00005999999848427251,
+                  -0.00011999999696854502,
+                  0.25325000286102295
+                ],
+                [
+                  0.07902999967336655,
+                  -0.055879998952150345,
+                  0.24194000661373138
+                ],
+                [
+                  0.0023799999617040157,
+                  -0.0814799964427948,
+                  0.20556999742984772
+                ],
+                [
+                  0.00007000000186963007,
+                  -0.00004999999873689376,
+                  0.19214999675750732
+                ]
+              ],
+              "residual_grid_motion": null,
+              "face_boxes": null,
+              "luma": 129.25,
+              "cut_candidate": false
+            },
+            {
+              "source_t": 3.733333,
+              "relative_t": 3.73333,
+              "motion_p50_p90": [
+                0.16811,
+                0.35019
+              ],
+              "grid_motion": [
+                [
+                  0.000039999998989515007,
+                  0.00004999999873689376,
+                  0.010820000432431698
+                ],
+                [
+                  0.0008399999933317304,
+                  0.00044999999227002263,
+                  0.219650000333786
+                ],
+                [
+                  -0.0002099999983329326,
+                  0.000009999999747378752,
+                  0.10225000232458115
+                ],
+                [
+                  0.20145000517368317,
+                  0.11106999963521957,
+                  0.3407999873161316
+                ],
+                [
+                  0.1885800063610077,
+                  0.12025000154972076,
+                  0.25918999314308167
+                ],
+                [
+                  0.10567999631166458,
+                  0.0004799999878741801,
+                  0.43650001287460327
+                ],
+                [
+                  0.11892999708652496,
+                  0.15987999737262726,
+                  0.6511800289154053
+                ],
+                [
+                  0.1745299994945526,
+                  0.1305299997329712,
+                  0.2993299961090088
+                ],
+                [
+                  0.004149999935179949,
+                  0.00023999999393709004,
+                  0.40931999683380127
+                ]
+              ],
+              "residual_grid_motion": null,
+              "face_boxes": [
+                [
+                  0.4127,
+                  0.29464,
+                  0.20635,
+                  0.11607
+                ]
+              ],
+              "luma": 131.278,
+              "cut_candidate": false
+            },
+            {
+              "source_t": 5.333333,
+              "relative_t": 5.33333,
+              "motion_p50_p90": [
+                0.08042,
+                0.24993
+              ],
+              "grid_motion": [
+                [
+                  0,
+                  -0.000039999998989515007,
+                  0.21939000487327576
+                ],
+                [
+                  0.0002800000074785203,
+                  -0.00018000000272877514,
+                  0.2187899947166443
+                ],
+                [
+                  0.000019999999494757503,
+                  -0.000019999999494757503,
+                  0.006659999955445528
+                ],
+                [
+                  0.14350000023841858,
+                  -0.13524000346660614,
+                  0.3199799954891205
+                ],
+                [
+                  0.11807999759912491,
+                  -0.08587999641895294,
+                  0.2906099855899811
+                ],
+                [
+                  0.054979998618364334,
+                  -0.02029000036418438,
+                  0.2937699854373932
+                ],
+                [
+                  0.07712999731302261,
+                  -0.05318000167608261,
+                  0.19460999965667725
+                ],
+                [
+                  -0.012690000236034393,
+                  -0.08666999638080597,
+                  0.2020999938249588
+                ],
+                [
+                  0.000029999999242136255,
+                  -0.00016999999934341758,
+                  0.18262000381946564
+                ]
+              ],
+              "residual_grid_motion": null,
+              "face_boxes": [
+                [
+                  0.36508,
+                  0.28125,
+                  0.20635,
+                  0.11607
+                ]
+              ],
+              "luma": 128.213,
+              "cut_candidate": false
+            },
+            {
+              "source_t": 7.066667,
+              "relative_t": 7.06667,
+              "motion_p50_p90": [
+                0.03148,
+                0.15966
+              ],
+              "grid_motion": [
+                [
+                  0.00018000000272877514,
+                  0,
+                  0.0941699966788292
+                ],
+                [
+                  0,
+                  0.0002300000051036477,
+                  0.058469999581575394
+                ],
+                [
+                  -0.00007999999797903001,
+                  0.000029999999242136255,
+                  0.010540000163018703
+                ],
+                [
+                  0.049240000545978546,
+                  0.061250001192092896,
+                  0.23407000303268433
+                ],
+                [
+                  -0.009750000201165676,
+                  0.05406999960541725,
+                  0.1506199985742569
+                ],
+                [
+                  0.00013000000035390258,
+                  0.00011999999696854502,
+                  0.1173200011253357
+                ],
+                [
+                  -0.037859998643398285,
+                  0.03457999974489212,
+                  0.17719000577926636
+                ],
+                [
+                  -0.06644999980926514,
+                  0.1131099984049797,
+                  0.19523000717163086
+                ],
+                [
+                  0.00011000000085914508,
+                  -0.000029999999242136255,
+                  0.11997000128030777
+                ]
+              ],
+              "residual_grid_motion": null,
+              "face_boxes": null,
+              "luma": 129.72,
+              "cut_candidate": false
+            },
+            {
+              "source_t": 8.933333,
+              "relative_t": 8.93333,
+              "motion_p50_p90": [
+                0.08407,
+                0.26547
+              ],
+              "grid_motion": [
+                [
+                  -0.00011999999696854502,
+                  0.00007999999797903001,
+                  0.11415000259876251
+                ],
+                [
+                  0.00009000000136438757,
+                  0.00039999998989515007,
+                  0.11148999631404877
+                ],
+                [
+                  -0.0001900000061141327,
+                  0.00011999999696854502,
+                  0.033969998359680176
+                ],
+                [
+                  0.004120000172406435,
+                  0.19186000525951385,
+                  0.2821899950504303
+                ],
+                [
+                  0.058720000088214874,
+                  0.1431799978017807,
+                  0.21514999866485596
+                ],
+                [
+                  0.000029999999242136255,
+                  0.0012100000167265534,
+                  0.23465000092983246
+                ],
+                [
+                  -0.08438000082969666,
+                  0.08096999675035477,
+                  0.42127999663352966
+                ],
+                [
+                  -0.033330000936985016,
+                  0.15049000084400177,
+                  0.21251000463962555
+                ],
+                [
+                  -0.00022000000171829015,
+                  0.000029999999242136255,
+                  0.3362700045108795
+                ]
+              ],
+              "residual_grid_motion": null,
+              "face_boxes": null,
+              "luma": 126.9,
+              "cut_candidate": false
+            },
+            {
+              "source_t": 10.666667,
+              "relative_t": 10.66667,
+              "motion_p50_p90": [
+                0.01513,
+                0.07802
+              ],
+              "grid_motion": [
+                [
+                  0,
+                  0,
+                  0.0019600000232458115
+                ],
+                [
+                  -0.0002800000074785203,
+                  -0.000039999998989515007,
+                  0.07626999914646149
+                ],
+                [
+                  -0.000009999999747378752,
+                  0.000009999999747378752,
+                  0.01090999972075224
+                ],
+                [
+                  0.001129999989643693,
+                  0.00009999999747378752,
+                  0.10847000032663345
+                ],
+                [
+                  -0.001970000099390745,
+                  -0.039730001240968704,
+                  0.08931999653577805
+                ],
+                [
+                  -0.00023999999393709004,
+                  -0.0002099999983329326,
+                  0.0806799978017807
+                ],
+                [
+                  -0.0053400001488626,
+                  -0.0006000000284984708,
+                  0.07619000226259232
+                ],
+                [
+                  -0.013580000028014183,
+                  -0.038419999182224274,
+                  0.06891000270843506
+                ],
+                [
+                  -0.0022899999748915434,
+                  -0.0005600000149570405,
+                  0.05463999882340431
+                ]
+              ],
+              "residual_grid_motion": null,
+              "face_boxes": [
+                [
+                  0.38889,
+                  0.27232,
+                  0.21429,
+                  0.12054
+                ]
+              ],
+              "luma": 128.787,
+              "cut_candidate": false
+            },
+            {
+              "source_t": 12.533333,
+              "relative_t": 12.53333,
+              "motion_p50_p90": [
+                0.06492,
+                0.14954
+              ],
+              "grid_motion": [
+                [
+                  -0.00007000000186963007,
+                  0,
+                  0.08793999999761581
+                ],
+                [
+                  -0.0006200000061653554,
+                  0,
+                  0.08675999939441681
+                ],
+                [
+                  -0.0003499999875202775,
+                  0,
+                  0.08646000176668167
+                ],
+                [
+                  0.04470999911427498,
+                  -0.035360001027584076,
+                  0.3950999975204468
+                ],
+                [
+                  -0.029890000820159912,
+                  -0.05124000087380409,
+                  0.1236800029873848
+                ],
+                [
+                  -0.05700000002980232,
+                  -0.02198999933898449,
+                  0.09960000216960907
+                ],
+                [
+                  -0.05400000140070915,
+                  -0.03144000098109245,
+                  0.16875000298023224
+                ],
+                [
+                  -0.05429000034928322,
+                  -0.07429999858140945,
+                  0.15199999511241913
+                ],
+                [
+                  -0.00019999999494757503,
+                  -0.00011000000085914508,
+                  0.13122999668121338
+                ]
+              ],
+              "residual_grid_motion": null,
+              "face_boxes": null,
+              "luma": 128.177,
+              "cut_candidate": false
+            },
+            {
+              "source_t": 14.266667,
+              "relative_t": 14.26667,
+              "motion_p50_p90": [
+                0.06078,
+                0.1835
+              ],
+              "grid_motion": [
+                [
+                  -0.00011000000085914508,
+                  0,
+                  0.004110000096261501
+                ],
+                [
+                  -0.00019999999494757503,
+                  -0.00019999999494757503,
+                  0.04910000041127205
+                ],
+                [
+                  -0.00014000000373926014,
+                  0.000039999998989515007,
+                  0.22982999682426453
+                ],
+                [
+                  -0.013340000063180923,
+                  -0.06804999709129333,
+                  0.18768000602722168
+                ],
+                [
+                  -0.10395999997854233,
+                  -0.0643099993467331,
+                  0.16457000374794006
+                ],
+                [
+                  -0.12600000202655792,
+                  0.035829998552799225,
+                  0.19287000596523285
+                ],
+                [
+                  0.002139999996870756,
+                  -0.09342999756336212,
+                  0.2956399917602539
+                ],
+                [
+                  -0.057020001113414764,
+                  -0.08984000235795975,
+                  0.14289000630378723
+                ],
+                [
+                  -0.000029999999242136255,
+                  -0.0011099999537691474,
+                  0.09277000278234482
+                ]
+              ],
+              "residual_grid_motion": null,
+              "face_boxes": null,
+              "luma": 125.842,
+              "cut_candidate": false
+            },
+            {
+              "source_t": 14.666667,
+              "relative_t": 14.66667,
+              "motion_p50_p90": [
+                0.10955,
+                0.36776
+              ],
+              "grid_motion": [
+                [
+                  0.000029999999242136255,
+                  -0.000029999999242136255,
+                  0.016109999269247055
+                ],
+                [
+                  -0.0004400000034365803,
+                  0.00016999999934341758,
+                  0.15702000260353088
+                ],
+                [
+                  -0.00007000000186963007,
+                  0,
+                  0.029659999534487724
+                ],
+                [
+                  0.13360999524593353,
+                  0.0005099999834783375,
+                  0.4184400141239166
+                ],
+                [
+                  -0.14135999977588654,
+                  0.11044999957084656,
+                  0.34975001215934753
+                ],
+                [
+                  -0.1857299953699112,
+                  0.0004900000058114529,
+                  0.5293999910354614
+                ],
+                [
+                  -0.1227400004863739,
+                  0.09116999804973602,
+                  0.3892500102519989
+                ],
+                [
+                  -0.054010000079870224,
+                  0.1324699968099594,
+                  0.223690003156662
+                ],
+                [
+                  -0.00005999999848427251,
+                  0.00016999999934341758,
+                  0.28558000922203064
+                ]
+              ],
+              "residual_grid_motion": null,
+              "face_boxes": null,
+              "luma": 124.929,
+              "cut_candidate": false
+            },
+            {
+              "source_t": 16.133333,
+              "relative_t": 16.13333,
+              "motion_p50_p90": [
+                0.05211,
+                0.15061
+              ],
+              "grid_motion": [
+                [
+                  -0.000009999999747378752,
+                  0.000009999999747378752,
+                  0.0072200000286102295
+                ],
+                [
+                  0.0006799999973736703,
+                  0.0006099999882280827,
+                  0.08324000239372253
+                ],
+                [
+                  0.000009999999747378752,
+                  0,
+                  0.07225999981164932
+                ],
+                [
+                  0.04182000085711479,
+                  0.037629999220371246,
+                  0.2631300091743469
+                ],
+                [
+                  0.06207000091671944,
+                  0.05883000046014786,
+                  0.14090999960899353
+                ],
+                [
+                  -0.004600000102072954,
+                  0.09240999817848206,
+                  0.20352999866008759
+                ],
+                [
+                  0.03302999958395958,
+                  0.0003000000142492354,
+                  0.25505998730659485
+                ],
+                [
+                  0.060669999569654465,
+                  0.008829999715089798,
+                  0.10444000363349915
+                ],
+                [
+                  0.003010000102221966,
+                  -0.000029999999242136255,
+                  0.12775999307632446
+                ]
+              ],
+              "residual_grid_motion": null,
+              "face_boxes": null,
+              "luma": 126.746,
+              "cut_candidate": false
+            },
+            {
+              "source_t": 17.6,
+              "relative_t": 17.6,
+              "motion_p50_p90": [
+                0.05746,
+                0.3455
+              ],
+              "grid_motion": [
+                [
+                  0,
+                  0.000009999999747378752,
+                  0.18648000061511993
+                ],
+                [
+                  0.0004900000058114529,
+                  -0.00014000000373926014,
+                  0.22526000440120697
+                ],
+                [
+                  -0.000009999999747378752,
+                  0.00009000000136438757,
+                  0.00872000027447939
+                ],
+                [
+                  0.07039999961853027,
+                  -0.02102000080049038,
+                  0.3636299967765808
+                ],
+                [
+                  0.31560999155044556,
+                  -0.06764999777078629,
+                  0.4339199960231781
+                ],
+                [
+                  0.0002099999983329326,
+                  -0.0002300000051036477,
+                  0.3016200065612793
+                ],
+                [
+                  0.2891699969768524,
+                  -0.05104999989271164,
+                  0.3706800043582916
+                ],
+                [
+                  0.05033000186085701,
+                  -0.019990000873804092,
+                  0.31290000677108765
+                ],
+                [
+                  -0.00007999999797903001,
+                  0.00014000000373926014,
+                  0.20649999380111694
+                ]
+              ],
+              "residual_grid_motion": null,
+              "face_boxes": [
+                [
+                  0.36508,
+                  0.25446,
+                  0.21429,
+                  0.12054
+                ]
+              ],
+              "luma": 128.871,
+              "cut_candidate": false
+            },
+            {
+              "source_t": 17.866667,
+              "relative_t": 17.86667,
+              "motion_p50_p90": [
+                0.08609,
+                0.29729
+              ],
+              "grid_motion": [
+                [
+                  0,
+                  0,
+                  0.006730000022798777
+                ],
+                [
+                  0.0002500000118743628,
+                  0.0010300000431016088,
+                  0.19479000568389893
+                ],
+                [
+                  0.000029999999242136255,
+                  -0.000009999999747378752,
+                  0.016669999808073044
+                ],
+                [
+                  0.16926999390125275,
+                  0.11016999930143356,
+                  0.2758600115776062
+                ],
+                [
+                  0.1878100037574768,
+                  0.09900999814271927,
+                  0.35850000381469727
+                ],
+                [
+                  0.018239999189972878,
+                  0.0013000000035390258,
+                  0.2589400112628937
+                ],
+                [
+                  0.11010000109672546,
+                  0.03956000134348869,
+                  0.532509982585907
+                ],
+                [
+                  0.1321299970149994,
+                  0.12426000088453293,
+                  0.28040000796318054
+                ],
+                [
+                  0.0016499999910593033,
+                  0.000019999999494757503,
+                  0.38067999482154846
+                ]
+              ],
+              "residual_grid_motion": null,
+              "face_boxes": null,
+              "luma": 129.18,
+              "cut_candidate": false
+            },
+            {
+              "source_t": 19.733333,
+              "relative_t": 19.73333,
+              "motion_p50_p90": [
+                0.14923,
+                0.32026
+              ],
+              "grid_motion": [
+                [
+                  0.0010400000028312206,
+                  0.0003100000030826777,
+                  0.33364999294281006
+                ],
+                [
+                  0.003930000122636557,
+                  0.0010900000343099236,
+                  0.36901000142097473
+                ],
+                [
+                  -0.00019999999494757503,
+                  0.000019999999494757503,
+                  0.006209999788552523
+                ],
+                [
+                  0.18095999956130981,
+                  0.08493000268936157,
+                  0.2632400095462799
+                ],
+                [
+                  0.08372999727725983,
+                  0.11880999803543091,
+                  0.24357999861240387
+                ],
+                [
+                  0.00013000000035390258,
+                  0.0004400000034365803,
+                  0.2282799929380417
+                ],
+                [
+                  0.2187100052833557,
+                  0.05705999955534935,
+                  0.4318099915981293
+                ],
+                [
+                  0.13230000436306,
+                  0.11535999923944473,
+                  0.2819499969482422
+                ],
+                [
+                  0.0017399999778717756,
+                  0.0002300000051036477,
+                  0.43959999084472656
+                ]
+              ],
+              "residual_grid_motion": null,
+              "face_boxes": [
+                [
+                  0.34127,
+                  0.24554,
+                  0.21429,
+                  0.12054
+                ]
+              ],
+              "luma": 130.67,
+              "cut_candidate": false
+            }
+          ],
+          "raw_ref": "SOURCE_SERIES.zip::series/V321.json"
+        }
+      },
+      {
+        "QDNA_ID": "Q-DNA-V321-DENSE01",
+        "PARENT_DNA_ID": "DNA-V321-DENSE01",
+        "SOURCE_VIDEO_ID": "V321",
+        "SOURCE_VIDEO_FILENAME": "oMDgxGfERAfAnTQwiIFfGtAlEBQzF4ROD2vrYf.mp4",
+        "SOURCE_TIMESTAMP_ORIGINAL": {
+          "sample_points_s": [
+            5,
+            5.266667,
+            5.5,
+            5.766667,
+            6,
+            6.266667,
+            6.5,
+            6.766667,
+            7,
+            7.266667,
+            7.5,
+            7.766667,
+            8
+          ],
+          "observed_span_s": [
+            5,
+            8
+          ],
+          "boundary_status": "CAP_PROP_POS_MSEC_SAMPLE_POINTS"
+        },
+        "SOURCE_RECORD_KIND": "SOURCE_SEQUENCE_REFINED",
+        "FASHION_CATEGORY": [
+          "set"
+        ],
+        "ADVERTISING_PURPOSE": [
+          "GESTURE_DANCE"
+        ],
+        "FRAMING_REQUIREMENTS": {
+          "value": "Mẫu đại diện, khung thân/trang phục; xem evidence",
+          "status": "OBSERVED"
+        },
+        "SOURCE_OBSERVED_TIMELINE": {
+          "type": "OBSERVED_POINT_SEQUENCE",
+          "sample_interval_target_s": 0.25,
+          "poses": [
+            {
+              "timestamp_s": 5,
+              "observed_pose_and_coordination": "Hai tay gần vai, miệng cười nhẹ",
+              "status": "OBSERVED"
+            },
+            {
+              "timestamp_s": 5.266667,
+              "observed_pose_and_coordination": "Hai tay ngang vai, mắt nhìn xuống, miệng mở",
+              "status": "OBSERVED"
+            },
+            {
+              "timestamp_s": 5.5,
+              "observed_pose_and_coordination": "Hai tay ngang vai, mắt khép, miệng mở",
+              "status": "OBSERVED"
+            },
+            {
+              "timestamp_s": 5.766667,
+              "observed_pose_and_coordination": "Tay ngang vai, mắt mở, miệng mở",
+              "status": "OBSERVED"
+            },
+            {
+              "timestamp_s": 6,
+              "observed_pose_and_coordination": "Hai tay hạ và mở, nhìn trước",
+              "status": "OBSERVED"
+            },
+            {
+              "timestamp_s": 6.266667,
+              "observed_pose_and_coordination": "Tay nâng lại, cười nhẹ",
+              "status": "OBSERVED"
+            },
+            {
+              "timestamp_s": 6.5,
+              "observed_pose_and_coordination": "Hai ngón trỏ hướng má, cười",
+              "status": "OBSERVED"
+            },
+            {
+              "timestamp_s": 6.766667,
+              "observed_pose_and_coordination": "Hai ngón trỏ dựng cạnh má, nhắm một mắt",
+              "status": "OBSERVED"
+            },
+            {
+              "timestamp_s": 7,
+              "observed_pose_and_coordination": "Hai ngón trỏ hướng má, cười",
+              "status": "OBSERVED"
+            },
+            {
+              "timestamp_s": 7.266667,
+              "observed_pose_and_coordination": "Hai ngón trỏ dựng cạnh má, cười",
+              "status": "OBSERVED"
+            },
+            {
+              "timestamp_s": 7.5,
+              "observed_pose_and_coordination": "Hai ngón trỏ hướng vùng miệng, cười",
+              "status": "OBSERVED"
+            },
+            {
+              "timestamp_s": 7.766667,
+              "observed_pose_and_coordination": "Hai ngón trỏ cạnh má, miệng mở",
+              "status": "OBSERVED"
+            },
+            {
+              "timestamp_s": 8,
+              "observed_pose_and_coordination": "Hai ngón trỏ hướng má, chu môi",
+              "status": "OBSERVED"
+            }
+          ],
+          "source_duration_s": 19.920998,
+          "interpolation": "NOT_MEASURED"
+        },
+        "SOURCE_EVIDENCE_REFS": [
+          "SOURCE_SNAPSHOT_B014.zip::batch014_evidence/V321_focus.jpg"
+        ],
+        "SOURCE_SHA256": "c1da8a9a3d508221feec9c557dbd3ed7179dc1f1f89cccb9428bc918d870680d",
+        "render_status": "NOT_RUN",
+        "performance_status": "NOT_RUN",
+        "anatomy_fields_unmeasured": {
+          "pose_landmarks_2d": null,
+          "pose_3d": null,
+          "hand_landmarks": null,
+          "face_landmarks": null,
+          "gaze_direction": null,
+          "foot_contact": null,
+          "hair_cloth_segmentation": null,
+          "physical_units": null,
+          "verified_beat_map": null,
+          "motion_beat_error": null
+        },
+        "MEASUREMENTS": {
+          "status": "MEASURED_IMAGE_SIGNAL_PARTIAL_ANATOMY",
+          "requested_span_s": [
+            5,
+            8
+          ],
+          "actual_sample_span_s": [
+            4.933333,
+            8
+          ],
+          "boundary_nearest_error_s": [
+            -0.06667,
+            0
+          ],
+          "samples": 24,
+          "actual_sample_interval_s_quantiles": [
+            0.13333,
+            0.13333,
+            0.13333
+          ],
+          "valid_flow_intervals": 23,
+          "cut_candidate_times_s": [],
+          "flow_norm_per_s_p50_p90_quantiles_over_time": [
+            [
+              0.03213,
+              0.15756
+            ],
+            [
+              0.06494,
+              0.20751
+            ],
+            [
+              0.10211,
+              0.2932
+            ]
+          ],
+          "grid_raw_flow_quantiles_over_time": [
+            [
+              [
+                -0.00014,
+                -0.00004,
+                0.00454
+              ],
+              [
+                -0.00043,
+                -0.00029,
+                0.06116
+              ],
+              [
+                -0.00008,
+                -0.00002,
+                0.00639
+              ],
+              [
+                -0.08947,
+                -0.1269,
+                0.17889
+              ],
+              [
+                -0.13047,
+                -0.10857,
+                0.14531
+              ],
+              [
+                -0.00098,
+                -0.00128,
+                0.11941
+              ],
+              [
+                -0.1132,
+                -0.04421,
+                0.14298
+              ],
+              [
+                -0.11264,
+                -0.0981,
+                0.12118
+              ],
+              [
+                -0.02375,
+                -0.00191,
+                0.06269
+              ]
+            ],
+            [
+              [
+                -0.00001,
+                0.00002,
+                0.02137
+              ],
+              [
+                0.0001,
+                0.00007,
+                0.12395
+              ],
+              [
+                -0.00001,
+                0.00001,
+                0.00851
+              ],
+              [
+                -0.00014,
+                0.01741,
+                0.25857
+              ],
+              [
+                0.00368,
+                0.02102,
+                0.20657
+              ],
+              [
+                0.00003,
+                0.00003,
+                0.21882
+              ],
+              [
+                -0.00257,
+                0.00229,
+                0.24132
+              ],
+              [
+                -0.01269,
+                0.01896,
+                0.19141
+              ],
+              [
+                0.00003,
+                0,
+                0.22979
+              ]
+            ],
+            [
+              [
+                0.00005,
+                0.0001,
+                0.16004
+              ],
+              [
+                0.00063,
+                0.00101,
+                0.21796
+              ],
+              [
+                0.00006,
+                0.00003,
+                0.01275
+              ],
+              [
+                0.14653,
+                0.09501,
+                0.3322
+              ],
+              [
+                0.14692,
+                0.12577,
+                0.30626
+              ],
+              [
+                0.05158,
+                0.00935,
+                0.30491
+              ],
+              [
+                0.19156,
+                0.06078,
+                0.40643
+              ],
+              [
+                0.12507,
+                0.12233,
+                0.25477
+              ],
+              [
+                0.00102,
+                0.00091,
+                0.3259
+              ]
+            ]
+          ],
+          "grid_affine_residual_quantiles_over_time": null,
+          "peripheral_affine_proxy_count": 0,
+          "peripheral_affine_center_dx_dy_rotation_scale_quantiles": null,
+          "face_detector_samples": 6,
+          "face_detected_samples": 6,
+          "multi_face_detector_samples": 0,
+          "single_face_box_center_xy_width_height_top_left_quantiles": [
+            [
+              0.44643,
+              0.33706,
+              0.19841,
+              0.11161,
+              0.34524,
+              0.28125
+            ],
+            [
+              0.47024,
+              0.3404,
+              0.20238,
+              0.11384,
+              0.36905,
+              0.28348
+            ],
+            [
+              0.51191,
+              0.34933,
+              0.21032,
+              0.1183,
+              0.40873,
+              0.29018
+            ]
+          ],
+          "face_box_observations": [
+            {
+              "t": 5.333333,
+              "boxes": [
+                [
+                  0.36508,
+                  0.28125,
+                  0.20635,
+                  0.11607
+                ]
+              ]
+            },
+            {
+              "t": 5.866667,
+              "boxes": [
+                [
+                  0.43651,
+                  0.28571,
+                  0.21429,
+                  0.12054
+                ]
+              ]
+            },
+            {
+              "t": 6.4,
+              "boxes": [
+                [
+                  0.37302,
+                  0.28125,
+                  0.19841,
+                  0.11161
+                ]
+              ]
+            },
+            {
+              "t": 6.933333,
+              "boxes": [
+                [
+                  0.3254,
+                  0.28125,
+                  0.19841,
+                  0.11161
+                ]
+              ]
+            },
+            {
+              "t": 7.466667,
+              "boxes": [
+                [
+                  0.38095,
+                  0.28571,
+                  0.19841,
+                  0.11161
+                ]
+              ]
+            },
+            {
+              "t": 8,
+              "boxes": [
+                [
+                  0.36508,
+                  0.29464,
+                  0.20635,
+                  0.11607
+                ]
+              ]
+            }
+          ],
+          "luma_quantiles_over_time": [
+            125.2749,
+            128.0165,
+            130.2069
+          ],
+          "rgb_mean_quantiles_over_time": [
+            [
+              135.027,
+              122.688,
+              112.81
+            ],
+            [
+              137.76,
+              125.58,
+              115.275
+            ],
+            [
+              139.994,
+              127.704,
+              117.458
+            ]
+          ],
+          "luma_grid_quantiles_over_time": [
+            [
+              121.184,
+              96.204,
+              102.926,
+              144.853,
+              140.399,
+              86.354,
+              123.799,
+              180.35,
+              81.004
+            ],
+            [
+              124.915,
+              98.955,
+              104.54,
+              148.74,
+              152.325,
+              97.215,
+              149.715,
+              187.51,
+              89.63
+            ],
+            [
+              129.163,
+              102.362,
+              106.251,
+              155.086,
+              161.091,
+              106.834,
+              161.786,
+              193.987,
+              109.002
+            ]
+          ],
+          "onset_candidates_source_t_s": [
+            5.046,
+            5.216,
+            5.296,
+            5.436,
+            5.536,
+            5.766,
+            5.986,
+            6.196,
+            6.426,
+            6.546,
+            6.746,
+            6.836,
+            6.926,
+            7.156,
+            7.236,
+            7.406,
+            7.496,
+            7.616,
+            7.696,
+            7.796,
+            7.876
+          ],
+          "audio_time_offset_stream_metadata_s": 0,
+          "audio_tempo_candidates_full_video": [
+            {
+              "bpm": 63.83,
+              "lag_s": 0.94,
+              "normalized_autocorrelation": 0.42541
+            },
+            {
+              "bpm": 127.66,
+              "lag_s": 0.47,
+              "normalized_autocorrelation": 0.32308
+            },
+            {
+              "bpm": 85.714,
+              "lag_s": 0.7,
+              "normalized_autocorrelation": 0.22761
+            },
+            {
+              "bpm": 171.429,
+              "lag_s": 0.35,
+              "normalized_autocorrelation": -0.10111
+            },
+            {
+              "bpm": 101.695,
+              "lag_s": 0.59,
+              "normalized_autocorrelation": -0.10207
+            }
+          ],
+          "timeline": [
+            {
+              "source_t": 4.933333,
+              "relative_t": -0.06667,
+              "motion_p50_p90": null,
+              "grid_motion": null,
+              "residual_grid_motion": null,
+              "face_boxes": null,
+              "luma": 125.163,
+              "cut_candidate": null
+            },
+            {
+              "source_t": 5.2,
+              "relative_t": 0.2,
+              "motion_p50_p90": [
+                0.06494,
+                0.17534
+              ],
+              "grid_motion": [
+                [
+                  0.00004999999873689376,
+                  0.000039999998989515007,
+                  0.16106000542640686
+                ],
+                [
+                  0.0003600000054575503,
+                  0,
+                  0.12206999957561493
+                ],
+                [
+                  0.00005999999848427251,
+                  -0.000029999999242136255,
+                  0.008349999785423279
+                ],
+                [
+                  0.14729000627994537,
+                  0.08993999660015106,
+                  0.27921000123023987
+                ],
+                [
+                  0.040630001574754715,
+                  0.12358999997377396,
+                  0.16845999658107758
+                ],
+                [
+                  -0.000009999999747378752,
+                  0.000029999999242136255,
+                  0.14433999359607697
+                ],
+                [
+                  -0.00014000000373926014,
+                  0.04650000110268593,
+                  0.17598000168800354
+                ],
+                [
+                  -0.014109999872744083,
+                  0.13009999692440033,
+                  0.19437000155448914
+                ],
+                [
+                  0.000009999999747378752,
+                  0.00019999999494757503,
+                  0.10025999695062637
+                ]
+              ],
+              "residual_grid_motion": null,
+              "face_boxes": null,
+              "luma": 126.148,
+              "cut_candidate": false
+            },
+            {
+              "source_t": 5.466667,
+              "relative_t": 0.46667,
+              "motion_p50_p90": [
+                0.08985,
+                0.29788
+              ],
+              "grid_motion": [
+                [
+                  0.00013000000035390258,
+                  0.000029999999242136255,
+                  0.14007000625133514
+                ],
+                [
+                  0.0012400000123307109,
+                  -0.00013000000035390258,
+                  0.2210800051689148
+                ],
+                [
+                  0.000009999999747378752,
+                  0,
+                  0.007470000069588423
+                ],
+                [
+                  0.12759000062942505,
+                  -0.06154000014066696,
+                  0.37619999051094055
+                ],
+                [
+                  0.20149999856948853,
+                  -0.06227000057697296,
+                  0.30935001373291016
+                ],
+                [
+                  0.12436000257730484,
+                  -0.000009999999747378752,
+                  0.3389500081539154
+                ],
+                [
+                  0.1930599957704544,
+                  -0.04602999985218048,
+                  0.3166100084781647
+                ],
+                [
+                  0.08893000334501266,
+                  -0.06977000087499619,
+                  0.24352000653743744
+                ],
+                [
+                  0.0004799999878741801,
+                  0,
+                  0.31571999192237854
+                ]
+              ],
+              "residual_grid_motion": null,
+              "face_boxes": null,
+              "luma": 129.991,
+              "cut_candidate": false
+            },
+            {
+              "source_t": 5.733333,
+              "relative_t": 0.73333,
+              "motion_p50_p90": [
+                0.07406,
+                0.1795
+              ],
+              "grid_motion": [
+                [
+                  -0.000009999999747378752,
+                  0.00011000000085914508,
+                  0.008349999785423279
+                ],
+                [
+                  0.00107999995816499,
+                  0.0012100000167265534,
+                  0.12442000210285187
+                ],
+                [
+                  0,
+                  0.000029999999242136255,
+                  0.011459999717772007
+                ],
+                [
+                  0.15261000394821167,
+                  0.018549999222159386,
+                  0.24172000586986542
+                ],
+                [
+                  0.10694999992847443,
+                  0.041030000895261765,
+                  0.14517000317573547
+                ],
+                [
+                  0.03798000141978264,
+                  -0.000039999998989515007,
+                  0.2582300007343292
+                ],
+                [
+                  0.12363000214099884,
+                  0.00011999999696854502,
+                  0.3894299864768982
+                ],
+                [
+                  0.11321000009775162,
+                  0.018959999084472656,
+                  0.1698099970817566
+                ],
+                [
+                  0.029340000823140144,
+                  0.00011000000085914508,
+                  0.181099995970726
+                ]
+              ],
+              "residual_grid_motion": null,
+              "face_boxes": null,
+              "luma": 127.82,
+              "cut_candidate": false
+            },
+            {
+              "source_t": 6,
+              "relative_t": 1,
+              "motion_p50_p90": [
+                0.03701,
+                0.15704
+              ],
+              "grid_motion": [
+                [
+                  -0.00011000000085914508,
+                  0.000039999998989515007,
+                  0.003470000112429261
+                ],
+                [
+                  -0.0004299999854993075,
+                  0.0003499999875202775,
+                  0.0719200000166893
+                ],
+                [
+                  -0.0006000000284984708,
+                  0.00016999999934341758,
+                  0.007019999902695417
+                ],
+                [
+                  -0.00014000000373926014,
+                  0.009290000423789024,
+                  0.22200000286102295
+                ],
+                [
+                  -0.021719999611377716,
+                  0.02102000080049038,
+                  0.14585000276565552
+                ],
+                [
+                  0.000019999999494757503,
+                  -0.01522000040858984,
+                  0.30768999457359314
+                ],
+                [
+                  -0.0003699999942909926,
+                  0.02558000013232231,
+                  0.13749000430107117
+                ],
+                [
+                  0.059859998524188995,
+                  0.019009999930858612,
+                  0.11630000174045563
+                ],
+                [
+                  0.0005499999970197678,
+                  0.0064199999906122684,
+                  0.2845599949359894
+                ]
+              ],
+              "residual_grid_motion": null,
+              "face_boxes": null,
+              "luma": 126.872,
+              "cut_candidate": false
+            },
+            {
+              "source_t": 6.266667,
+              "relative_t": 1.26667,
+              "motion_p50_p90": [
+                0.07142,
+                0.25754
+              ],
+              "grid_motion": [
+                [
+                  -0.000019999999494757503,
+                  -0.000029999999242136255,
+                  0.0043299999088048935
+                ],
+                [
+                  -0.0002099999983329326,
+                  -0.0003100000030826777,
+                  0.16704000532627106
+                ],
+                [
+                  -0.00011000000085914508,
+                  0.000009999999747378752,
+                  0.006380000151693821
+                ],
+                [
+                  -0.03725999966263771,
+                  0.00016999999934341758,
+                  0.2856900095939636
+                ],
+                [
+                  -0.1749500036239624,
+                  -0.06531000137329102,
+                  0.29392001032829285
+                ],
+                [
+                  -0.008779999800026417,
+                  -0.0010499999625608325,
+                  0.2847900092601776
+                ],
+                [
+                  -0.07152000069618225,
+                  -0.0024300001095980406,
+                  0.24131999909877777
+                ],
+                [
+                  -0.024000000208616257,
+                  -0.08083000034093857,
+                  0.10971000045537949
+                ],
+                [
+                  -0.07806000113487244,
+                  -0.033980000764131546,
+                  0.3069399893283844
+                ]
+              ],
+              "residual_grid_motion": null,
+              "face_boxes": null,
+              "luma": 123.247,
+              "cut_candidate": false
+            },
+            {
+              "source_t": 6.533333,
+              "relative_t": 1.53333,
+              "motion_p50_p90": [
+                0.05341,
+                0.21698
+              ],
+              "grid_motion": [
+                [
+                  0,
+                  0.000009999999747378752,
+                  0.12133000046014786
+                ],
+                [
+                  -0.00009000000136438757,
+                  0.00039999998989515007,
+                  0.19210000336170197
+                ],
+                [
+                  0.00014000000373926014,
+                  -0.000009999999747378752,
+                  0.006610000040382147
+                ],
+                [
+                  -0.06993000209331512,
+                  0.051330000162124634,
+                  0.220770001411438
+                ],
+                [
+                  -0.07652000337839127,
+                  0.053950000554323196,
+                  0.22665999829769135
+                ],
+                [
+                  -0.001120000029914081,
+                  0.00033000000985339284,
+                  0.14297999441623688
+                ],
+                [
+                  -0.11337999999523163,
+                  0.04177999868988991,
+                  0.3066299855709076
+                ],
+                [
+                  -0.06702999770641327,
+                  0.06255999952554703,
+                  0.14071999490261078
+                ],
+                [
+                  -0.0007399999885819852,
+                  0.00011999999696854502,
+                  0.23896999657154083
+                ]
+              ],
+              "residual_grid_motion": null,
+              "face_boxes": null,
+              "luma": 125.021,
+              "cut_candidate": false
+            },
+            {
+              "source_t": 6.8,
+              "relative_t": 1.8,
+              "motion_p50_p90": [
+                0.03674,
+                0.2136
+              ],
+              "grid_motion": [
+                [
+                  -0.000009999999747378752,
+                  -0.000039999998989515007,
+                  0.12035000324249268
+                ],
+                [
+                  -0.00019999999494757503,
+                  -0.0001900000061141327,
+                  0.12055999785661697
+                ],
+                [
+                  -0.000029999999242136255,
+                  0.000019999999494757503,
+                  0.009619999676942825
+                ],
+                [
+                  -0.089649997651577,
+                  -0.15518000721931458,
+                  0.31617000699043274
+                ],
+                [
+                  -0.13872000575065613,
+                  -0.12988999485969543,
+                  0.2527500092983246
+                ],
+                [
+                  0.000029999999242136255,
+                  -0.0001500000071246177,
+                  0.12779000401496887
+                ],
+                [
+                  -0.09220000356435776,
+                  -0.03691000118851662,
+                  0.19621999561786652
+                ],
+                [
+                  -0.12183000147342682,
+                  -0.08963000029325485,
+                  0.22076000273227692
+                ],
+                [
+                  -0.00004999999873689376,
+                  -0.00007999999797903001,
+                  0.051819998770952225
+                ]
+              ],
+              "residual_grid_motion": null,
+              "face_boxes": null,
+              "luma": 128.609,
+              "cut_candidate": false
+            },
+            {
+              "source_t": 7.066667,
+              "relative_t": 2.06667,
+              "motion_p50_p90": [
+                0.03148,
+                0.15966
+              ],
+              "grid_motion": [
+                [
+                  0.00018000000272877514,
+                  0,
+                  0.0941699966788292
+                ],
+                [
+                  0,
+                  0.0002300000051036477,
+                  0.058469999581575394
+                ],
+                [
+                  -0.00007999999797903001,
+                  0.000029999999242136255,
+                  0.010540000163018703
+                ],
+                [
+                  0.049240000545978546,
+                  0.061250001192092896,
+                  0.23407000303268433
+                ],
+                [
+                  -0.009750000201165676,
+                  0.05406999960541725,
+                  0.1506199985742569
+                ],
+                [
+                  0.00013000000035390258,
+                  0.00011999999696854502,
+                  0.1173200011253357
+                ],
+                [
+                  -0.037859998643398285,
+                  0.03457999974489212,
+                  0.17719000577926636
+                ],
+                [
+                  -0.06644999980926514,
+                  0.1131099984049797,
+                  0.19523000717163086
+                ],
+                [
+                  0.00011000000085914508,
+                  -0.000029999999242136255,
+                  0.11997000128030777
+                ]
+              ],
+              "residual_grid_motion": null,
+              "face_boxes": null,
+              "luma": 129.72,
+              "cut_candidate": false
+            },
+            {
+              "source_t": 7.333333,
+              "relative_t": 2.33333,
+              "motion_p50_p90": [
+                0.08046,
+                0.24787
+              ],
+              "grid_motion": [
+                [
+                  -0.000009999999747378752,
+                  0.00005999999848427251,
+                  0.18059000372886658
+                ],
+                [
+                  0.00023999999393709004,
+                  -0.0002099999983329326,
+                  0.196710005402565
+                ],
+                [
+                  0,
+                  -0.000009999999747378752,
+                  0.006430000066757202
+                ],
+                [
+                  0.10796999931335449,
+                  -0.08776000142097473,
+                  0.30399999022483826
+                ],
+                [
+                  0.12842999398708344,
+                  -0.04029000177979469,
+                  0.20656999945640564
+                ],
+                [
+                  0.00016999999934341758,
+                  0.00005999999848427251,
+                  0.16783000528812408
+                ],
+                [
+                  0.19675999879837036,
+                  -0.011839999817311764,
+                  0.32738998532295227
+                ],
+                [
+                  0.126910001039505,
+                  -0.050689999014139175,
+                  0.2575800120830536
+                ],
+                [
+                  0.0001500000071246177,
+                  0,
+                  0.3111500144004822
+                ]
+              ],
+              "residual_grid_motion": null,
+              "face_boxes": null,
+              "luma": 131.82,
+              "cut_candidate": false
+            },
+            {
+              "source_t": 7.466667,
+              "relative_t": 2.46667,
+              "motion_p50_p90": [
+                0.12711,
+                0.29483
+              ],
+              "grid_motion": [
+                [
+                  -0.00007000000186963007,
+                  0.00011000000085914508,
+                  0.15594999492168427
+                ],
+                [
+                  0.0004400000034365803,
+                  0.001069999998435378,
+                  0.21953000128269196
+                ],
+                [
+                  -0.000029999999242136255,
+                  0.000009999999747378752,
+                  0.007590000052005053
+                ],
+                [
+                  0.09474000334739685,
+                  0.09525000303983688,
+                  0.23205000162124634
+                ],
+                [
+                  0.15153999626636505,
+                  0.13290999829769135,
+                  0.3182600140571594
+                ],
+                [
+                  0.00041000000783242285,
+                  0.0003699999942909926,
+                  0.24221999943256378
+                ],
+                [
+                  0.2157599925994873,
+                  0.0733100026845932,
+                  0.4478299915790558
+                ],
+                [
+                  0.18275000154972076,
+                  0.10379999876022339,
+                  0.2863999903202057
+                ],
+                [
+                  0.0011099999537691474,
+                  0.00023999999393709004,
+                  0.32798001170158386
+                ]
+              ],
+              "residual_grid_motion": null,
+              "face_boxes": [
+                [
+                  0.38095,
+                  0.28571,
+                  0.19841,
+                  0.11161
+                ]
+              ],
+              "luma": 130.16,
+              "cut_candidate": false
+            },
+            {
+              "source_t": 7.6,
+              "relative_t": 2.6,
+              "motion_p50_p90": [
+                0.04205,
+                0.17641
+              ],
+              "grid_motion": [
+                [
+                  -0.0001500000071246177,
+                  0.00007999999797903001,
+                  0.011370000429451466
+                ],
+                [
+                  0.0005200000014156103,
+                  0.0007600000244565308,
+                  0.11500000208616257
+                ],
+                [
+                  -0.000029999999242136255,
+                  0,
+                  0.005630000028759241
+                ],
+                [
+                  0.047540001571178436,
+                  0.03880000114440918,
+                  0.17823000252246857
+                ],
+                [
+                  0.09516999870538712,
+                  0.043719999492168427,
+                  0.17454999685287476
+                ],
+                [
+                  0.0009699999936856329,
+                  0.00009999999747378752,
+                  0.13808000087738037
+                ],
+                [
+                  0.0904499962925911,
+                  0.0022899999748915434,
+                  0.3613300025463104
+                ],
+                [
+                  0.11772999912500381,
+                  0.046470001339912415,
+                  0.20338000357151031
+                ],
+                [
+                  0.028999999165534973,
+                  0.00022000000171829015,
+                  0.19633999466896057
+                ]
+              ],
+              "residual_grid_motion": null,
+              "face_boxes": null,
+              "luma": 129.275,
+              "cut_candidate": false
+            },
+            {
+              "source_t": 8,
+              "relative_t": 3,
+              "motion_p50_p90": [
+                0.10462,
+                0.31851
+              ],
+              "grid_motion": [
+                [
+                  -0.00007999999797903001,
+                  -0.000039999998989515007,
+                  0.005419999826699495
+                ],
+                [
+                  -0.001290000043809414,
+                  0.00005999999848427251,
+                  0.199070006608963
+                ],
+                [
+                  -0.000039999998989515007,
+                  0.000019999999494757503,
+                  0.020490000024437904
+                ],
+                [
+                  -0.09309999644756317,
+                  0.09708999842405319,
+                  0.39114001393318176
+                ],
+                [
+                  -0.026729999110102654,
+                  0.11333999782800674,
+                  0.3167800009250641
+                ],
+                [
+                  0.00009000000136438757,
+                  -0.000009999999747378752,
+                  0.43693000078201294
+                ],
+                [
+                  -0.1479099988937378,
+                  0.0702499970793724,
+                  0.43217000365257263
+                ],
+                [
+                  -0.08789999783039093,
+                  0.124549999833107,
+                  0.2215300053358078
+                ],
+                [
+                  -0.0003800000122282654,
+                  -0.000029999999242136255,
+                  0.3871999979019165
+                ]
+              ],
+              "residual_grid_motion": null,
+              "face_boxes": [
+                [
+                  0.36508,
+                  0.29464,
+                  0.20635,
+                  0.11607
+                ]
+              ],
+              "luma": 126.552,
+              "cut_candidate": false
+            }
+          ],
+          "raw_ref": "SOURCE_SERIES.zip::series/V321.json"
+        },
+        "manual_pilot_ref": "V321_QUANTITATIVE_PILOT.json",
+        "manual_pilot_status": "ESTIMATED_MANUAL_WRIST_2D_NOT_CONTINUOUS"
+      }
+    ]
+  },
+  "provenance": {
+    "common_source": {
+      "path": "MOTION_ENGINE/R005_COMMON_DNA/COMMON_DNA.json",
+      "blob_sha": "9b887cc8b9ff68d06c7134084c89eb94826cb91d"
+    },
+    "motion_source": {
+      "path": "MOTION_ENGINE/V1.6.0_B014/MOTION_DNA.json",
+      "blob_sha": "94091807ed6926b99d1cf94aa974ea314cc57860"
+    },
+    "quantitative_source": {
+      "path": "MOTION_ENGINE/R004_QUANTITATIVE_DNA/QDNA_V316_V345.json",
+      "blob_sha": "571346c56821b9485322d6a78b5ef28cda9cfa36"
+    },
+    "note": "Records are copied verbatim from source JSON entries. This bundle is a retrieval projection, not a replacement or edited source of truth."
+  }
+}
