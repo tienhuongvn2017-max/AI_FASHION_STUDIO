@@ -1,0 +1,31 @@
+{
+  "module": "NATURAL_REALISM_ENGINE",
+  "version": "R001",
+  "status": "ACTIVE_DESIGN_FAIL_CLOSED",
+  "scope": ["IMAGE", "VIDEO", "AUDIO", "AUDIOVISUAL"],
+  "authority": "quality-control overlay; does not replace source DNA or product/identity truth",
+  "severity": {"S0":"BLOCKER","S1":"MAJOR","S2":"MODERATE","S3":"MINOR","U":"UNKNOWN"},
+  "result_enum": ["PASS","FAIL","UNKNOWN","N/A"],
+  "release_enum": ["BLOCKED","CONDITIONAL","PASS_DESIGN","PASS_RENDER","NOT_TESTABLE"],
+  "release_policy": {
+    "block_on": ["any S0", "any S1", "required UNKNOWN", "provenance failure", "product or identity mismatch"],
+    "conditional_on": ["S2 with documented rationale and explicit acceptance only"],
+    "pass_render_requires": ["actual output media", "all applicable gates", "inspection evidence", "no S0/S1", "no required UNKNOWN"]
+  },
+  "tool_capabilities_verified": {
+    "ffmpeg": "7.1.5; decoded PTS and audio extraction tested in R004.1",
+    "opencv": "4.13.0; flow/KLT/affine/Haar proxy tasks tested; not semantic anatomy or identity verification",
+    "scipy_signal": "STFT/onset/autocorrelation candidate analysis tested; not beat/downbeat/lip-sync verification",
+    "mediapipe": "NOT_INSTALLED",
+    "validated_landmark_models": "BLOCKED_TOOL",
+    "render_validation": "NOT_RUN"
+  },
+  "gates": [
+    {"id":"IMAGE_REALISM_GATE","path":"QC/IMAGE_REALISM_GATE.json","mode":"manual_visual_plus_available_tools"},
+    {"id":"VIDEO_REALISM_GATE","path":"QC/VIDEO_REALISM_GATE.json","mode":"render_inspection_plus_available_tools"},
+    {"id":"AUDIO_REALISM_GATE","path":"QC/AUDIO_REALISM_GATE.json","mode":"signal_checks_plus_listening"},
+    {"id":"AUDIOVISUAL_CONSISTENCY_GATE","path":"QC/AUDIOVISUAL_CONSISTENCY_GATE.json","mode":"synchronized_media_inspection"}
+  ],
+  "prohibited_claims": ["zero defects", "perfect realism", "automatic detection complete", "automatic repair complete", "render validated without render"],
+  "evidence_policy": "append-only; distinguish observation, measurement, inference, hypothesis and unverified claims"
+}
