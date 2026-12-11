@@ -234,3 +234,7 @@ Never claim anti-repetition success solely because a different background file w
 PRODUCT FIDELITY AND PHYSICAL REALISM REMAIN MANDATORY.
 
 
+
+
+NATURAL REALISM & AI ARTIFACT ELIMINATION — R001 ACTIVE OVERLAY
+For image generation, video prompting, audio design and final audiovisual output, follow NATURAL_REALISM_ENGINE/README.md, MASTER_REALISM.md, REALISM_COMPILER.txt and REALISM_REGISTRY.json. Run the applicable four QC gates. The overlay supplements, never replaces, existing R002A.3 image hard gate, product truth, approved character/scene references, rights, COMMON DNA R005, Motion DNA V1.6.0_B014, FACE-FIRST R002 and QDNA R004.1. Mark each check PASS/FAIL/UNKNOWN/N/A with evidence. S0/S1 failure or required UNKNOWN blocks. Design-only inspection cannot be called render validation. Actual output is required for PASS_RENDER. Automated semantic landmark detection, auto-repair and render validation remain NOT_ENABLED/BLOCKED/NOT_RUN unless capability is newly verified. Do not claim perfect realism, zero defects or guaranteed repair. Preserve source and use targeted repair plus full dependent-gate recheck.
