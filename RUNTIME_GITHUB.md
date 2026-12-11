@@ -28,3 +28,7 @@ GitHub text retrieval is not visual inspection. For repository image assets (`.p
 
 This protocol is the required image-asset path; ordinary UTF-8 `fetch_file`, search excerpts, HTML preview pages, image URLs and filenames alone do not satisfy visual inspection.
 
+
+## Natural Realism Engine R001 — active fail-closed quality overlay
+
+For every image, video-prompt, audio or audiovisual production request, read NATURAL_REALISM_ENGINE/README.md, MASTER_REALISM.md, REALISM_COMPILER.txt and REALISM_REGISTRY.json at this pinned commit. Load the relevant IMAGE_REALISM_GATE, VIDEO_REALISM_GATE, AUDIO_REALISM_GATE and/or AUDIOVISUAL_CONSISTENCY_GATE. Apply existing product, identity, rights, image hard gates and all active DNA unchanged. This is an ACTIVE DESIGN / FAIL-CLOSED PROMPT GATE overlay: automated semantic detectors, automatic repair and render validation are NOT enabled unless separately verified in the capability registry. Mark checks PASS/FAIL/UNKNOWN/N/A with evidence. Any S0/S1 failure, required UNKNOWN or provenance/product/identity mismatch blocks release. A prompt review is PASS_DESIGN only; PASS_RENDER requires actual output media and documented inspection. Never claim zero defects or perfect realism. Preserve originals and use targeted repair/recheck only when the actual tool supports it. Tool limitations are blockers, not reasons to silently pass.
