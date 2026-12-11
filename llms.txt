@@ -1,0 +1,38 @@
+# AI_FASHION_STUDIO
+
+Canonical source of truth: https://github.com/tienhuongvn2017-max/AI_FASHION_STUDIO
+Default branch: main
+This public repository can be read through ordinary HTTPS; a GitHub Connector is not required when the AI platform supports web/URL retrieval.
+
+Start with the universal instructions:
+- https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/AI_ENTRYPOINT.md
+
+Mandatory boot files (read in this order after resolving and pinning the current main commit):
+- https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/RUNTIME_GITHUB.md
+- https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/AI_READ_FIRST.txt
+- https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/MASTER_FASHION.md
+- https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/MOTION_ENGINE/LATEST_VERSION.json
+
+Knowledge indexes and compilers (verify active paths against LATEST_VERSION.json):
+- https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/MOTION_ENGINE/V1.6.0_B014/MASTER_MOTION_FASHION.txt
+- https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/MOTION_ENGINE/V1.6.0_B014/REGISTRY.json
+- https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/MOTION_ENGINE/R005_COMMON_DNA/COMMON_COMPILER.txt
+- https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/MOTION_ENGINE/R005_COMMON_DNA/COMMON_DNA_REGISTRY.json
+- https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/MOTION_ENGINE/R004_QUANTITATIVE_DNA/QUANTITATIVE_COMPILER.txt
+- https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/MOTION_ENGINE/R004_QUANTITATIVE_DNA/QDNA_INDEX.txt
+- https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/MOTION_ENGINE/R002_FACE_FIRST_INSTANT_HOOK/PERFORMANCE_COMPILER.txt
+- https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/CHARACTERS/MASTER_CHARACTER.txt
+- https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/main/CHARACTERS/CHARACTER_REGISTRY.json
+
+Image access:
+- Do not assume that readable raw text means image URLs are visually accessible.
+- Use on-demand binary retrieval, Base64 decoding and actual vision-input delivery when direct image display fails.
+- Never store duplicate Base64 text versions of the entire image library.
+- Full procedure and failure states: AI_ENTRYPOINT.md and RUNTIME_GITHUB.md.
+
+Rules:
+- Resolve current main commit and pin every read to that SHA.
+- Follow current LATEST_VERSION.json; do not assume listed versions remain active.
+- COMMON DNA is considered before motion selection.
+- Never invent IDs, evidence, timestamps, measured values or validation.
+- If GitHub retrieval fails, report KNOWLEDGE_BASE_UNAVAILABLE; if partial, report LIMITED_RETRIEVAL.
