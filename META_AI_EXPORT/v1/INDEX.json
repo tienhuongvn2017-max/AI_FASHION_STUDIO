@@ -16,42 +16,54 @@
       "record_type": "common",
       "path": "META_AI_EXPORT/v1/records/common/CDNA-R005-015.json",
       "source_path": "MOTION_ENGINE/R005_COMMON_DNA/COMMON_DNA.json",
-      "source_blob_sha": "9b887cc8b9ff68d06c7134084c89eb94826cb91d"
+      "source_blob_sha": "9b887cc8b9ff68d06c7134084c89eb94826cb91d",
+      "github_blob_url": "https://github.com/tienhuongvn2017-max/AI_FASHION_STUDIO/blob/feature/meta-github-html-access-fallback/META_AI_EXPORT/v1/records/common/CDNA-R005-015.json?plain=1",
+      "raw_url": "https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/feature/meta-github-html-access-fallback/META_AI_EXPORT/v1/records/common/CDNA-R005-015.json"
     },
     {
       "record_id": "DNA-V321-DENSE01",
       "record_type": "motion",
       "path": "META_AI_EXPORT/v1/records/motion/DNA-V321-DENSE01.json",
       "source_path": "MOTION_ENGINE/V1.6.0_B014/MOTION_DNA.json",
-      "source_blob_sha": "94091807ed6926b99d1cf94aa974ea314cc57860"
+      "source_blob_sha": "94091807ed6926b99d1cf94aa974ea314cc57860",
+      "github_blob_url": "https://github.com/tienhuongvn2017-max/AI_FASHION_STUDIO/blob/feature/meta-github-html-access-fallback/META_AI_EXPORT/v1/records/motion/DNA-V321-DENSE01.json?plain=1",
+      "raw_url": "https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/feature/meta-github-html-access-fallback/META_AI_EXPORT/v1/records/motion/DNA-V321-DENSE01.json"
     },
     {
       "record_id": "Q-DNA-V321-DENSE01",
       "record_type": "quantitative",
       "path": "META_AI_EXPORT/v1/records/quantitative/Q-DNA-V321-DENSE01.json",
       "source_path": "MOTION_ENGINE/R004_QUANTITATIVE_DNA/QDNA_V316_V345.json",
-      "source_blob_sha": "571346c56821b9485322d6a78b5ef28cda9cfa36"
+      "source_blob_sha": "571346c56821b9485322d6a78b5ef28cda9cfa36",
+      "github_blob_url": "https://github.com/tienhuongvn2017-max/AI_FASHION_STUDIO/blob/feature/meta-github-html-access-fallback/META_AI_EXPORT/v1/records/quantitative/Q-DNA-V321-DENSE01.json?plain=1",
+      "raw_url": "https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/feature/meta-github-html-access-fallback/META_AI_EXPORT/v1/records/quantitative/Q-DNA-V321-DENSE01.json"
     },
     {
       "record_id": "EXP-V321-DENSE01",
       "record_type": "expression",
       "path": "META_AI_EXPORT/v1/records/expression/EXP-V321-DENSE01.json",
       "source_path": "MOTION_ENGINE/V1.6.0_B014/EXPRESSION_DNA.json",
-      "source_blob_sha": "924810a14db8a72bb961c48ccf7084ec762e9768"
+      "source_blob_sha": "924810a14db8a72bb961c48ccf7084ec762e9768",
+      "github_blob_url": "https://github.com/tienhuongvn2017-max/AI_FASHION_STUDIO/blob/feature/meta-github-html-access-fallback/META_AI_EXPORT/v1/records/expression/EXP-V321-DENSE01.json?plain=1",
+      "raw_url": "https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/feature/meta-github-html-access-fallback/META_AI_EXPORT/v1/records/expression/EXP-V321-DENSE01.json"
     },
     {
       "record_id": "CAM-V321-DENSE01",
       "record_type": "camera",
       "path": "META_AI_EXPORT/v1/records/camera/CAM-V321-DENSE01.json",
       "source_path": "MOTION_ENGINE/V1.6.0_B014/CAMERA_DNA.json",
-      "source_blob_sha": "7501f4388ebd2440a8c1eae9444c8828104f879b"
+      "source_blob_sha": "7501f4388ebd2440a8c1eae9444c8828104f879b",
+      "github_blob_url": "https://github.com/tienhuongvn2017-max/AI_FASHION_STUDIO/blob/feature/meta-github-html-access-fallback/META_AI_EXPORT/v1/records/camera/CAM-V321-DENSE01.json?plain=1",
+      "raw_url": "https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/feature/meta-github-html-access-fallback/META_AI_EXPORT/v1/records/camera/CAM-V321-DENSE01.json"
     },
     {
       "record_id": "AUD-V321",
       "record_type": "audio",
       "path": "META_AI_EXPORT/v1/records/audio/AUD-V321.json",
       "source_path": "MOTION_ENGINE/V1.6.0_B014/AUDIO_DNA.json",
-      "source_blob_sha": "08adf558981bf414a3768ea94470c5e8ec01bbe3"
+      "source_blob_sha": "08adf558981bf414a3768ea94470c5e8ec01bbe3",
+      "github_blob_url": "https://github.com/tienhuongvn2017-max/AI_FASHION_STUDIO/blob/feature/meta-github-html-access-fallback/META_AI_EXPORT/v1/records/audio/AUD-V321.json?plain=1",
+      "raw_url": "https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/feature/meta-github-html-access-fallback/META_AI_EXPORT/v1/records/audio/AUD-V321.json"
     }
   ],
   "boot_files": [
@@ -110,6 +122,14 @@
   "limitations": [
     "Six-record V321 transport pilot only; not a full-library mirror.",
     "Exported records are exact source objects wrapped with provenance; canonical source files remain authoritative.",
-    "Meta-side text retrieval and image-pixel delivery have not yet been validated."
-  ]
+    "Meta-side text retrieval and image-pixel delivery have not yet been validated.",
+    "Use single_url_bundle.github_blob_url as one user-supplied URL; individual record URL opens were blocked when derived by the client from path."
+  ],
+  "single_url_bundle": {
+    "path": "META_AI_EXPORT/v1/RECORD_BUNDLE.json",
+    "record_count": 6,
+    "github_blob_url": "https://github.com/tienhuongvn2017-max/AI_FASHION_STUDIO/blob/feature/meta-github-html-access-fallback/META_AI_EXPORT/v1/RECORD_BUNDLE.json?plain=1",
+    "raw_url": "https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/feature/meta-github-html-access-fallback/META_AI_EXPORT/v1/RECORD_BUNDLE.json",
+    "transport_reason": "Use this single user-supplied URL when clients cannot open URLs derived from source_records[].path."
+  }
 }
