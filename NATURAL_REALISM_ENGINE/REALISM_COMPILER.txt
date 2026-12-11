@@ -1,0 +1,29 @@
+NATURAL REALISM ENGINE R001 — COMPILER CONTRACT
+
+BOOT
+- Pin one current main commit. Read runtime, read-first, master and latest pointer. Load this module and relevant gate.
+- Preserve current product/character/background/rights hard gates.
+- Retrieve COMMON DNA before selecting movement; retrieve exact parent Motion DNA and QDNA records as existing policy requires. This module does not supply replacement motion evidence.
+
+ROUTER
+IMAGE REQUEST: inspect actual input and reference assets; compile image-specific constraints; run IMAGE_REALISM_GATE. If source image has S0/S1 defect, block generation/handoff or provide a targeted repair path. After generation, inspect actual pixels and rerun gate.
+VIDEO REQUEST: inspect actual start image; apply image gate first. Compile motion only from compatible evidence and actual pose. Add temporal realism constraints and audio plan only if relevant. Prompt QC is not render QC.
+AUDIO REQUEST: identify intended sound sources and rights; compile only source-appropriate audio requirements. Never assume speech, music, breath, foley or beat-map availability.
+FINAL AUDIOVISUAL: inspect actual rendered video and audio; run video, audio and AV gates independently; inspect joins and export.
+
+PROMPT COMPILATION RULES
+- Use affirmative, observable, scene-specific instructions. Avoid giant generic negative lists and contradictory adjectives.
+- Prioritize: identity/product locks; feasible action; material/lighting/optics; camera; sound source/space; continuity.
+- Describe natural skin as varied, living, reference-consistent texture with realistic light response; do not demand pore exaggeration, beauty retouch, waxy smoothness or random blemishes.
+- Describe fabric according to verified material and visible construction; no invented fibre or stretch properties.
+- For video, specify plausible movement, contact, inertia, occlusion and stable identity/product/background. Do not overconstrain every joint with unsupported numeric angles.
+- For audio, specify intended voice/accent only when authorized and grounded; natural prosody, pauses and breath only as contextually appropriate. Music/foley/ambience must match scene and edit. Do not claim exact BPM, downbeat or lip-sync unless measured/verified.
+- Avoid terms such as “perfect”, “flawless”, “zero artifacts”, “100% realistic” as acceptance claims.
+- Do not use noise, grain, blur, oversharpening or artificial skin defects to hide synthetic appearance.
+
+QC OUTPUT
+For each applicable gate return:
+domain, status, checks[{id,result,observed_evidence,confidence,location}], blockers[], conditional_issues[], tool_limitations[], repair_plan[], recheck_required.
+Allowed result: PASS, FAIL, UNKNOWN, N/A.
+Allowed status: BLOCKED, CONDITIONAL, PASS_DESIGN, PASS_RENDER, NOT_TESTABLE.
+PASS_RENDER requires actual output media and documented inspection; no text-only shortcut.

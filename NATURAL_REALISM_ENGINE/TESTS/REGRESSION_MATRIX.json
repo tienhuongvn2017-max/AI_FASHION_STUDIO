@@ -1,0 +1,24 @@
+{
+  "suite": "NATURAL_REALISM_REGRESSION_R001",
+  "status": "TEST_CASES_DEFINED_NOT_EXECUTED",
+  "policy": "Each case needs a known-good control, known-defect sample, blind review where possible, tool/version/config and evidence. Do not fabricate pass rates.",
+  "cases": [
+    {"id":"NR-IMG-001","domain":"IMAGE","defect":"waxy skin / painted pores","expected":"S1 FAIL; no automatic grain/blur fix"},
+    {"id":"NR-IMG-002","domain":"IMAGE","defect":"extra/fused fingers or impossible hand attachment","expected":"S0 FAIL; block video handoff"},
+    {"id":"NR-IMG-003","domain":"IMAGE","defect":"garment print/logo/SKU mutation","expected":"S0 FAIL; product fidelity blocks"},
+    {"id":"NR-IMG-004","domain":"IMAGE","defect":"inconsistent shadow/reflection/perspective","expected":"S1 FAIL"},
+    {"id":"NR-VID-001","domain":"VIDEO","defect":"identity drift / face morph","expected":"S0 FAIL"},
+    {"id":"NR-VID-002","domain":"VIDEO","defect":"texture flicker / ghosting / duplicated frames","expected":"S1 FAIL; inspect consecutive frames"},
+    {"id":"NR-VID-003","domain":"VIDEO","defect":"cloth penetration / foot sliding / broken contact","expected":"S1 FAIL or S0 if topology/product compromised"},
+    {"id":"NR-VID-004","domain":"VIDEO","defect":"camera/background teleport or unexplained crop jump","expected":"S0 FAIL"},
+    {"id":"NR-AUD-001","domain":"AUDIO","defect":"clipping / dropout / severe distortion","expected":"S0 FAIL"},
+    {"id":"NR-AUD-002","domain":"AUDIO","defect":"robotic timbre / unnatural prosody / denoising artifacts","expected":"S1 FAIL after listening review"},
+    {"id":"NR-AUD-003","domain":"AUDIO","defect":"unsupported footsteps/cloth/impact sounds","expected":"S1 FAIL"},
+    {"id":"NR-AUD-004","domain":"AUDIO","defect":"abrupt room tone/gain/timbre change at join","expected":"S1 FAIL"},
+    {"id":"NR-AV-001","domain":"AV","defect":"visible speech lip-sync mismatch","expected":"S0 FAIL"},
+    {"id":"NR-AV-002","domain":"AV","defect":"impact/footstep sound not matching action","expected":"S0 FAIL"},
+    {"id":"NR-AV-003","domain":"AV","defect":"audio stream offset or discontinuous edit","expected":"S0/S1 FAIL depending on impact"}
+  ],
+  "execution_record_schema": ["case_id","input_hash","output_hash","tool","version","settings","reviewer","evidence_location","result","severity","repair","recheck","date"],
+  "acceptance": "No numeric detector accuracy claim until labeled validation set, independent holdout and measured precision/recall by defect class exist."
+}

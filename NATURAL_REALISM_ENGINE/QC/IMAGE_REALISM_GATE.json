@@ -1,0 +1,20 @@
+{
+  "gate": "IMAGE_REALISM_GATE",
+  "version": "R001",
+  "input_required": ["actual image bytes", "product reference when product fidelity is claimed", "approved character reference when identity fidelity is claimed", "background reference when preservation is required"],
+  "checks": [
+    {"id":"IMG-001","area":"provenance_identity","severity":"S0","test":"Compare actual output with approved character/reference; inspect face geometry and identity drift.","unknown_if":"Reference unavailable or identity cannot be established."},
+    {"id":"IMG-002","area":"product_truth","severity":"S0","test":"Compare visible SKU, colour, print, logo, seams, buttons, collar, cuffs, hem, fit and accessories against source."},
+    {"id":"IMG-003","area":"anatomy","severity":"S0","test":"Visible anatomy, digit count, attachment, joint continuity, eye placement and occlusion."},
+    {"id":"IMG-004","area":"face_skin","severity":"S1","test":"Skin texture and tonal variation remain reference-consistent; inspect wax/plastic smoothing, painted pores, repeated texture, unstable eyes/teeth/lips."},
+    {"id":"IMG-005","area":"hair","severity":"S1","test":"Hairline, strand separation, occlusion, flyaways and light response; reject fused clumps and cutout halos."},
+    {"id":"IMG-006","area":"material_fabric","severity":"S0","test":"Material appearance, folds, seams, buttons, drape, body contact and gravity are plausible and consistent with known product facts."},
+    {"id":"IMG-007","area":"lighting_optics","severity":"S1","test":"Shadow direction/softness, reflection, specular response, depth-of-field, lens perspective and exposure coherence."},
+    {"id":"IMG-008","area":"scene_geometry","severity":"S1","test":"Scale, perspective, horizon, edges, contact shadows, reflections and background object geometry."},
+    {"id":"IMG-009","area":"compositing_texture","severity":"S1","test":"Edge halos, repeated patterns, texture discontinuities, over-sharpening, over-denoising, banding and synthetic symmetry."},
+    {"id":"IMG-010","area":"text_logo","severity":"S0","test":"Visible text/logo remains exact and legible when fidelity is required; do not hallucinate unseen text."},
+    {"id":"IMG-011","area":"commercial_readability","severity":"S1","test":"Product remains clearly visible; pose/crop/accessories do not hide critical features."},
+    {"id":"IMG-012","area":"reference_scene_lock","severity":"S0","test":"Preserve required character, product and source background; no unapproved substitutions."}
+  ],
+  "decision": "Any S0/S1 FAIL blocks. Required UNKNOWN blocks PASS; repair/regenerate then inspect actual pixels again. Design-only review is PASS_DESIGN at most."
+}

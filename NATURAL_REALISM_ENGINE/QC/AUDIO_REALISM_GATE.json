@@ -1,0 +1,20 @@
+{
+  "gate": "AUDIO_REALISM_GATE",
+  "version": "R001",
+  "input_required": ["actual audio stream/file", "intended source design and rights context"],
+  "checks": [
+    {"id":"AUD-001","area":"source_provenance_rights","severity":"S0","test":"Sound source, voice use, music and rights are authorized and correctly identified."},
+    {"id":"AUD-002","area":"voice_identity","severity":"S0","test":"No unauthorized imitation; voice identity/timbre remains consistent where continuity is required."},
+    {"id":"AUD-003","area":"speech_intelligibility","severity":"S1","test":"Speech is intelligible; pronunciation, phonemes, pacing, pauses and prosody fit the language and intent."},
+    {"id":"AUD-004","area":"breath_naturalness","severity":"S2","test":"Breath timing/level is contextually plausible; no looped, exaggerated or inserted breath without cause."},
+    {"id":"AUD-005","area":"music_rhythm","severity":"S1","test":"Music is clean and intentional; tempo/onset candidates are not mislabeled as verified beat/downbeat."},
+    {"id":"AUD-006","area":"ambience_spatial","severity":"S1","test":"Room tone, distance, stereo perspective, reverberation and acoustic space are coherent."},
+    {"id":"AUD-007","area":"foley_causality","severity":"S1","test":"Footsteps, cloth, object and impact sounds correspond to visible/known actions; no unsupported sound events."},
+    {"id":"AUD-008","area":"signal_integrity","severity":"S0","test":"No clipping, severe distortion, dropouts, corrupt decode, channel failure or destructive codec artifacts."},
+    {"id":"AUD-009","area":"noise_dynamics","severity":"S1","test":"Noise floor, denoising, gating, pumping, harshness and dynamics remain natural; no metallic/underwater artifacts."},
+    {"id":"AUD-010","area":"edits_continuity","severity":"S1","test":"No abrupt gain/timbre/room-tone changes, clicks, discontinuities or phase problems at joins."},
+    {"id":"AUD-011","area":"loudness_delivery","severity":"S1","test":"Measure integrated loudness, true peak and channel layout against the actual delivery specification; do not invent universal target values."},
+    {"id":"AUD-012","area":"subjective_listening","severity":"S1","test":"Listen on headphones and speakers at normal level; automated metrics do not replace listening."}
+  ],
+  "decision": "AUDIO DNA and Q-AUD signal candidates are not voice-quality or beat-map validation. Require actual listening and documented signal analysis for PASS_RENDER."
+}

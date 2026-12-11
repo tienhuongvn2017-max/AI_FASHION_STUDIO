@@ -1,0 +1,14 @@
+{
+  "gate": "AUDIOVISUAL_CONSISTENCY_GATE",
+  "version": "R001",
+  "input_required": ["actual synchronized video and audio", "visible speech/action if sync is claimed"],
+  "checks": [
+    {"id":"AV-001","area":"lip_sync","severity":"S0","test":"For visible speech, inspect phoneme/mouth alignment across the utterance; sample multiple phonetic events, not one still frame."},
+    {"id":"AV-002","area":"event_sync","severity":"S0","test":"Impacts, footsteps, claps, object handling and other sound events match visible action and timing."},
+    {"id":"AV-003","area":"source_localization","severity":"S1","test":"Audible source direction, distance and room character match visible scene/camera perspective."},
+    {"id":"AV-004","area":"continuity","severity":"S1","test":"Audio/video start offsets, edits, joins and transitions remain continuous; no unexplained silence or audio reset."},
+    {"id":"AV-005","area":"narrative_coherence","severity":"S1","test":"Voice, music, ambience and foley do not contradict the visible scene or intended fashion presentation."},
+    {"id":"AV-006","area":"technical_sync","severity":"S0","test":"Measure stream timestamps/offset and inspect actual playback; metadata offset alone is not proof of lip-sync."}
+  ],
+  "decision": "If speech/action sync is required but cannot be inspected, UNKNOWN blocks PASS_RENDER. Audio-only or silent visuals may mark inapplicable checks N/A with reason."
+}
