@@ -107,3 +107,33 @@ For a production or audit task, briefly report:
 - QC status, missing data and tool limitations.
 
 Do not claim a module is active unless the current pointer or runtime explicitly marks it active.
+
+
+## 7. Fallback for browsers that block raw-file outlinks
+
+Some AI browsing environments can open the repository page but block navigation to `raw.githubusercontent.com` or GitHub API endpoints. In that case, do not repeatedly retry the same blocked raw links.
+
+Use the GitHub-rendered file page on the canonical host as the next transport:
+
+- `https://github.com/tienhuongvn2017-max/AI_FASHION_STUDIO/blob/<COMMIT_SHA>/RUNTIME_GITHUB.md?plain=1`
+- `https://github.com/tienhuongvn2017-max/AI_FASHION_STUDIO/blob/<COMMIT_SHA>/AI_READ_FIRST.txt?plain=1`
+- `https://github.com/tienhuongvn2017-max/AI_FASHION_STUDIO/blob/<COMMIT_SHA>/MASTER_FASHION.md?plain=1`
+- `https://github.com/tienhuongvn2017-max/AI_FASHION_STUDIO/blob/<COMMIT_SHA>/MOTION_ENGINE/LATEST_VERSION.json?plain=1`
+
+Replace `<COMMIT_SHA>` with the current main head and keep that SHA for every read. Open each URL directly as a top-level user-requested URL when the platform blocks following links from another page. Read the rendered file content; a link preview or filename alone is not sufficient. If GitHub HTML pages are also blocked, report the platform restriction rather than claiming retrieval.
+
+### Image page fallback
+
+For a repository image, first open its GitHub blob page at the same pinned commit:
+
+`https://github.com/tienhuongvn2017-max/AI_FASHION_STUDIO/blob/<COMMIT_SHA>/<IMAGE_PATH>`
+
+If the platform exposes the actual image from that page to its vision tool, inspect it and record the repository path and blob SHA. If it only exposes HTML/text, try the same URL with `?raw=1` or the pinned raw binary URL. A successful page open is not itself visual inspection. Only report image PASS after image pixels reach the vision input. If the platform has no supported binary download/decode/vision route, report `VISION_CAPABILITY_UNAVAILABLE`; do not claim Base64 text was seen as an image.
+
+### Direct smoke-test assets (verified at commit 58329ba6e614ec62ba99bea3cb2fbbf580a162b7)
+
+- Character image: `CHARACTERS/MODEL_023/CONCEPT_FACE.png` — blob SHA `59ae4e7d30b7368e764cfac29e5afae33df817ee`.
+- Character image: `CHARACTERS/MODEL_002/ORIGINAL.jpg` — blob SHA `d89cf0e20849cfcffe148a6ecf35e1861aa8e45c`.
+- Background image: `BACKGROUNDS/BG_001.png` — blob SHA `1b4fa306d2e2af83cf4d4ab0edf9080114ccb277`.
+
+These are smoke-test assets only, not a claim that the full image library has been inspected. Re-resolve paths and blob SHAs if the pinned commit changes.
