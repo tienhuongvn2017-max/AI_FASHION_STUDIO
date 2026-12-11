@@ -1,0 +1,56 @@
+{
+  "schema": "ai-fashion-studio.meta-record-export.v1",
+  "record_id": "CAM-V321-DENSE01",
+  "record_type": "camera",
+  "generated_from_commit": "58329ba6e614ec62ba99bea3cb2fbbf580a162b7",
+  "source_path": "MOTION_ENGINE/V1.6.0_B014/CAMERA_DNA.json",
+  "source_blob_sha": "7501f4388ebd2440a8c1eae9444c8828104f879b",
+  "record_is_exact_source_object": true,
+  "export_is_cache_not_canonical": true,
+  "record": {
+    "CAMERA_ID": "CAM-V321-DENSE01",
+    "DNA_ID": "DNA-V321-DENSE01",
+    "source_video_id": "V321",
+    "timestamp": {
+      "sample_points_s": [
+        5,
+        5.266667,
+        5.5,
+        5.766667,
+        6,
+        6.266667,
+        6.5,
+        6.766667,
+        7,
+        7.266667,
+        7.5,
+        7.766667,
+        8
+      ],
+      "observed_span_s": [
+        5,
+        8
+      ],
+      "boundary_status": "CAP_PROP_POS_MSEC_SAMPLE_POINTS"
+    },
+    "framing": {
+      "value": "Mẫu đại diện, khung thân/trang phục; xem evidence",
+      "status": "OBSERVED"
+    },
+    "camera_observation": {
+      "observation": "Mẫu đại diện, khung thân/trang phục; xem evidence",
+      "status": "OBSERVED_FRAMING_NOT_CAMERA_TRAJECTORY"
+    },
+    "source_dimensions_px": [
+      576,
+      1024
+    ],
+    "status": "OBSERVED",
+    "camera_trajectory_status": "UNKNOWN",
+    "adaptation": "Keep product visible; no unmeasured trajectory.",
+    "render_status": "NOT_RUN",
+    "evidence_refs": [
+      "SOURCE_SNAPSHOT_B014.zip::batch014_evidence/V321_focus.jpg"
+    ]
+  }
+}

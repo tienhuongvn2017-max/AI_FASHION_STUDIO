@@ -1,41 +1,40 @@
-# Meta AI — GitHub Direct Access Smoke Test
+# Meta AI — direct GitHub retrieval route
 
-This page is a transport diagnostic for Meta AI and similar browser-limited AI clients. The source of truth remains this repository; this page does not duplicate DNA or image data.
+**Purpose:** test direct file-level access from Meta AI without a GitHub Connector. Canonical knowledge remains on `main`; this is an isolated adapter branch.
 
-Repository: https://github.com/tienhuongvn2017-max/AI_FASHION_STUDIO
-Branch: main
-Known test commit: 58329ba6e614ec62ba99bea3cb2fbbf580a162b7
+- Repository: https://github.com/tienhuongvn2017-max/AI_FASHION_STUDIO
+- Canonical branch: `main`
+- Adapter branch: `feature/meta-github-html-access-fallback`
+- Pinned source commit for this pilot: `58329ba6e614ec62ba99bea3cb2fbbf580a162b7`
+- [Machine-readable index](https://github.com/tienhuongvn2017-max/AI_FASHION_STUDIO/blob/feature/meta-github-html-access-fallback/META_AI_EXPORT/v1/INDEX.json?plain=1)
+- Raw index: https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/feature/meta-github-html-access-fallback/META_AI_EXPORT/v1/INDEX.json
 
-## 1. Open these GitHub-rendered pages directly
+## Open this page directly
 
-Use the current main commit in place of the known test commit if main has advanced. Do not rely on following raw-file links from another page; open each URL directly in the browser.
+https://github.com/tienhuongvn2017-max/AI_FASHION_STUDIO/blob/feature/meta-github-html-access-fallback/META_AI_ACCESS.md?plain=1
 
-- [Runtime](https://github.com/tienhuongvn2017-max/AI_FASHION_STUDIO/blob/58329ba6e614ec62ba99bea3cb2fbbf580a162b7/RUNTIME_GITHUB.md?plain=1)
-- [Read first](https://github.com/tienhuongvn2017-max/AI_FASHION_STUDIO/blob/58329ba6e614ec62ba99bea3cb2fbbf580a162b7/AI_READ_FIRST.txt?plain=1)
-- [Master fashion](https://github.com/tienhuongvn2017-max/AI_FASHION_STUDIO/blob/58329ba6e614ec62ba99bea3cb2fbbf580a162b7/MASTER_FASHION.md?plain=1)
-- [Latest version pointer](https://github.com/tienhuongvn2017-max/AI_FASHION_STUDIO/blob/58329ba6e614ec62ba99bea3cb2fbbf580a162b7/MOTION_ENGINE/LATEST_VERSION.json?plain=1)
-- [COMMON compiler](https://github.com/tienhuongvn2017-max/AI_FASHION_STUDIO/blob/58329ba6e614ec62ba99bea3cb2fbbf580a162b7/MOTION_ENGINE/R005_COMMON_DNA/COMMON_COMPILER.txt?plain=1)
-- [COMMON registry](https://github.com/tienhuongvn2017-max/AI_FASHION_STUDIO/blob/58329ba6e614ec62ba99bea3cb2fbbf580a162b7/MOTION_ENGINE/R005_COMMON_DNA/COMMON_DNA_REGISTRY.json?plain=1)
-- [Quantitative compiler](https://github.com/tienhuongvn2017-max/AI_FASHION_STUDIO/blob/58329ba6e614ec62ba99bea3cb2fbbf580a162b7/MOTION_ENGINE/R004_QUANTITATIVE_DNA/QUANTITATIVE_COMPILER.txt?plain=1)
-- [Motion registry](https://github.com/tienhuongvn2017-max/AI_FASHION_STUDIO/blob/58329ba6e614ec62ba99bea3cb2fbbf580a162b7/MOTION_ENGINE/V1.6.0_B014/REGISTRY.json?plain=1)
-- [Character registry](https://github.com/tienhuongvn2017-max/AI_FASHION_STUDIO/blob/58329ba6e614ec62ba99bea3cb2fbbf580a162b7/CHARACTERS/CHARACTER_REGISTRY.json?plain=1)
+If Meta blocks raw/API navigation, open GitHub-rendered file pages directly using `/blob/<REF>/<PATH>?plain=1`. If GitHub HTML works but raw links fail, use the HTML page for text. Do not count a repository home page, filename, link preview or title as a body read.
 
-## 2. Image smoke test
+## Exact record-level pilot
 
-Open each image URL directly. If the browser displays the image, use the platform's image/vision capability to inspect the pixels. If it only displays HTML or a filename, the image test has not passed.
+The index lists six small, record-specific JSON exports: COMMON DNA, Motion DNA, QDNA, Expression DNA, Camera DNA and Audio DNA for V321. Each file includes the exact source record plus its source path, source blob SHA and pinned commit. The source object is not rewritten. These exports are retrieval caches, **not canonical replacements**, and this six-record pilot is not the full library.
 
-- [Character MODEL_023 — concept face](https://github.com/tienhuongvn2017-max/AI_FASHION_STUDIO/blob/58329ba6e614ec62ba99bea3cb2fbbf580a162b7/CHARACTERS/MODEL_023/CONCEPT_FACE.png)
-  - Blob SHA: `59ae4e7d30b7368e764cfac29e5afae33df817ee`
-  - Raw binary fallback: https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/58329ba6e614ec62ba99bea3cb2fbbf580a162b7/CHARACTERS/MODEL_023/CONCEPT_FACE.png
-- [Character MODEL_002 — original](https://github.com/tienhuongvn2017-max/AI_FASHION_STUDIO/blob/58329ba6e614ec62ba99bea3cb2fbbf580a162b7/CHARACTERS/MODEL_002/ORIGINAL.jpg)
-  - Blob SHA: `d89cf0e20849cfcffe148a6ecf35e1861aa8e45c`
-  - Raw binary fallback: https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/58329ba6e614ec62ba99bea3cb2fbbf580a162b7/CHARACTERS/MODEL_002/ORIGINAL.jpg
-- [Background BG_001](https://github.com/tienhuongvn2017-max/AI_FASHION_STUDIO/blob/58329ba6e614ec62ba99bea3cb2fbbf580a162b7/BACKGROUNDS/BG_001.png)
-  - Blob SHA: `1b4fa306d2e2af83cf4d4ab0edf9080114ccb277`
-  - Raw binary fallback: https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/58329ba6e614ec62ba99bea3cb2fbbf580a162b7/BACKGROUNDS/BG_001.png
+Use the index to open each record URL on the adapter branch. Verify that the embedded `record_id` matches the requested ID and that `generated_from_commit`, `source_path` and `source_blob_sha` are present. If the body is truncated, report PARTIAL; do not claim BODY_READ.
 
-## 3. Required diagnostic result
+## Image test
 
-For every URL, report one of: PAGE_BODY_READ, PAGE_OPEN_ONLY, ACCESS_BLOCKED. For every image, separately report: PIXELS_REACHED_VISION or VISION_CAPABILITY_UNAVAILABLE. Never claim that opening a GitHub HTML page proves image inspection.
+- [BG_001 background](https://github.com/tienhuongvn2017-max/AI_FASHION_STUDIO/blob/58329ba6e614ec62ba99bea3cb2fbbf580a162b7/BACKGROUNDS/BG_001.png)
+- Raw image: https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/58329ba6e614ec62ba99bea3cb2fbbf580a162b7/BACKGROUNDS/BG_001.png
 
-If GitHub HTML file pages work but raw/API endpoints fail, continue using the GitHub HTML route for text. If image pages work but pixels do not reach vision, the remaining blocker is image delivery/vision, not repository visibility. If GitHub HTML pages are also blocked, the limitation is in the AI platform's web retrieval policy; changing repository Markdown cannot override that policy.
+The index also lists two character image smoke tests. Report `PIXELS_REACHED_VISION` only if the actual image pixels reach the vision input. A GitHub page opening is not visual inspection.
+
+## Copy-ready instruction for Meta AI
+
+> Read this page fully. Open META_AI_EXPORT/v1/INDEX.json from the adapter branch. Fetch all six record URLs in source_records. For each, report record_id, generated_from_commit, source_path, source_blob_sha, and whether the complete JSON body was read. Confirm the embedded record_id equals the requested ID. Then open BACKGROUNDS/BG_001.png and report PIXELS_REACHED_VISION only if actual pixels reach your vision input; otherwise report VISION_CAPABILITY_UNAVAILABLE. For text, use PAGE_BODY_READ, PAGE_OPEN_ONLY or ACCESS_BLOCKED. Do not create a video prompt during this test.
+
+## Isolation and limits
+
+- This branch does not change `main`, canonical DNA, source images, GitHub permissions, connected accounts, tokens, webhooks, repository settings or GitHub Pages.
+- PR #3 remains draft until Meta is tested by actually opening the URLs.
+- If the pinned source commit differs from current `main`, the export is stale and must not be used as current production knowledge.
+- No Meta-side success, full-library access, image vision pass, render validation or commercial performance is claimed.
