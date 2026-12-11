@@ -1,11 +1,17 @@
-META AI DIRECT ACCESS ROUTER — v1.0
+META AI DIRECT ACCESS ROUTER — v1.1
 
 Canonical repository: https://github.com/tienhuongvn2017-max/AI_FASHION_STUDIO
 Adapter branch: feature/meta-github-html-access-fallback
-Open this page directly in Meta AI:
-https://github.com/tienhuongvn2017-max/AI_FASHION_STUDIO/blob/feature/meta-github-html-access-fallback/META_AI_ACCESS.md?plain=1
 
-Then fetch the machine-readable record index:
-https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/feature/meta-github-html-access-fallback/META_AI_EXPORT/v1/INDEX.json
+FIRST ACTION — paste this single URL directly into Meta AI:
+https://github.com/tienhuongvn2017-max/AI_FASHION_STUDIO/blob/feature/meta-github-html-access-fallback/META_AI_EXPORT/v1/RECORD_BUNDLE.json?plain=1
 
-The index contains six V321 exact-record exports with source provenance and one background image smoke test. If raw access fails, open the corresponding GitHub blob page with ?plain=1. Do not claim a body read from a title or preview; do not claim image inspection unless pixels reach vision.
+This one JSON body contains all six V321 exact-record exports with provenance. Do not derive six URLs from the index; that procedure failed with NO_STORED_COPY. Verify all six record bodies and provenance inside the bundle.
+
+Index (secondary):
+https://github.com/tienhuongvn2017-max/AI_FASHION_STUDIO/blob/feature/meta-github-html-access-fallback/META_AI_EXPORT/v1/INDEX.json?plain=1
+
+Image test — paste this raw binary URL directly:
+https://raw.githubusercontent.com/tienhuongvn2017-max/AI_FASHION_STUDIO/58329ba6e614ec62ba99bea3cb2fbbf580a162b7/BACKGROUNDS/BG_001.png
+
+Only report PIXELS_REACHED_VISION if actual pixels reached vision input. A page, filename, preview or Base64 text is not visual inspection. The bundle remains a transport cache; canonical knowledge remains on main. This is a six-record pilot, not a full-library mirror.
