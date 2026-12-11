@@ -28,3 +28,17 @@ GitHub text retrieval is not visual inspection. For repository image assets (`.p
 
 This protocol is the required image-asset path; ordinary UTF-8 `fetch_file`, search excerpts, HTML preview pages, image URLs and filenames alone do not satisfy visual inspection.
 
+
+
+## GitHub HTML fallback for restricted AI browsers
+
+If a browser can open github.com repository pages but blocks raw-file outlinks or api.github.com, use the canonical GitHub rendered file route directly:
+`https://github.com/tienhuongvn2017-max/AI_FASHION_STUDIO/blob/<COMMIT_SHA>/<PATH>?plain=1`.
+Pin the current main SHA and open each required file URL as a top-level URL when following links is blocked. Confirm the file body was read; do not count a link preview or filename as retrieval. If GitHub HTML pages are blocked too, report the platform restriction.
+
+For image assets, open the GitHub blob page first, then try `?raw=1` or the pinned raw binary URL if needed. Confirm actual pixels reached the model vision input. HTML access, a filename, or Base64 text alone is not image inspection. Report `VISION_CAPABILITY_UNAVAILABLE` if no supported image-delivery path exists.
+
+Verified smoke-test paths and blob SHAs at commit 58329ba6e614ec62ba99bea3cb2fbbf580a162b7:
+- `CHARACTERS/MODEL_023/CONCEPT_FACE.png` — `59ae4e7d30b7368e764cfac29e5afae33df817ee`
+- `CHARACTERS/MODEL_002/ORIGINAL.jpg` — `d89cf0e20849cfcffe148a6ecf35e1861aa8e45c`
+- `BACKGROUNDS/BG_001.png` — `1b4fa306d2e2af83cf4d4ab0edf9080114ccb277`
