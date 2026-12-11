@@ -1,0 +1,272 @@
+{
+  "schema": "ai-fashion-studio.single-record.v1",
+  "record_id": "DNA-V321-DENSE01",
+  "record_kind": "motion_dna",
+  "generated_from_commit": "58329ba6e614ec62ba99bea3cb2fbbf580a162b7",
+  "source_repository": "tienhuongvn2017-max/AI_FASHION_STUDIO",
+  "source_path": "MOTION_ENGINE/V1.6.0_B014/MOTION_DNA.json",
+  "source_blob_sha": "94091807ed6926b99d1cf94aa974ea314cc57860",
+  "copy_policy": "VERBATIM_SOURCE_RECORD",
+  "record": {
+    "DNA_ID": "DNA-V321-DENSE01",
+    "DNA_NAME": "Áo trễ vai bèo trắng, váy tầng trắng — DENSE01",
+    "SOURCE_VIDEO_ID": "V321",
+    "SOURCE_VIDEO_FILENAME": "oMDgxGfERAfAnTQwiIFfGtAlEBQzF4ROD2vrYf.mp4",
+    "SOURCE_TIMESTAMP": {
+      "sample_points_s": [
+        5,
+        5.266667,
+        5.5,
+        5.766667,
+        6,
+        6.266667,
+        6.5,
+        6.766667,
+        7,
+        7.266667,
+        7.5,
+        7.766667,
+        8
+      ],
+      "observed_span_s": [
+        5,
+        8
+      ],
+      "boundary_status": "CAP_PROP_POS_MSEC_SAMPLE_POINTS"
+    },
+    "FASHION_CATEGORY": [
+      "set"
+    ],
+    "OUTFIT_COMPATIBILITY": {
+      "value": "Áo trễ vai bèo trắng, váy tầng trắng",
+      "status": "OBSERVED",
+      "transfer_rule": "Match verified SKU and body fit; no identity copying."
+    },
+    "CHARACTER_COMPATIBILITY": {
+      "value": "Match individual movement, fit and persona; no fixed age stereotype",
+      "status": "ANALYZED"
+    },
+    "INITIAL_POSE_REQUIREMENTS": {
+      "value": "Hai tay gần vai, miệng cười nhẹ",
+      "status": "OBSERVED"
+    },
+    "FRAMING_REQUIREMENTS": {
+      "value": "Mẫu đại diện, khung thân/trang phục; xem evidence",
+      "status": "OBSERVED"
+    },
+    "BACKGROUND_REQUIREMENTS": {
+      "value": "phòng trong nhà",
+      "status": "OBSERVED"
+    },
+    "BODY_MOTION": {
+      "value": [
+        "Hai tay gần vai, miệng cười nhẹ",
+        "Hai tay ngang vai, mắt nhìn xuống, miệng mở",
+        "Hai tay ngang vai, mắt khép, miệng mở",
+        "Tay ngang vai, mắt mở, miệng mở",
+        "Hai tay hạ và mở, nhìn trước",
+        "Tay nâng lại, cười nhẹ",
+        "Hai ngón trỏ hướng má, cười",
+        "Hai ngón trỏ dựng cạnh má, nhắm một mắt",
+        "Hai ngón trỏ hướng má, cười",
+        "Hai ngón trỏ dựng cạnh má, cười",
+        "Hai ngón trỏ hướng vùng miệng, cười",
+        "Hai ngón trỏ cạnh má, miệng mở",
+        "Hai ngón trỏ hướng má, chu môi"
+      ],
+      "status": "OBSERVED"
+    },
+    "HAND_MOTION": {
+      "value": "See timeline; no tracked joints.",
+      "status": "OBSERVED"
+    },
+    "HEAD_MOTION": {
+      "value": "See timeline where visible; otherwise UNKNOWN.",
+      "status": "OBSERVED"
+    },
+    "FACIAL_EXPRESSION": {
+      "value": "See timeline where visible; no internal emotion inference.",
+      "status": "OBSERVED"
+    },
+    "EYE_CONTACT": {
+      "value": null,
+      "status": "UNKNOWN"
+    },
+    "ENERGY_LEVEL": {
+      "value": "UNKNOWN",
+      "status": "UNKNOWN"
+    },
+    "HAIR_PHYSICS": {
+      "observation": "Not isolated",
+      "status": "UNKNOWN",
+      "lag_s": null
+    },
+    "FABRIC_PHYSICS": {
+      "observation": "Not isolated",
+      "status": "UNKNOWN",
+      "lag_s": null
+    },
+    "MOTION_TIMELINE": {
+      "type": "OBSERVED_POINT_SEQUENCE",
+      "sample_interval_target_s": 0.25,
+      "poses": [
+        {
+          "timestamp_s": 5,
+          "observed_pose_and_coordination": "Hai tay gần vai, miệng cười nhẹ",
+          "status": "OBSERVED"
+        },
+        {
+          "timestamp_s": 5.266667,
+          "observed_pose_and_coordination": "Hai tay ngang vai, mắt nhìn xuống, miệng mở",
+          "status": "OBSERVED"
+        },
+        {
+          "timestamp_s": 5.5,
+          "observed_pose_and_coordination": "Hai tay ngang vai, mắt khép, miệng mở",
+          "status": "OBSERVED"
+        },
+        {
+          "timestamp_s": 5.766667,
+          "observed_pose_and_coordination": "Tay ngang vai, mắt mở, miệng mở",
+          "status": "OBSERVED"
+        },
+        {
+          "timestamp_s": 6,
+          "observed_pose_and_coordination": "Hai tay hạ và mở, nhìn trước",
+          "status": "OBSERVED"
+        },
+        {
+          "timestamp_s": 6.266667,
+          "observed_pose_and_coordination": "Tay nâng lại, cười nhẹ",
+          "status": "OBSERVED"
+        },
+        {
+          "timestamp_s": 6.5,
+          "observed_pose_and_coordination": "Hai ngón trỏ hướng má, cười",
+          "status": "OBSERVED"
+        },
+        {
+          "timestamp_s": 6.766667,
+          "observed_pose_and_coordination": "Hai ngón trỏ dựng cạnh má, nhắm một mắt",
+          "status": "OBSERVED"
+        },
+        {
+          "timestamp_s": 7,
+          "observed_pose_and_coordination": "Hai ngón trỏ hướng má, cười",
+          "status": "OBSERVED"
+        },
+        {
+          "timestamp_s": 7.266667,
+          "observed_pose_and_coordination": "Hai ngón trỏ dựng cạnh má, cười",
+          "status": "OBSERVED"
+        },
+        {
+          "timestamp_s": 7.5,
+          "observed_pose_and_coordination": "Hai ngón trỏ hướng vùng miệng, cười",
+          "status": "OBSERVED"
+        },
+        {
+          "timestamp_s": 7.766667,
+          "observed_pose_and_coordination": "Hai ngón trỏ cạnh má, miệng mở",
+          "status": "OBSERVED"
+        },
+        {
+          "timestamp_s": 8,
+          "observed_pose_and_coordination": "Hai ngón trỏ hướng má, chu môi",
+          "status": "OBSERVED"
+        }
+      ],
+      "source_duration_s": 19.920998,
+      "interpolation": "NOT_MEASURED"
+    },
+    "MOTION_TRANSITIONS": {
+      "value": "Do not interpolate across cut/occlusion",
+      "status": "ANALYZED"
+    },
+    "MOTION_SPEED": {
+      "value": null,
+      "status": "UNKNOWN"
+    },
+    "MOTION_AMPLITUDE": {
+      "value": "Qualitative only",
+      "status": "ANALYZED"
+    },
+    "RHYTHM": {
+      "status": "UNKNOWN",
+      "audio_ref": "AUD-V321"
+    },
+    "CAMERA_MOVEMENT": {
+      "observation": "Mẫu đại diện, khung thân/trang phục; xem evidence",
+      "status": "OBSERVED_FRAMING_NOT_CAMERA_TRAJECTORY"
+    },
+    "AUDIO_SYNC": {
+      "status": "UNKNOWN",
+      "audio_ref": "AUD-V321",
+      "offset_ms": null
+    },
+    "HOOK_TYPE": {
+      "value": null,
+      "status": "UNKNOWN",
+      "retention": "NOT_VALIDATED"
+    },
+    "PRODUCT_SHOWCASE": {
+      "value": "Áo trễ vai bèo trắng, váy tầng trắng",
+      "status": "OBSERVED",
+      "formats": [
+        "GESTURE_DANCE"
+      ]
+    },
+    "ENDING_POSE": {
+      "value": "Hai ngón trỏ hướng má, chu môi",
+      "status": "OBSERVED"
+    },
+    "LOOP_COMPATIBILITY": {
+      "value": "Not tested",
+      "status": "INFERRED"
+    },
+    "VEO_COMPATIBILITY": {
+      "state": "PRODUCTION_HYPOTHESIS",
+      "render_status": "NOT_RUN",
+      "tool_version": null,
+      "validated": false,
+      "compiler": "MASTER_MOTION_FASHION"
+    },
+    "KNOWN_FAILURES": {
+      "source_limitations": "No pose, segmentation, verified beat, SKU or camera trajectory.",
+      "event_notes": "Do not infer continuity through cut/occlusion.",
+      "render_failures": [],
+      "risk_ids": []
+    },
+    "ADAPTATION_RULES": [
+      "Lock approved identity and verified SKU; adapt body and movement.",
+      "Keep garment visible, simplify hands if holding prop.",
+      "Verify audio before beat cue."
+    ],
+    "NEGATIVE_PROMPT": "No identity drift, extra limbs, fused fingers, product redesign, foot sliding, unplanned accessory changes.",
+    "EVIDENCE_STATUS": "OBSERVED",
+    "RECORD_KIND": "SOURCE_SEQUENCE_REFINED",
+    "SOURCE_EVENT_ID": "V321-E02",
+    "EVIDENCE_REFS": [
+      "SOURCE_SNAPSHOT_B014.zip::batch014_evidence/V321_focus.jpg"
+    ],
+    "KNOWLEDGE_IDS": [
+      "K-B014-001",
+      "K-B014-004"
+    ],
+    "MODULE_IDS": [
+      "PM-B014-001",
+      "PM-B014-004"
+    ],
+    "SOURCE_CONTEXT": "Áo trễ vai bèo trắng, váy tầng trắng",
+    "SOURCE_RECORD_STATUS": "OBSERVED",
+    "ADVERTISING_PURPOSE": [
+      "GESTURE_DANCE"
+    ],
+    "version": "1.6.0",
+    "source_cluster_status": "UNVERIFIED",
+    "OVERLAPS_DNA_IDS": [
+      "DNA-V321-SAMPLE01"
+    ],
+    "PARENT_DNA_ID": "DNA-V321-SAMPLE01"
+  }
+}
