@@ -1,13 +1,37 @@
 {
   "schema": "ai-fashion-studio.retrieval-index.v1",
   "generated_from_commit": "58329ba6e614ec62ba99bea3cb2fbbf580a162b7",
-  "branch_only": true,
-  "resolution": "Exact ID lookup; open the listed small bundle and select the matching ID. If absent, report NOT_EXPORTED and do not infer.",
-  "ids": {
-    "CDNA-R005-001": "AI_RETRIEVAL/v1/records/by-source-video/V321.json",
-    "DNA-V321-SAMPLE01": "AI_RETRIEVAL/v1/records/by-source-video/V321.json",
-    "DNA-V321-DENSE01": "AI_RETRIEVAL/v1/records/by-source-video/V321.json",
-    "Q-DNA-V321-SAMPLE01": "AI_RETRIEVAL/v1/records/by-source-video/V321.json",
-    "Q-DNA-V321-DENSE01": "AI_RETRIEVAL/v1/records/by-source-video/V321.json"
+  "resolution": "Open exact path for the ID. Confirm embedded id equals requested ID and verify provenance. IDs absent here are NOT_EXPORTED.",
+  "records": {
+    "CDNA-R005-001": {
+      "kind": "common_dna",
+      "path": "AI_RETRIEVAL/v1/records/by-id/CDNA-R005-001.json",
+      "source_path": "MOTION_ENGINE/R005_COMMON_DNA/COMMON_DNA.json",
+      "source_blob_sha": "9b887cc8b9ff68d06c7134084c89eb94826cb91d"
+    },
+    "DNA-V321-SAMPLE01": {
+      "kind": "motion_dna",
+      "path": "AI_RETRIEVAL/v1/records/by-id/DNA-V321-SAMPLE01.json",
+      "source_path": "MOTION_ENGINE/V1.6.0_B014/MOTION_DNA.json",
+      "source_blob_sha": "94091807ed6926b99d1cf94aa974ea314cc57860"
+    },
+    "DNA-V321-DENSE01": {
+      "kind": "motion_dna",
+      "path": "AI_RETRIEVAL/v1/records/by-id/DNA-V321-DENSE01.json",
+      "source_path": "MOTION_ENGINE/V1.6.0_B014/MOTION_DNA.json",
+      "source_blob_sha": "94091807ed6926b99d1cf94aa974ea314cc57860"
+    },
+    "Q-DNA-V321-SAMPLE01": {
+      "kind": "quantitative_dna",
+      "path": "AI_RETRIEVAL/v1/records/by-id/Q-DNA-V321-SAMPLE01.json",
+      "source_path": "MOTION_ENGINE/R004_QUANTITATIVE_DNA/QDNA_V316_V345.json",
+      "source_blob_sha": "571346c56821b9485322d6a78b5ef28cda9cfa36"
+    },
+    "Q-DNA-V321-DENSE01": {
+      "kind": "quantitative_dna",
+      "path": "AI_RETRIEVAL/v1/records/by-id/Q-DNA-V321-DENSE01.json",
+      "source_path": "MOTION_ENGINE/R004_QUANTITATIVE_DNA/QDNA_V316_V345.json",
+      "source_blob_sha": "571346c56821b9485322d6a78b5ef28cda9cfa36"
+    }
   }
 }
