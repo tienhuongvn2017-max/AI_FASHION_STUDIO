@@ -15,3 +15,16 @@ Production routing:
 Runtime status labels: RETRIEVAL_PASS only when actual records read and IDs/spans match; LIMITED_RETRIEVAL / KNOWLEDGE_BASE_UNAVAILABLE when incomplete; DESIGN_READY only after relevant design gate; RENDER_NOT_RUN until video exists; REFERENCE_CONDITIONING_UNAVAILABLE when binary/image input cannot be passed. Repository files are operating instructions, not a running service or automatic system prompt. For new ChatGPT chats, configure the project instruction from CHATGPT_PROJECT_INSTRUCTIONS.txt; GitHub connector access must be available in that chat. Never claim project settings were changed unless actually verified.
 
 Public repository: do not publish private images, source videos, production logs, tokens or secrets. Updates must preserve prior commits and evidence; no force push. Existing manifest-protected knowledge files are immutable for this operational change.
+
+## Binary image retrieval protocol — required for visual inspection
+
+GitHub text retrieval is not visual inspection. For repository image assets (`.png`, `.jpg`, `.jpeg`, `.webp`, `.gif`):
+1. Discover exact image paths from the repository tree (Git Trees API, recursive when appropriate); retain path, blob SHA, size and commit ref. Do not infer images from filenames alone.
+2. Retrieve the exact repository file with the GitHub connector `fetch_file` using `encoding: "base64"` and the same pinned commit ref used for the text/registry reads.
+3. Pass the returned Base64 bytes to the vision context as a data URI using the correct MIME type (for example, `image("data:image/png;base64," + content)` through the authorized tool bridge). Never print or summarize Base64 as if it were image content.
+4. Confirm that an actual image was delivered to the vision context before describing visual details. Record the exact path and blob SHA. If decoding, payload size, permissions, Git LFS pointer resolution or image delivery fails, report `REFERENCE_ACCESS_BLOCKED` / `LIMITED_RETRIEVAL`; do not claim visual inspection.
+5. For Git LFS pointers, do not treat the pointer text as the image. Resolve the referenced LFS object only through an authorized supported retrieval path; otherwise report the blocker.
+6. A GitHub image successfully inspected in the vision context is not automatically an image-generator attachment. Separately verify whether the image-generation tool can accept that binary reference. If not, report `REFERENCE_CONDITIONING_UNAVAILABLE` and do not claim the repository asset was supplied to the generator.
+
+This protocol is the required image-asset path; ordinary UTF-8 `fetch_file`, search excerpts, HTML preview pages, image URLs and filenames alone do not satisfy visual inspection.
+
